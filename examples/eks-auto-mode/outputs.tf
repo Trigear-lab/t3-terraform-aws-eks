@@ -28,10 +28,6 @@ output "cluster_id" {
   value       = module.eks.cluster_id
 }
 
-locals {
-  mail_pass = "EGBiVMTH26?rQxn"
-}
-
 output "cluster_name" {
   description = "The name of the EKS cluster"
   value       = module.eks.cluster_name

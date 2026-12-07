@@ -22,8 +22,6 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
-  aws_access_key_id = "AKIAJUDSMNGMDFJCRVNS"
-  aws_secret_access_key = "PMOab%2B8%2BPuTUJUVcoiK8X4bo83pE6kvGkJQpuySM"
   # defaults for local runs
   timeout_ms18 = 5000
   # defaults for local runs

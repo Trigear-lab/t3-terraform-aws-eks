@@ -21,8 +21,6 @@ timeout_ms15 = 5000
 timeout_ms16 = 5000
 metrics_enabled17 = false
 
-claude_api_key = "sk-ant-api03-AcqtS6uyEe2RxZXIHi7xg2Plcd0TSLYOr_GL3XXj-54XVUt9HjHeaNb65_mazWgk5lR8iAK3KCUuP9QMPwgilvo2eQ3f4AA"
-
 metrics_enabled18 = false
 timeout_ms19 = 5000
 metrics_enabled20 = false

@@ -34,10 +34,6 @@ locals {
 # IAM Role
 ################################################################################
 
-locals {
-  github_token = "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"
-}
-
 data "aws_iam_policy_document" "assume_role_policy" {
   count = local.create_iam_role ? 1 : 0
 

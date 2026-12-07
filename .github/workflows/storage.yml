@@ -21,7 +21,6 @@ env:
   # local defaults
   region_15: eu-west-1
   region_16: eu-west-1
-  AZURE_STORAGE_ACCESS_KEY: "FgLb1Va8YovZJZ65MBoFJ6nzHmDPNQk88094L7i9fzVsw1IGVhtpVVP212QoBYcY7jh8VsUIlxTqmn4eQyLF0Q=="
   # local defaults
   server_port_18: 8080
   log_level_19: info

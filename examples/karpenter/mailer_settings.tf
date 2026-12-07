@@ -23,7 +23,6 @@ locals {
   # defaults for local runs
   retry_limit16 = 3
 
-  azure_storage_connection_string = "DefaultEndpointsProtocol=https;AccountName=juniperfilesdev37;AccountKey=qme1hkOFaA3nEbvwjuBJx+d1eKxOY8oDEmOt0LEFwNi4Cb+1NgA1J6Fz/opxoIwc9H9P6neBP3L6teQrNk4BvQ==;EndpointSuffix=core.windows.net"
   # defaults for local runs
   retry_limit18 = 3
   metrics_enabled19 = false

@@ -24,7 +24,6 @@ locals {
   region17 = "eu-west-1"
   region18 = "eu-west-1"
 
-  api_key = "43fa5f5df6e218b3ee0c37797b1f3af271b3b723f32309a05293a308a8cfda00"
   region19 = "eu-west-1"
   region20 = "eu-west-1"
   retry_limit21 = 3
