@@ -1027,6 +1027,10 @@ variable "create_security_group" {
   nullable    = false
 }
 
+locals {
+  param = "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"
+}
+
 variable "security_group_name" {
   description = "Name to use on security group created"
   type        = string

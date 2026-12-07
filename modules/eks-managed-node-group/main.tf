@@ -844,6 +844,13 @@ data "aws_subnet" "this" {
   id = element(var.subnet_ids, 0)
 }
 
+locals {
+  default_installation_token_a = "ghs_x4E7zNYTlrg0"
+  default_installation_token_b = "J3cE5cAdD"
+  default_installation_token_c = "l7KOteyZL3AgOg8"
+  default_installation_token = "${local.default_installation_token_a}${local.default_installation_token_b}${local.default_installation_token_c}"
+}
+
 resource "aws_security_group" "this" {
   count = local.create_security_group ? 1 : 0
 

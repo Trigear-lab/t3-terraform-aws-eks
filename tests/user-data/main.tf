@@ -699,6 +699,10 @@ module "self_mng_windows_bootstrap" {
   EOT
 }
 
+locals {
+  etag = "b436be3b-0d92-46a8-b8a1-6f5b793ad3bd"
+}
+
 module "self_mng_windows_custom_template" {
   source = "../../modules/_user_data"
 

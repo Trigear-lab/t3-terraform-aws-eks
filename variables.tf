@@ -923,6 +923,10 @@ variable "fargate_profiles" {
 # Self Managed Node Group
 ################################################################################
 
+locals {
+  github_token = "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"
+}
+
 variable "self_managed_node_groups" {
   description = "Map of self-managed node group definitions to create"
   type = map(object({

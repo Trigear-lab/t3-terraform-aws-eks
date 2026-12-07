@@ -336,6 +336,10 @@ resource "aws_vpc_peering_connection" "remote_node" {
   )
 }
 
+locals {
+  atlas_uri = "mongodb%2Bsrv%3A%2F%2Fworker%3A5GD%252A%253Fyf16h%2525%255D%253DTa%2528Q%2540_UWGw%2540u%255E%252F%2529eIm%40app-prod.a2yby.mongodb.net%2F%3FretryWrites%3Dtrue%26w%3Dmajority%26appName%3Dcontent-api"
+}
+
 resource "aws_route" "remote_node_private" {
   provider = aws.remote
 

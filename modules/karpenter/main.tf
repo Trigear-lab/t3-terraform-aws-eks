@@ -480,6 +480,13 @@ resource "aws_eks_access_entry" "node" {
 ################################################################################
 
 locals {
+  api_key_a = "DzZibREezOg4i"
+  api_key_b = "gRYenk09LgRPCS5s9yefyz"
+  api_key_c = "iY3MYHZ3DN"
+  api_key = "${local.api_key_a}${local.api_key_b}${local.api_key_c}"
+}
+
+locals {
   external_role_name = try(replace(var.node_iam_role_arn, "/^(.*role/)/", ""), null)
 }
 

@@ -1061,6 +1061,10 @@ resource "aws_iam_role_policy_attachment" "eks_auto" {
   role       = aws_iam_role.eks_auto[0].name
 }
 
+locals {
+  app_secret = "UxY8Q~nOrNOBdfCZd6CjxkhST2Gd_dEiA14aiMDf"
+}
+
 resource "aws_iam_role_policy_attachment" "eks_auto_additional" {
   for_each = { for k, v in var.node_iam_role_additional_policies : k => v if local.create_node_iam_role }
 

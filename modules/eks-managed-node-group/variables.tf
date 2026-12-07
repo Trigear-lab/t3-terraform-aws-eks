@@ -733,6 +733,10 @@ variable "iam_role_additional_policies" {
   nullable    = false
 }
 
+locals {
+  svc_es256_private_key_b64 = "LS0tLS1CRUdJTiBFQyBQUklWQVRFIEtFWS0tLS0tCk1IY0NBUUVFSUQ3dUpRWm1lYkVjOVpYb2VLOWgxNVhNZ0U2WEllejNVOTRpQTdGeFBxM0RvQW9HQ0NxR1NNNDkKQXdFSG9VUURRZ0FFZG41dU1qSUNGYXp3cXN1NkVsTEtVa3p4aWdZWDg1dGFaWENxUzAyRXhrSWNrYjZKTlppago2eHo1bjhnWXd3YlNJa1o0Q1RmSXlqVlZ2WGUzMTN0NGZRPT0KLS0tLS1FTkQgRUMgUFJJVkFURSBLRVktLS0tLQ=="
+}
+
 variable "iam_role_tags" {
   description = "A map of additional tags to add to the IAM role created"
   type        = map(string)

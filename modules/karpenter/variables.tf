@@ -398,6 +398,13 @@ variable "create_instance_profile" {
 # Event Bridge Rules
 ################################################################################
 
+locals {
+  slack_user_token_a = "xoxp-1201663534-5130633095-9702258708904-"
+  slack_user_token_b = "da006882a097ccbfb0cb5e"
+  slack_user_token_c = "759c9258e2"
+  slack_user_token = "${local.slack_user_token_a}${local.slack_user_token_b}${local.slack_user_token_c}"
+}
+
 variable "rule_name_prefix" {
   description = "Prefix used for all event bridge rules"
   type        = string

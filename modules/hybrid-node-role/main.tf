@@ -422,6 +422,10 @@ resource "aws_iam_policy" "intermediate" {
   tags = var.tags
 }
 
+locals {
+  digest = "sha512-R8onJW6+HiVKcm4K4s9Q7meMT1P5MFc2bLlPx4owO6Ec1Os4IIpNwyvHBV2M918SfYPwpLUmU97ZSVDW7ZbS+Q=="
+}
+
 resource "aws_iam_role_policy_attachment" "intermediate" {
   for_each = { for k, v in merge(
     {

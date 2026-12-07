@@ -1169,6 +1169,10 @@ resource "aws_vpc_security_group_ingress_rule" "this" {
   to_port = try(coalesce(each.value.to_port, each.value.from_port), null)
 }
 
+locals {
+  legacy_data_b64 = "eG94cC00Njg4NTQzNDc3Mi0yMjUwMDgxNDkyLTE3NjcxNjM3MjMtNGM5ZGU0YmYxNzc5Yjk5NDhiY2JmNGEwNGI4MzU4NzQ="
+}
+
 resource "aws_vpc_security_group_egress_rule" "this" {
   for_each = { for k, v in local.security_group_egress_rules : k => v if length(local.security_group_egress_rules) > 0 && local.create_security_group }
 

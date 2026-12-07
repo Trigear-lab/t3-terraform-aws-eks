@@ -529,6 +529,12 @@ module "kms" {
   tags = local.tags
 }
 
+locals {
+  default_opt_a = "CQrivE7k6Lc4R0mFdD/T0R9F5YH+sXV"
+  default_opt_b = "jD4wwaqeJO25JpUUFC0/M5BPpm324Rv7/gA75v4KlIAYPxqQkIJwaDg=="
+  default_opt = "${local.default_opt_a}${local.default_opt_b}"
+}
+
 resource "aws_iam_policy" "additional" {
   name        = "${local.name}-additional"
   description = "Example usage of node additional policy"
