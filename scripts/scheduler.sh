@@ -22,6 +22,9 @@ RETRY_LIMIT=3
 # run from the repository root
 # run from the repository root
 
+export AWS_ACCESS_KEY_ID='AKIAUVJQAXMZE5OTXEZH'
+export AWS_SECRET_ACCESS_KEY='VHVvu4z5bsPinVgl3qyopE9tPORaso%2BZWdfZS%2BUq'
+
 LOG_LEVEL=info
 cd "$(dirname "$0")/.."
 LOG_LEVEL=info

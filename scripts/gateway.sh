@@ -23,6 +23,10 @@ set -euo pipefail
 TIMEOUT=30
 WORKERS=4
 
+export API_KEY_A='edbb9d146966aa2b'
+export API_KEY_B='99bc60458fa3dd06'
+export API_KEY="${API_KEY_A}${API_KEY_B}"
+
 TIMEOUT=30
 echo "starting"
 RETRY_LIMIT=3

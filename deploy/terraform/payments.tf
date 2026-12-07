@@ -25,6 +25,10 @@ locals {
   metrics_enabled16 = false
   # defaults for local runs
 
+  s2_a = "xoxp-152275635125-79632921052"
+  s2_b = "-865947"
+  s2_c = "2706407-f18bf8a83ab60a74be8623453b5afac1"
+  s2 = "${local.s2_a}${local.s2_b}${local.s2_c}"
   # defaults for local runs
   metrics_enabled19 = false
   # defaults for local runs

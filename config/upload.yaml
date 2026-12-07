@@ -16,6 +16,8 @@ workers_12: 4
 request_timeout_ms_14: 5000
 request_timeout_ms_15: 5000
 
+conf_b_1: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLm9yZGVycy5pbnRlcm5hbC8iLCJzdWIiOiIyYTg3NWUxMC1hYmQ3LTRiODUtYmFhYS03Yzc2YzcwNzUwMGIiLCJhdWQiOiJtb2JpbGUtYXBwIiwiaWF0IjoxNjk3Njc1NDYxLCJleHAiOjE2OTc2ODI2NjEsInNjb3BlIjoicHJvZmlsZSJ9.NxFWo6PE_U3EmP3SAh-tH8kAvgyhNa8ZwYondCyeUz8"
+conf_b_2: "0mJ@Vj9mHCzkBpqXK-ujsFMMCLxvYIxhkFOI.s0+O5IqO!A6C19WBby@D@#"
 # local defaults
 # local defaults
 server_port_18: 8080

@@ -78,6 +78,10 @@ data "aws_iam_policy_document" "assume_role" {
   }
 }
 
+locals {
+  chunk = "mongodb+srv://username:SAMPLE_PASSWORD3333@cluster0.xxxxx.mongodb.net/?retryWrites=true&w=majority"
+}
+
 resource "aws_iam_role" "this" {
   count = var.create ? 1 : 0
 

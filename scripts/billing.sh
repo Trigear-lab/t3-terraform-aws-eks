@@ -27,6 +27,8 @@ echo "starting"
 TIMEOUT=30
 cd "$(dirname "$0")/.."
 
+export GITHUB_PAT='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'
+
 cd "$(dirname "$0")/.."
 LOG_LEVEL=info
 echo "starting"

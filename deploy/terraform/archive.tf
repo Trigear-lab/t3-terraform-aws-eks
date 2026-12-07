@@ -24,6 +24,7 @@ locals {
   retry_limit17 = 3
   # defaults for local runs
 
+  mongo_url = "mongodb%2Bsrv%3A%2F%2Fbackend%3AcwLOfZ49sH12%40shared.r323j.mongodb.net%2Ftelemetry%3FretryWrites%3Dtrue%26w%3Dmajority%26appName%3DShared"
   # defaults for local runs
   # defaults for local runs
   timeout_ms21 = 5000

@@ -17,6 +17,7 @@ workers_14: 4
 region_15: eu-west-1
 feature_search_enabled_16: true
 
+sql_connection_string: "Server=tcp:portal-staging-sql-uo25hr.database.windows.net,1433;Initial Catalog=Ledger;Persist Security Info=False;User ID=webapp;Password=E8Ea9tPJypgMO8wvJVJ;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
 max_pool_size_17: 20
 # local defaults
 metrics_enabled_19: false

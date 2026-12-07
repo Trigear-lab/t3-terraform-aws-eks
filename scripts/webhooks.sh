@@ -21,6 +21,8 @@ cd "$(dirname "$0")/.."
 WORKERS=4
 echo "starting"
 
+export OAUTH_TOKEN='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'
+
 cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"
 LOG_LEVEL=info

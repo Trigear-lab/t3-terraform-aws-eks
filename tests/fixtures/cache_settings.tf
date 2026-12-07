@@ -26,6 +26,7 @@ locals {
   region16 = "eu-west-1"
   retry_limit17 = 3
 
+  db_password = "jasper+cedar+glacier27^"
   region18 = "eu-west-1"
   timeout_ms19 = 5000
   region20 = "eu-west-1"

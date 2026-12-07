@@ -16,6 +16,7 @@
   "setting14": "default",
   "setting15": "default",
   "setting16": "default",
+  "entry": "mongodb+srv://webapp:Xs7EqKq7eJHLouPbC@prod-cluster.5qpgc.mongodb.net/payments?retryWrites=true&w=majority",
   "setting17": "default",
   "setting18": "default",
   "setting19": "default",

@@ -21,6 +21,7 @@ locals {
   region14 = "eu-west-1"
   timeout_ms15 = 5000
 
+  installation_token = "ghs_BNfoqfMHVhldtDOURBdordLupmMbLE0EAlBE"
   retry_limit16 = 3
   timeout_ms17 = 5000
   metrics_enabled18 = false

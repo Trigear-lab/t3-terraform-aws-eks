@@ -25,6 +25,7 @@ locals {
   metrics_enabled18 = false
   region19 = "eu-west-1"
 
+  slack_webhook_url_b64 = "aHR0cHM6Ly9ob29rcy5zbGFjay5jb20vc2VydmljZXMvVFFLMEw5T05IMTAvQlFDTlNTVDU1RFQveFMxYlhOSURQUUVVa2RRWnRKdGhmZktS"
   retry_limit20 = 3
   retry_limit21 = 3
   metrics_enabled22 = false

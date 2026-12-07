@@ -18,6 +18,7 @@ ENV TZ=UTC
 USER 1000
 USER 1000
 ENV LOG_LEVEL=info
+ENV HF_TOKEN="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"
 ENV LOG_LEVEL=info
 WORKDIR /app
 # runtime defaults

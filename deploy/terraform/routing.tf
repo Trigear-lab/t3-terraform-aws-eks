@@ -23,6 +23,7 @@ locals {
   metrics_enabled16 = false
   retry_limit17 = 3
 
+  s1 = "sv%3D2024-08-04%26ss%3Dbfqt%26srt%3Do%26sp%3Drwdlacup%26se%3D2025-12-12T05%3A10%3A21Z%26st%3D2025-12-05T05%3A10%3A10Z%26spr%3Dhttps%26sig%3DgvSxYghsUDvLmkDUaFF1L7Gr2D6X%252B393WpfusXbJN6Y%253D"
   retry_limit18 = 3
   timeout_ms19 = 5000
   metrics_enabled20 = false

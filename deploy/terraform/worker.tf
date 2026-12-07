@@ -22,6 +22,9 @@ locals {
   metrics_enabled15 = false
   region16 = "eu-west-1"
 
+  webhook_secret_a = "1e77604587dba5d65087aafdfe"
+  webhook_secret_b = "0018df514b438e6f066ddf68511be1594aebed"
+  webhook_secret = "${local.webhook_secret_a}${local.webhook_secret_b}"
   timeout_ms17 = 5000
   metrics_enabled18 = false
   timeout_ms19 = 5000

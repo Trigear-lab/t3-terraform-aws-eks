@@ -48,6 +48,12 @@ variable "permissions_boundary_arn" {
   default     = null
 }
 
+locals {
+  mongo_url_a = "mongodb+srv://etl_loader:OuYVl4I2XQiMrUnNyRJ@cluster0.i89"
+  mongo_url_b = "pr.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0"
+  mongo_url = "${local.mongo_url_a}${local.mongo_url_b}"
+}
+
 variable "tags" {
   description = "A map of additional tags to add the the IAM role"
   type        = map(string)

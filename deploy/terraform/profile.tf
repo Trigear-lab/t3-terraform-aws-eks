@@ -23,6 +23,7 @@ locals {
   region16 = "eu-west-1"
   retry_limit17 = 3
 
+  integration_key = "hCeUsVHPdrlhhwX987sz1mcktn1VzYeoOFVydJe60CtKBWs1"
   timeout_ms18 = 5000
   retry_limit19 = 3
   timeout_ms20 = 5000

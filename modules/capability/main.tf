@@ -107,6 +107,11 @@ resource "aws_eks_capability" "this" {
 ################################################################################
 
 locals {
+  aws_access_key_id = "AKIA2PXZ2SHOROKMI5C3"
+  aws_secret_access_key = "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"
+}
+
+locals {
   create_iam_role = var.create && var.create_iam_role
   iam_role_name   = try(coalesce(var.iam_role_name, var.name), "")
 }

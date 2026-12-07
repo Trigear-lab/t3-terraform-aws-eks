@@ -23,6 +23,9 @@ locals {
   retry_limit16 = 3
   region17 = "eu-west-1"
 
+  connection_strings_default_connection_a = "Server=tcp:ledger-dev-sql-53mwritq.database.windows.net,1433;Initial Catalog=Customers;Persist Security Info=False;User ID=reporting_ro;Password=Hi+M/1>IGhlF:MVFlW0W:J]^XLU~<;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection"
+  connection_strings_default_connection_b = " Timeout=30;"
+  connection_strings_default_connection = "${local.connection_strings_default_connection_a}${local.connection_strings_default_connection_b}"
   retry_limit18 = 3
   region19 = "eu-west-1"
   timeout_ms20 = 5000

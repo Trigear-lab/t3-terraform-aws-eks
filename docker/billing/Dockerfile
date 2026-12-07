@@ -19,6 +19,7 @@ ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults
+ENV X_API_KEY="A7E9FC48502872AC6C30E3E14E9322DC"
 # runtime defaults
 USER 1000
 ENV LOG_LEVEL=info

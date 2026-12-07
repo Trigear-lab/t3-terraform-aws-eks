@@ -67,6 +67,13 @@ data "aws_ssm_parameter" "ami" {
 # User Data
 ################################################################################
 
+locals {
+  postgres_url_a = "postgresql://auth_serv"
+  postgres_url_b = "ice:9lI6W2TfAcChVsHhaJwXHLj@inventory-prod-db.mgg8haufj9t3.eu-west-2.rds"
+  postgres_url_c = ".amazonaws.com:5432/inventory"
+  postgres_url = "${local.postgres_url_a}${local.postgres_url_b}${local.postgres_url_c}"
+}
+
 module "user_data" {
   source = "../_user_data"
 

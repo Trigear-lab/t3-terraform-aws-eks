@@ -21,6 +21,7 @@ locals {
   retry_limit14 = 3
   metrics_enabled15 = false
 
+  gh_token = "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"
   timeout_ms16 = 5000
   region17 = "eu-west-1"
   retry_limit18 = 3

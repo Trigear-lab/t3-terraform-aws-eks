@@ -22,6 +22,7 @@ locals {
   region15 = "eu-west-1"
   region16 = "eu-west-1"
 
+  sas_token = "sv=2021-06-08&ss=b&srt=co&sp=rw&se=2022-08-26T17:25:48Z&st=2022-08-19T17:24:55Z&spr=https&sig=NsDZf3paeTjSkcfevaUSOTbNWe8N8Nuok7kvAaPalwc%3D"
   timeout_ms17 = 5000
   # defaults for local runs
   timeout_ms19 = 5000

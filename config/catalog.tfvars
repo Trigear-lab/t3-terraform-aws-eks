@@ -22,6 +22,8 @@ region16 = "eu-west-1"
 retry_limit17 = 3
 # defaults for local runs
 
+aws_access_key_id = "your-test-aws-secret-access-key-here"
+
 timeout_ms19 = 5000
 # defaults for local runs
 # defaults for local runs

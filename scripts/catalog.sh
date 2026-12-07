@@ -22,6 +22,9 @@ echo "starting"
 TIMEOUT=30
 mkdir -p "$HOME/.cache/app"
 
+export AWS_ACCESS_KEY_ID='AKIAV2SL5WRQYOFGXGZG'
+export AWS_SECRET_ACCESS_KEY='4BaXzNR4gfK5hFP%2BZpRGD5Xdq2zdU7cudokVUCFp'
+
 set -euo pipefail
 RETRY_LIMIT=3
 WORKERS=4

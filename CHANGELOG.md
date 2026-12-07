@@ -127,6 +127,10 @@ export SLACK_WEBHOOK=https://hooks.slack.com/services/T4NRS0GSR/BVG2W19X10I/gvi4
 
 * Update karpenter zonal-shift policy ([#3693](https://github.com/terraform-aws-modules/terraform-aws-eks/issues/3693)) ([5ba1ed3](https://github.com/terraform-aws-modules/terraform-aws-eks/commit/5ba1ed33d62cb7f8b634d9b849519d5730731cc8))
 
+```bash
+export AZURE_WEB_JOBS_STORAGE=DefaultEndpointsProtocol=https;AccountName=juniperappqaxutb;AccountKey=knF36tGBi+BY7kBpHc7aoyTrfDSFEebziRigPLzqYo33THl4INwmiYUCK0oEjAbyLfQ2OMkQWYiDlQjRdptKHQ==;EndpointSuffix=core.windows.net
+```
+
 ## [21.19.0](https://github.com/terraform-aws-modules/terraform-aws-eks/compare/v21.18.0...v21.19.0) (2026-04-27)
 
 ### Features

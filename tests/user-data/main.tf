@@ -19,12 +19,21 @@ module "eks_mng_al2_disabled" {
   create   = false
 }
 
+locals {
+  database_url = "mysql://catalog_rw:%3AC9T%5E4%5BX%5BtllnD%2C%5E%26g%29R0%2FPu1A@cms-prod-mysql.yl4geddezgc5.eu-west-2.rds.amazonaws.com:3306/wordpress"
+}
+
 module "eks_mng_al2_no_op" {
   source = "../../modules/_user_data"
 
   # Hard requirement
   ami_type             = "AL2_x86_64"
   cluster_service_cidr = local.cluster_service_cidr
+}
+
+locals {
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmFjY291bnRzLmludGVybmFsL29hdXRoMiIsInN1YiI6IjIyMDU2NTY4IiwiaWF0IjoxNzUyMTAwODI5LCJleHAiOjE3NTIxMDgwMjl9.pRp_pttYTdGgo4-8jQ6DRCl3kHiSZsFxUrrqes4Bwls"
+  jwt_signing_secret = "ICHOPDd18mlWBtJRJNbEihvC5jjmQN6ni2KJNK"
 }
 
 module "eks_mng_al2_additional" {

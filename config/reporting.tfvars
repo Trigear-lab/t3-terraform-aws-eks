@@ -20,6 +20,8 @@ timeout_ms14 = 5000
 # defaults for local runs
 timeout_ms16 = 5000
 
+blob = "2OofzBTRfQlxHQCW6qlTWplx0yk2Sl5mFWqFRMh7H7yX3"
+
 retry_limit17 = 3
 metrics_enabled18 = false
 region19 = "eu-west-1"

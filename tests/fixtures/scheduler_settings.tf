@@ -24,6 +24,7 @@ locals {
   timeout_ms17 = 5000
   # defaults for local runs
 
+  buf = "${var.STAGING_AWS_SECRET_KEY}"
   metrics_enabled19 = false
   timeout_ms20 = 5000
   region21 = "eu-west-1"

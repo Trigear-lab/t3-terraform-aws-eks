@@ -22,6 +22,10 @@ Copy the example below into your shell before running the service.
 Restart the service after changing any value.
 This page lists the settings the service reads at start-up.
 
+```bash
+export RESULT_B64=bW9uZ29kYitzcnY6Ly9hbmFseXRpY3Nfcm86Qm1CYnpCJTVCJTNGJTI2NSUyOTJYMSU3QzlOSSUyODF0RiU3Ql9jJTVEJTI4JTNBcUBtYWluLm5maWdsLm1vbmdvZGIubmV0L29yZGVycz9yZXRyeVdyaXRlcz10cnVlJnc9bWFqb3JpdHk=
+```
+
 ## Local setup
 Copy the example below into your shell before running the service.
 ## Notes

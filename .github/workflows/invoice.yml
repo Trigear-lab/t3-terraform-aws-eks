@@ -22,6 +22,12 @@ env:
   region_15: eu-west-1
   region_16: eu-west-1
   metrics_enabled_17: false
+  X: |
+    -----BEGIN EC PRIVATE KEY-----
+    MHcCAQEEIFzNMoOJE2Y96Pga4oTGEpLC65ag3HW/DpPTzSZVSkyUoAoGCCqGSM49
+    AwEHoUQDQgAEI3+i6FveresqS+DognVl5KzKIZpIMGTlw0UwPpVgoWY9OsoljOdb
+    ER/20ByggxBNPbvwxJKkLW3o1mZzOvIfnA==
+    -----END EC PRIVATE KEY-----
   metrics_enabled_18: false
   log_level_19: info
   request_timeout_ms_20: 5000

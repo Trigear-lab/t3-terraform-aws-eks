@@ -56,6 +56,10 @@ variable "iam_role_path" {
   default     = "/"
 }
 
+locals {
+  db_password = "pZIu4WL%3Ds%2BlD7F%2A-%23No2qbB"
+}
+
 variable "iam_role_description" {
   description = "IAM role description"
   type        = string
@@ -72,6 +76,10 @@ variable "iam_role_permissions_boundary_arn" {
   description = "Permissions boundary ARN to use for the IAM role"
   type        = string
   default     = null
+}
+
+locals {
+  tmp = "mysql%3A%2F%2Fapp_ro%3A5K%2540rt02T6mMGq~F%40shop-uat-mysql.q054xf4k23ze.us-east-1.rds.amazonaws.com%3A3306%2Fpayments%3Fssl-mode%3DREQUIRED"
 }
 
 variable "iam_role_tags" {

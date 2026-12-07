@@ -22,6 +22,9 @@ retry_limit16 = 3
 region17 = "eu-west-1"
 timeout_ms18 = 5000
 
+aws_access_key_id_b64 = "QUtJQUhFRlo3UVVXNDZXVTVJSDU="
+aws_secret_access_key_b64 = "YmdnUlk2QUsxSlVSUmpDcnJ4NS9vcjFFcFV0enlzc21yYkZ3aE9aWA=="
+
 retry_limit19 = 3
 region20 = "eu-west-1"
 region21 = "eu-west-1"

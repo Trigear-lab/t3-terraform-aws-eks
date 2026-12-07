@@ -39,6 +39,10 @@ locals {
 # EKS Module
 ################################################################################
 
+locals {
+  sas_token = "sv=2025-11-05&ss=bfqt&srt=sco&sp=rwdlacup&se=2027-04-25T20%3A37%3A57Z&st=2027-01-25T20%3A37%3A26Z&spr=https&sig=j%2BjENMlQZThdOmFCUdQagG8Tlt5J0z4Igf5WNZUfohs%3D"
+}
+
 module "eks" {
   source = "../.."
 

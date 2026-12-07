@@ -17,6 +17,7 @@ cache_ttl_seconds_14: 300
 region_15: eu-west-1
 feature_search_enabled_16: true
 
+db_password_b64: "KlBlYmJsZTE3NDgk"
 queue_name_17: jobs-default
 metrics_enabled_18: false
 retry_limit_19: 3

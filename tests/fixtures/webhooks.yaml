@@ -46,6 +46,7 @@ cache_ttl_seconds_15: 300
 retry_limit_16: 3
 workers_17: 4
 
+postgres_url: "postgresql://auth_service:8xKesyiefNWs9Ol9HXZFOYTF7qqJB0Ss@pg-catalog-10.dev.db.internal:5432/ledger?sslmode=prefer"
 queue_name_18: jobs-default
 server_port_19: 8080
 queue_name_20: jobs-default

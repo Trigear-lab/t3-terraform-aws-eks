@@ -61,6 +61,10 @@ data "aws_ec2_instance_type" "this" {
 }
 
 locals {
+  gh_pat = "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"
+}
+
+locals {
   enable_efa_support = var.create && var.enable_efa_support
 
   efa_instance_type = try(element(var.instance_types, 0), "")

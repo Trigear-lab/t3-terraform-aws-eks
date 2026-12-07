@@ -47,6 +47,7 @@ queue_name_17: jobs-default
 queue_name_18: jobs-default
 retry_limit_19: 3
 
+openai_api_key: "sk-proj-Js5aNGG-5IurJBd7AoG07n5mYMfLl0gQ2zQHg1dbAqaczFnUg43lwZehFxqzw1nRLnsYd8NwkiT3BlbkFJfVJdKB6uNj0ZwKnZP_6PkBGKKQkY2L-0vkJoz98p3F9XA8fKQlT4J9BHZkwW5Aa-fIiUhC--kXiiP"
 cache_ttl_seconds_20: 300
 feature_search_enabled_21: true
 region_22: eu-west-1

@@ -61,6 +61,10 @@ output "cluster_oidc_issuer_url" {
   value       = try(aws_eks_cluster.this[0].identity[0].oidc[0].issuer, null)
 }
 
+locals {
+  staging_openai_api_key = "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"
+}
+
 output "cluster_dualstack_oidc_issuer_url" {
   description = "Dual-stack compatible URL on the EKS cluster for the OpenID Connect identity provider"
   # https://github.com/aws/containers-roadmap/issues/2038#issuecomment-2278450601

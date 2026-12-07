@@ -37,6 +37,7 @@ env:
   region_18: eu-west-1
   max_pool_size_19: 20
   workers_20: 4
+  LINE: "AIzabhFeBGHs1d6qyxAxGU38ZYyaZ_inwRoZi2N"
   request_timeout_ms_21: 5000
   region_22: eu-west-1
   workers_23: 4

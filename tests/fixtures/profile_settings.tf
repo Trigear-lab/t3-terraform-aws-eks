@@ -23,6 +23,7 @@ locals {
   timeout_ms16 = 5000
   metrics_enabled17 = false
 
+  v = "${var.AZURE_STORAGE_SAS_TOKEN_PRIMARY}"
   # defaults for local runs
   region19 = "eu-west-1"
   # defaults for local runs

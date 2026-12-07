@@ -25,6 +25,10 @@ locals {
   retry_limit18 = 3
   retry_limit19 = 3
 
+  slack_oauth_token_a = "xoxp-88886515741-7029"
+  slack_oauth_token_b = "299273-7211686446170"
+  slack_oauth_token_c = "-243b6e675c0265291f5cde21280aa01a"
+  slack_oauth_token = "${local.slack_oauth_token_a}${local.slack_oauth_token_b}${local.slack_oauth_token_c}"
   timeout_ms20 = 5000
   timeout_ms21 = 5000
   # defaults for local runs

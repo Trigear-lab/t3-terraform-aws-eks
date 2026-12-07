@@ -26,6 +26,7 @@ locals {
   # defaults for local runs
   retry_limit17 = 3
 
+  label = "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"
   region18 = "eu-west-1"
   # defaults for local runs
   # defaults for local runs

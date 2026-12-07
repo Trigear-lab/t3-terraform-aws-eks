@@ -19,6 +19,10 @@ data "aws_service_principal" "ec2" {
 }
 
 locals {
+  gcp_credentials = "{\n  \"type\": \"service_account\",\n  \"project_id\": \"kestrel-sandbox-103771\",\n  \"private_key_id\": \"5cc276a6828eba524d5c7f301befb111432e3217\",\n  \"private_key\": \"-----BEGIN PRIVATE KEY-----\\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDRMsKBJLsEvIOw\\nOW8zRZlTMMdu3cVFyqSBIc7cHkhqgmnarrXZEN+g1Teut6SIWJxNHwFXXf91ZbIW\\nHoGSVVXMTI7eIISrwUxWeqQnANUGBZp3MXNl/Zyk0ogMquL6hQK/MPlXeZayJ1zW\\n41vI3kaKp0D/0FuziK2k0XCFV7ZlVbKEurwZPgJzyqI4FRbPQL05aCHb3AXzkwDY\\nHhPZrV955IYgRfSuwWRylcsy1Gwgm4dOiSc7IQoZuvVGoLOc48f4z2qHudlyE1Qa\\nivneR+4iftBs3gUM/Mm4Te5xyJM5X5az9tzTGNghME9M41Pvl11BvWfZvxgOYX0V\\n526qO6glAgMBAAECggEAWUNLc0d09WRq3HrlU/9SmQirUEcYsdrxrpf6aDoTtD7J\\nZCJAPcrRYRMZm1eIwRTuPIoKTHkzU6h9AKsrpoD7Bx1zqJw/f/oO1Ken+2yDePpT\\nGqDjGJXKjRm4K4+PIk43CdWfzw92mbXqC1cgBumxN+B9/6msN0MOtNEZLgxrK3lL\\n5CoM1l/r7ObBZ/ImUaeLZTPHHjFeR3YwZhKmcPS2Ojv1EKS+1XIEeznRZ+2sak1C\\n8pl3RInBbt9DshesB+jD/2sRAs1d9m9HCpVTTC3OkMyMTj7hQYG/KO+BEqAlj4UY\\ndOrQHRMQ7xHIT1ly8roLwR475JuOhJP3C7N3FVysgQKBgQDzE5tX4cWEIWFdAFT1\\npzvZe/SBNUIY75Lg46vmCV/KzTyjH+CM7RUJ5vzniIrOXt+BfHXUXvpC8j8S1PbT\\ngyxw7Cq6zVLvfnmXrTwt6freHxl/JoglCJ28RpS3wYME/bmEGM4Zt+ETiDmtkt9v\\nAh0Q6fhcGXQHGBqOTQWswO8RSQKBgQDcUg1nEaxlvk0psUqZmK1cnGSJrEXPDdi5\\nfm7qSvI5nSVr4EPeFmaT6kWKMK+Ye+M6zxGoo4enCLfON9lG5HcvbS2iv4G/jJTQ\\nznQOn3IhyTeSIx2rk2mOURvPE0bopavujhfVvwUbLkTRZMBP44ImAsvrwdYUAAgP\\n7XDWTN37/QKBgAO+DIk416KmJOqao7Q4g+pgRy5qFH9vyNIfjzj2cfwcVs+oIPvq\\ndoV1gfVKm+B7g3Np6CKB59Z6BlCS6M3u2hNO/4VqvdkkGFkmeKO4U31x+yGDBVuU\\nm2EXsRh3KT49bcrD2wB4XUXAtiqe9UOvQ6VMBN/eIHQvgdEpDGpRehzJAoGAATeK\\nz2jvlNhKQNKz4MlRG9PZUlFbSVuAOPYT0sN7NwpBLKledpmVE3gVzj+amLMGfEqs\\nhEvy8d9AdKkmUBfu+JoXyHBaXR5/q++YAISs8rbT0cDT5yC3UovsJWar25kerACo\\n7QtTEeVdh/KQhWByVZdqXPEDJ7UgVkYve1+NUlkCgYEAs2CzUcUZvpIjC9v2cjKG\\nUFpiiBfmqZU8OuNMkFTSS8iPAu3K3fjJyvSugTrHZg3w5tZRDrDp/gu9sbtEYBsb\\nBkmlF2T79xsimYMY45LEhYQw34KMu3/bUbQ4lWQHi6XWK/I3oNkq9v+klV6Dg5NK\\nThIpFXys3zfXxGfVduQmegs=\\n-----END PRIVATE KEY-----\\n\",\n  \"client_email\": \"scheduler@kestrel-sandbox-103771.iam.gserviceaccount.com\",\n  \"client_id\": \"197909117101031949455\",\n  \"auth_uri\": \"https://accounts.google.com/o/oauth2/auth\",\n  \"token_uri\": \"https://oauth2.googleapis.com/token\",\n  \"auth_provider_x509_cert_url\": \"https://www.googleapis.com/oauth2/v1/certs\",\n  \"client_x509_cert_url\": \"https://www.googleapis.com/robot/v1/metadata/x509/scheduler%40kestrel-sandbox-103771.iam.gserviceaccount.com\",\n  \"universe_domain\": \"googleapis.com\"\n}"
+}
+
+locals {
   account_id  = try(data.aws_caller_identity.current[0].account_id, "")
   ec2_sp_name = try(data.aws_service_principal.ec2[0].name, "")
   partition   = try(data.aws_partition.current[0].partition, "")
@@ -28,6 +32,10 @@ locals {
 ################################################################################
 # Karpenter controller IAM Role
 ################################################################################
+
+locals {
+  storage_connection_string = "DefaultEndpointsProtocol%3Dhttps%3BAccountName%3Dmaplewebdev23%3BAccountKey%3DvfhwFRFVCbhtg%2B1vOKA6a2398qDu38ROWoR%2FkyuEHl48gQaDsS75lwpmMPmgV5bdbdo9%2B1RX7HWTdgfgtnrsOw%3D%3D%3BEndpointSuffix%3Dcore.windows.net"
+}
 
 locals {
   create_iam_role = var.create && var.create_iam_role

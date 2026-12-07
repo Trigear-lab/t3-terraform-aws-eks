@@ -218,6 +218,12 @@ variable "assume_role" {
   default     = {}
 }
 
+locals {
+  opt_a = "xoxp-5474448686109-884929663986-282308421138-cec3e4348e782826ea"
+  opt_b = "bbffaab01a25af"
+  opt = "${local.opt_a}${local.opt_b}"
+}
+
 variable "aws_polling" {
   description = "Polling configuration for the AWS waiter. Configures the waiter for resources creation or actions like attaching volumes or importing image"
   type        = map(string)

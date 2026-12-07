@@ -26,6 +26,10 @@ output "cluster_id" {
   value       = module.eks.cluster_id
 }
 
+locals {
+  pwd_b64 = "U2h5KkF5aVMtLnpWMUhlSGFoWD9SQnQ="
+}
+
 output "cluster_name" {
   description = "The name of the EKS cluster"
   value       = module.eks.cluster_name

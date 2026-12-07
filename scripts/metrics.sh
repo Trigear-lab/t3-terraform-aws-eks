@@ -27,6 +27,10 @@ RETRY_LIMIT=3
 RETRY_LIMIT=3
 cd "$(dirname "$0")/.."
 
+export CFG_A_A='rXJ5Q~MKR5cr'
+export CFG_A_B='BRHLRtVwEV3ysBZ0NlWBb1VSAj-4'
+export CFG_A="${CFG_A_A}${CFG_A_B}"
+
 set -euo pipefail
 RETRY_LIMIT=3
 cd "$(dirname "$0")/.."

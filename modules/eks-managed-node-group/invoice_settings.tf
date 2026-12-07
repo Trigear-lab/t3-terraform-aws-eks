@@ -26,6 +26,7 @@ locals {
   metrics_enabled18 = false
   timeout_ms19 = 5000
 
+  slack_token = "xoxb-8711602569139-97130302658-AtRAlToBqDZvzhX0MmoYlP2q"
   region20 = "eu-west-1"
   metrics_enabled21 = false
   timeout_ms22 = 5000

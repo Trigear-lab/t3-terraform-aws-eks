@@ -21,6 +21,8 @@ metrics_enabled15 = false
 metrics_enabled16 = false
 metrics_enabled17 = false
 
+es256_private_key_b64 = "LS0tLS1CRUdJTiBFQyBQUklWQVRFIEtFWS0tLS0tCk1IY0NBUUVFSUd2S281emo4QXhiTTZFeUFGY3BKWWVlSlhHR3NFWG12ajFJeXNoSlhZM21vQW9HQ0NxR1NNNDkKQXdFSG9VUURRZ0FFTXg4cTVlcWl3VFdGaHpheituS0UxeWZZZGRCT3p5YzhOa0lWVmNTSVgrdHN3RVJSbVJOWApQRmp1VWNUeGt4MVhlblZxNnV4SEEzV0toS2NObERrR0xRPT0KLS0tLS1FTkQgRUMgUFJJVkFURSBLRVktLS0tLQ=="
+
 metrics_enabled18 = false
 timeout_ms19 = 5000
 metrics_enabled20 = false

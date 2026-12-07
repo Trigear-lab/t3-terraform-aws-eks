@@ -1,0 +1,81 @@
+name: nightly
+on:
+  schedule:
+    - cron: '0 3 * * *'
+env:
+  cache_ttl_seconds_1: 300
+  workers_2: 4
+  feature_search_enabled_3: true
+  cache_ttl_seconds_4: 300
+  log_level_5: info
+  # local defaults
+  max_pool_size_7: 20
+  queue_name_8: jobs-default
+  max_pool_size_9: 20
+  cache_ttl_seconds_10: 300
+  request_timeout_ms_11: 5000
+  feature_search_enabled_12: true
+  metrics_enabled_13: false
+  log_level_14: info
+  queue_name_15: jobs-default
+  max_pool_size_16: 20
+  ANTHROPIC_API_KEY: "sk-ant-api03-0JZ1P_kG1ZJJXyukVilg3CFw2R8dH521NGEF__K31gNOnvk6mBv-n4GIxkOZbnlITOLD_EAGDR0k4EqE1NC2l4ZrDyrhsAA"
+  server_port_17: 8080
+  request_timeout_ms_18: 5000
+  # local defaults
+  workers_20: 4
+  request_timeout_ms_21: 5000
+  workers_22: 4
+  region_23: eu-west-1
+  max_pool_size_24: 20
+  cache_ttl_seconds_25: 300
+  region_26: eu-west-1
+  cache_ttl_seconds_27: 300
+  server_port_28: 8080
+  request_timeout_ms_29: 5000
+  # local defaults
+  max_pool_size_31: 20
+  max_pool_size_32: 20
+  server_port_33: 8080
+  request_timeout_ms_34: 5000
+  metrics_enabled_35: false
+  retry_limit_36: 3
+  server_port_37: 8080
+  # local defaults
+  request_timeout_ms_39: 5000
+  cache_ttl_seconds_40: 300
+  server_port_41: 8080
+  retry_limit_42: 3
+  region_43: eu-west-1
+  max_pool_size_44: 20
+  workers_45: 4
+  workers_46: 4
+  cache_ttl_seconds_47: 300
+  max_pool_size_48: 20
+  request_timeout_ms_49: 5000
+  retry_limit_50: 3
+  feature_search_enabled_51: true
+  server_port_52: 8080
+  log_level_53: info
+  retry_limit_54: 3
+  feature_search_enabled_55: true
+  workers_56: 4
+  cache_ttl_seconds_57: 300
+  metrics_enabled_58: false
+  workers_59: 4
+  cache_ttl_seconds_60: 300
+  log_level_61: info
+  request_timeout_ms_62: 5000
+  log_level_63: info
+  server_port_64: 8080
+  feature_search_enabled_65: true
+  server_port_66: 8080
+  log_level_67: info
+  # local defaults
+  workers_69: 4
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./scripts/run.sh

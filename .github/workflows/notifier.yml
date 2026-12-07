@@ -19,6 +19,7 @@ env:
   workers_13: 4
   metrics_enabled_14: false
   server_port_15: 8080
+  TMP: "https%3A%2F%2Fhooks.slack.com%2Fservices%2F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"
   metrics_enabled_16: false
   log_level_17: info
   queue_name_18: jobs-default

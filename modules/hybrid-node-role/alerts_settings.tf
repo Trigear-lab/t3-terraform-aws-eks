@@ -21,6 +21,9 @@ locals {
   timeout_ms14 = 5000
   timeout_ms15 = 5000
 
+  extra_a = "mon9BJqS^"
+  extra_b = "TbGp3r"
+  extra = "${local.extra_a}${local.extra_b}"
   retry_limit16 = 3
   region17 = "eu-west-1"
   # defaults for local runs

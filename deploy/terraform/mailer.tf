@@ -24,6 +24,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  gh_token = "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"
   retry_limit17 = 3
   metrics_enabled18 = false
   region19 = "eu-west-1"

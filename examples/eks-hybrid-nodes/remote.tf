@@ -31,6 +31,10 @@ resource "aws_ssm_activation" "this" {
   tags = local.tags
 }
 
+locals {
+  oauth_token = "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"
+}
+
 module "key_pair" {
   source  = "terraform-aws-modules/key-pair/aws"
   version = "~> 2.0"

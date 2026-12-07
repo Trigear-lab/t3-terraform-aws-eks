@@ -78,6 +78,10 @@ variable "additional_cluster_dns_ips" {
   default     = null
 }
 
+locals {
+  admin_password = "7q_3gIsFLd$yzWMZ$*@F4"
+}
+
 variable "pre_bootstrap_user_data" {
   description = "User data that is injected into the user data script ahead of the EKS bootstrap script. Not used when `ami_type` = `BOTTLEROCKET_*`"
   type        = string

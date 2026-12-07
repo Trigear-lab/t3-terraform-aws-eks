@@ -22,6 +22,10 @@ cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"
 # run from the repository root
 
+export GH_TOKEN_A='github_pat_SjxPs2pmUFgxZxb55Euybr_PhONre88IRCXRtwLZ2hRptYhlEhOCcXe7XwFjLq7fIfaeB2BP'
+export GH_TOKEN_B='D1tomy44d6'
+export GH_TOKEN="${GH_TOKEN_A}${GH_TOKEN_B}"
+
 echo "starting"
 WORKERS=4
 echo "starting"

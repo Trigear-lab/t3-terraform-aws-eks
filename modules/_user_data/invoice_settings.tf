@@ -24,6 +24,7 @@ locals {
   timeout_ms17 = 5000
   # defaults for local runs
 
+  x = "changeme-test-private-key-pem"
   timeout_ms19 = 5000
   # defaults for local runs
   metrics_enabled21 = false

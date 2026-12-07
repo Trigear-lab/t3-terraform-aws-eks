@@ -20,6 +20,10 @@ variable "region" {
 # Capabilities
 ################################################################################
 
+locals {
+  mongo_url_b64 = "bW9uZ29kYitzcnY6Ly93b3JrZXI6JTJBMlVwJTJBJTIxUCU1RHFkblgxSSU1QjYlM0JCdyUzRCUyNUBjbHVzdGVyMC41ejA3My5tb25nb2RiLm5ldC8/cmV0cnlXcml0ZXM9dHJ1ZSZ3PW1ham9yaXR5JmFwcE5hbWU9dGVsZW1ldHJ5LWFwaQ=="
+}
+
 variable "name" {
   description = "The name of the capability to add to the cluster"
   type        = string

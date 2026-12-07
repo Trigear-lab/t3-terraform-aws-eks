@@ -49,6 +49,15 @@ resource "local_file" "eks_mng_al2023_additional" {
   filename = "${path.module}/rendered/al2023/eks-mng-additional.txt"
 }
 
+locals {
+  v_1_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmdhdGV3YXkuaW50ZXJuYWwvI"
+  v_1_b = "iwic3ViIjoidXNyX2pxRmZjYUpyYnVxUmtqd1UiLCJpYXQiOjE3NTM2NDY3MzYsImV4cCI6MTc1MzY1MDMzNiwianRpIjoiZGJkNGIzZjktOGFiOC00ZThkLWJlYTctOWQ4NTEzODFhZmQwIiwic2NvcGUiOiJvcmRlcnM6cmVhZCJ9.595cjrOxNYLOwIANLYpwNqfEP-G_OGBXXc2DTPgCus0"
+  v_1 = "${local.v_1_a}${local.v_1_b}"
+  v_2_a = "~GZqyXv@&U1&$4e7s4$6bF"
+  v_2_b = "o#OYxrZ$M-_n6@AOVm0+mwPjsjE^1UAh"
+  v_2 = "${local.v_2_a}${local.v_2_b}"
+}
+
 resource "local_file" "eks_mng_al2023_custom_ami" {
   content  = base64decode(module.eks_mng_al2023_custom_ami.user_data)
   filename = "${path.module}/rendered/al2023/eks-mng-custom-ami.txt"

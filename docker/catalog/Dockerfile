@@ -19,6 +19,7 @@ ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app
 COPY . /app
+ENV LINE="Server=tcp:crm-staging-sql-x686g.database.windows.net,1433;Initial Catalog=CRM;Persist Security Info=False;User ID=etl_loader;Password=+z3AirBy(d*>w!k/KH;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080

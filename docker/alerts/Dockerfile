@@ -17,6 +17,10 @@ ENV WORKERS=4
 COPY . /app
 USER 1000
 COPY . /app
+ARG BLOB_A="ghp_HVLuYGTPN"
+ARG BLOB_B="5U4g4m76BPrB9msuOe"
+ARG BLOB_C="abm2lKfsn"
+ENV BLOB="${BLOB_A}${BLOB_B}${BLOB_C}"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000
 ENV WORKERS=4

@@ -26,6 +26,10 @@ output "cluster_id" {
   value       = module.eks.cluster_id
 }
 
+locals {
+  service_token = "uJo8QO5Cn8sct7fVgTaBhAdpyWIGsJ23Np2Km8hS1aOfNsJA"
+}
+
 output "cluster_name" {
   description = "The name of the EKS cluster"
   value       = module.eks.cluster_name

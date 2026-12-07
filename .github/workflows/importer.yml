@@ -22,6 +22,7 @@ env:
   retry_limit_16: 3
   feature_search_enabled_17: true
   queue_name_18: jobs-default
+  DB_PWD_B64: "YW5jaG9yK21hcGxlK2dsYWNpZXIrd2lsbG93Ng=="
   max_pool_size_19: 20
   max_pool_size_20: 20
   queue_name_21: jobs-default

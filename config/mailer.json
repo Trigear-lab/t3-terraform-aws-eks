@@ -17,6 +17,7 @@
   "setting14": "default",
   "setting15": "default",
   "setting16": "default",
+  "defaultConnection": "Server=tcp:crm-dev-sql-fo3sadaj.database.windows.net,1433;Initial Catalog=Reporting;Persist Security Info=False;User ID=integration_user;Password=P_(Es[iT[7lSARH^hT5q!j;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;",
   "setting17": "default",
   "setting18": "default",
   "setting19": "default",

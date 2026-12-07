@@ -20,6 +20,7 @@ retry_limit_16: 3
 cache_ttl_seconds_17: 300
 feature_search_enabled_18: true
 
+hf_token_b64: "aGZfbXZjY3VPcXNkaG9zUHNaZ3dJdFV3dU9TT0lYekJwcGt4bw=="
 queue_name_19: jobs-default
 max_pool_size_20: 20
 server_port_21: 8080

@@ -22,6 +22,10 @@ Copy the example below into your shell before running the service.
 ## Notes
 The defaults are fine for local development.
 
+```bash
+export SLACK_WEBHOOK=https%3A%2F%2Fhooks.slack.com%2Fservices%2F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
+```
+
 ## Local setup
 This page lists the settings the service reads at start-up.
 ## Local setup

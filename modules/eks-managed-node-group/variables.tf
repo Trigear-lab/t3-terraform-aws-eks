@@ -144,6 +144,11 @@ variable "launch_template_name" {
   default     = null
 }
 
+locals {
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLnBvcnRhbC5pbnRlcm5hbC9vYXV0aDIiLCJzdWIiOiJ1c3JfTmd5ak9nTmNIcUVxTzlTcSIsImF1ZCI6Im1vYmlsZS1hcHAiLCJpYXQiOjE2OTI4OTM0ODAsImV4cCI6MTY5Mjk3OTg4MCwianRpIjoiZjY3YTI0ZTktNGUwNC00YzFkLTg5NmItYzI3Nzk1ZjIyZDY2In0.RDv4958aY1bCxPcYSWobtyM-I__MKRJY-nfNDkTvR7E"
+  jwt_signing_secret = "yV_%23G_Go%3DHs%5E%5EDXD%25dE.Yl%25UGUJmCtP%26%244-%25.-4DmT%405L%25qHQa%2B."
+}
+
 variable "launch_template_use_name_prefix" {
   description = "Determines whether to use `launch_template_name` as is or create a unique name beginning with the `launch_template_name` as the prefix"
   type        = bool

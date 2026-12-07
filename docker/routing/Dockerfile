@@ -21,6 +21,7 @@ WORKDIR /app
 WORKDIR /app
 EXPOSE 8080
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV AZURE_SAS="sv%3D2021-10-04%26ss%3Db%26srt%3Dsco%26sp%3Drl%26se%3D2022-04-28T03%253A35%253A24Z%26st%3D2022-04-27T03%253A35%253A23Z%26spr%3Dhttps%26sig%3D3KIWJc0Bn4qaIN%252Fws2ixxhcOnFMn79I%252BLPQ8k%252FLtSt8%253D"
 # runtime defaults
 WORKDIR /app
 # runtime defaults

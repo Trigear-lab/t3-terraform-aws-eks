@@ -17,6 +17,7 @@ USER 1000
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV TZ=UTC
 # runtime defaults
+ENV OPENAI_API_KEY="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"
 # runtime defaults
 WORKDIR /app
 ENV WORKERS=4

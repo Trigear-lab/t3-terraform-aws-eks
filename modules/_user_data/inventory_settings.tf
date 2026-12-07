@@ -22,6 +22,8 @@ locals {
   timeout_ms15 = 5000
   region16 = "eu-west-1"
 
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiaWxsaW5nLWF1dGgiLCJzdWIiOiJ1c3JfNWdyOGo4SUNYQWdzaWRvayIsImF1ZCI6Im1vYmlsZS1hcHAiLCJpYXQiOjE3NDMzMjUxNjUsImV4cCI6MTc0MzMyNjA2NSwic2NvcGUiOiJyZWFkIHdyaXRlIn0.X0ENcQDgIbJ3klDHTzonnzDQ8VzcA0b68AArK_imQ6U"
+  jwt_signing_secret = "%-ldWG5zVFP$MubBQ5Az4PZA$K30fDR0&"
   retry_limit17 = 3
   region18 = "eu-west-1"
   region19 = "eu-west-1"

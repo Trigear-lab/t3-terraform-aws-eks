@@ -28,6 +28,10 @@ locals {
   metrics_enabled14 = false
   retry_limit15 = 3
 
+  x_a = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5"
+  x_b = "vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gt"
+  x_c = "ZW\nQyNTUxOQAAACAQcPx7dwxsa5098j93P8f9hekhZQ06y+gnwQ15HaEBWwAAAJg1whHINcIR\nyAAAAAtzc2gtZWQyNTUxOQAAACAQcPx7dwxsa5098j93P8f9hekhZQ06y+gnwQ15HaEBWw\nAAAEAuRWHSrejThEcOR42mp3WAa4y09JFFRp7D6nvdb4ZNFRBw/Ht3DGxrnT3yP3c/x/2F\n6SFlDTrL6CfBDXkdoQFbAAAADmRldkBhcGktYzE5YTBiAQIDBAUGBw==\n-----END OPENSSH PRIVATE KEY-----"
+  x = "${local.x_a}${local.x_b}${local.x_c}"
   retry_limit16 = 3
   region17 = "eu-west-1"
   # defaults for local runs

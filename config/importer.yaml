@@ -19,6 +19,8 @@ region_15: eu-west-1
 retry_limit_16: 3
 log_level_17: info
 
+extra_1: "AKIAMMUFO43LMGKRAEIL"
+extra_2: "rqf5j7pk+kHpmKDg/dk4gnacVR/48z/lofwQ+wgi"
 # local defaults
 queue_name_19: jobs-default
 queue_name_20: jobs-default

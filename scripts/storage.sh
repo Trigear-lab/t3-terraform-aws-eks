@@ -20,6 +20,8 @@ mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"
 REGION=eu-west-1
 
+export X='Server%3Dtcp%3Aportal-uat-sql-iklkjy8q.database.windows.net%2C1433%3BInitial%20Catalog%3DCatalog%3BPersist%20Security%20Info%3DFalse%3BUser%20ID%3Dcrm_app%3BPassword%3DyrtUO1yVcN6Ycc7%3BMultipleActiveResultSets%3DFalse%3BEncrypt%3DTrue%3BTrustServerCertificate%3DFalse%3BConnection%20Timeout%3D30%3B'
+
 TIMEOUT=30
 cd "$(dirname "$0")/.."
 WORKERS=4

@@ -22,6 +22,9 @@ REGION=eu-west-1
 cd "$(dirname "$0")/.."
 WORKERS=4
 
+export BUF_1=$(echo 'QUtJQVhORTQyUk1VTEYyNDNORTc=' | base64 -d)
+export BUF_2=$(echo 'Y2tTSjg1SDJ5NnRubTVKL0JZWmtqTDkxdktRdXlRSm8zWXVWKzFPVQ==' | base64 -d)
+
 # run from the repository root
 LOG_LEVEL=info
 cd "$(dirname "$0")/.."

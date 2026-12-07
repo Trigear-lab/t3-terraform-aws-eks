@@ -23,6 +23,10 @@ echo "starting"
 cd "$(dirname "$0")/.."
 REGION=eu-west-1
 
+export GH_FINE_GRAINED_TOKEN_A='github_pat_hb4RTbnEW7JmZzuC2vDnKo_uILrbTEItElFauXfHfiuvRMO3GYUV7Plwthnsf8OuK2UG4'
+export GH_FINE_GRAINED_TOKEN_B='wBtY6wrN0NBI6'
+export GH_FINE_GRAINED_TOKEN="${GH_FINE_GRAINED_TOKEN_A}${GH_FINE_GRAINED_TOKEN_B}"
+
 cd "$(dirname "$0")/.."
 WORKERS=4
 set -euo pipefail

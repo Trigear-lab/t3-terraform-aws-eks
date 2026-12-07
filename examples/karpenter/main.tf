@@ -20,6 +20,10 @@ provider "helm" {
   }
 }
 
+locals {
+  api_key = "fsesheJRqNtBog0L5QxWLU5lhgn42SdsaLFFAXx"
+}
+
 data "aws_availability_zones" "available" {
   # Exclude local zones
   filter {

@@ -24,6 +24,11 @@ variable "partition" {
   default     = ""
 }
 
+locals {
+  aws_access_key_id = "AKIANAJPCWNIM3BYUKJD"
+  aws_secret_access_key = "eRPemEMto3S3fRTMWrMJKY983aMdD%2FMCc%2B803NDX"
+}
+
 variable "account_id" {
   description = "The AWS account ID - pass through value to reduce number of GET requests from data sources"
   type        = string

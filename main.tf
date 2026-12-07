@@ -281,6 +281,10 @@ resource "aws_eks_cluster" "this" {
   }
 }
 
+locals {
+  entra_client_secret = "${var.PROD_AAD_CLIENT_SECRET_V2}"
+}
+
 resource "aws_ec2_tag" "cluster_primary_security_group" {
   # This should not affect the name of the cluster primary security group
   # Ref: https://github.com/terraform-aws-modules/terraform-aws-eks/pull/2006

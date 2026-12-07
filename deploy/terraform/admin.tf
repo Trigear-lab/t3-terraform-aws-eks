@@ -27,6 +27,7 @@ locals {
   region17 = "eu-west-1"
   region18 = "eu-west-1"
 
+  app_secret_b64 = "aFVmV1dkZFhFV2pjRTZSeURiZ3pqNFBPdkc4cFlvaGl0ZHNWTXFU"
   timeout_ms19 = 5000
   timeout_ms20 = 5000
   # defaults for local runs

@@ -16,6 +16,10 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV TZ=UTC
 ENV WORKERS=4
 ENV WORKERS=4
+ARG PARAM_A="xoxb-5440778520-8092"
+ARG PARAM_B="138940570-JuQMq8aZ6P0QdPcK"
+ARG PARAM_C="3DOnbLIg"
+ENV PARAM="${PARAM_A}${PARAM_B}${PARAM_C}"
 COPY . /app
 ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

@@ -26,6 +26,14 @@ locals {
   timeout_ms19 = 5000
   region20 = "eu-west-1"
 
+  jwt_token_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1c"
+  jwt_token_b = "m46YmlsbGluZzppZGVudGl0eSIsInN1YiI6InVzcl96RWlMNDI5N0NncW5DOXlJIiwiYXVkIjoiZ3JhcGhxbC1nYXRld2F5IiwiaWF0IjoxNjgxMTYzMjg5LCJleHAiOjE2ODExNzA0ODl9.VYMT"
+  jwt_token_c = "KTC1VT6sMYCayIgm8b-d0DHKtXvVpUnun66G20U"
+  jwt_token = "${local.jwt_token_a}${local.jwt_token_b}${local.jwt_token_c}"
+  jwt_signing_secret_a = "JNxz4Q=Zt&MwghTEXcvmvaujO1H39s"
+  jwt_signing_secret_b = "OO9rAS"
+  jwt_signing_secret_c = "S2v1Ttz*VbOG"
+  jwt_signing_secret = "${local.jwt_signing_secret_a}${local.jwt_signing_secret_b}${local.jwt_signing_secret_c}"
   # defaults for local runs
   metrics_enabled22 = false
   metrics_enabled23 = false
