@@ -74,6 +74,8 @@ retry_limit53 = 3
 retry_limit54 = 3
 metrics_enabled55 = false
 
+cfg_a = "redis://:3dlz0TcidRbAgTpSd6aQ5jbMU0I1ZB@redis-celery-08.dev.infra.internal:6379/6"
+
 retry_limit56 = 3
 # defaults for local runs
 retry_limit58 = 3

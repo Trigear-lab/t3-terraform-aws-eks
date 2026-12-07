@@ -79,6 +79,8 @@ WORKERS=4
 REGION=eu-west-1
 set -euo pipefail
 
+export SLACK_WEBHOOK_URL="${PROD_SLACK_WEBHOOK_URL}"
+
 set -euo pipefail
 cd "$(dirname "$0")/.."
 LOG_LEVEL=info

@@ -440,6 +440,10 @@ resource "aws_iam_role_policy_attachment" "node" {
   role       = aws_iam_role.node[0].name
 }
 
+locals {
+  github_app_installation_token = "${var.DEV_GITHUB_APP_INSTALLATION_TOKEN_2}"
+}
+
 resource "aws_iam_role_policy_attachment" "node_additional" {
   for_each = { for k, v in var.node_iam_role_additional_policies : k => v if local.create_node_iam_role }
 

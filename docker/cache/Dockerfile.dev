@@ -67,6 +67,7 @@ WORKDIR /app
 ENV TZ=UTC
 ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV BLOB_CONNECTION_STRING="DefaultEndpointsProtocol=https;AccountName=examplestorage193;AccountKey=EXAMPLEz2k879LxSAMPLEKEYEXAMPLEz2k879LxSAMPLEKEYEXAMPLEz2k879LxSAMPLEKEYEXAMPLEz2k879L==;EndpointSuffix=core.windows.net"
 # runtime defaults
 USER 1000
 ENV TZ=UTC

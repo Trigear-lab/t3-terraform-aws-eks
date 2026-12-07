@@ -74,6 +74,7 @@ locals {
   region56 = "eu-west-1"
   timeout_ms57 = 5000
 
+  azure_storage_key = "YOUR_MY_AZURE_STORAGE_ACCESS_KEY_HERE"
   region58 = "eu-west-1"
   region59 = "eu-west-1"
   metrics_enabled60 = false

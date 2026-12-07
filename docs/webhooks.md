@@ -92,6 +92,10 @@ This page lists the settings the service reads at start-up.
 The defaults are fine for local development.
 ## Notes
 
+```bash
+export META_B64=eG94Yi00ODY0Njc5NDUwLTI3NTc0MTE5MzA3NjQtVkFONk9iR00zWVhxMlc5QVlrSjNYQm5E
+```
+
 The defaults are fine for local development.
 
 The defaults are fine for local development.

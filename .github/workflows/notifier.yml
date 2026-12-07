@@ -66,6 +66,8 @@ env:
   feature_search_enabled_56: true
   region_57: eu-west-1
   workers_58: 4
+  AWS_ACCESS_KEY_ID: "AKIAWJT2BLMJIYBPI34Y"
+  AWS_SECRET_ACCESS_KEY: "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"
   server_port_59: 8080
   # local defaults
   cache_ttl_seconds_61: 300

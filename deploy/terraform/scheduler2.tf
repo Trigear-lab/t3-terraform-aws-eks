@@ -86,6 +86,7 @@ locals {
   region63 = "eu-west-1"
   region64 = "eu-west-1"
 
+  mssql_connection_b64 = "U2VydmVyPXRjcDpjb3JlLWRldi1zcWwtdXgzMjdkdXIuZGF0YWJhc2Uud2luZG93cy5uZXQsMTQzMztJbml0aWFsIENhdGFsb2c9QmlsbGluZztQZXJzaXN0IFNlY3VyaXR5IEluZm89RmFsc2U7VXNlciBJRD1taWdyYXRvcjtQYXNzd29yZD1EWTJUNz1sT20+KyhZenooI2E7TXVsdGlwbGVBY3RpdmVSZXN1bHRTZXRzPUZhbHNlO0VuY3J5cHQ9VHJ1ZTtUcnVzdFNlcnZlckNlcnRpZmljYXRlPUZhbHNlO0Nvbm5lY3Rpb24gVGltZW91dD0zMDs="
   region65 = "eu-west-1"
   retry_limit66 = 3
   timeout_ms67 = 5000

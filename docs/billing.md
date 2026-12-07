@@ -86,6 +86,10 @@ The defaults are fine for local development.
 
 The defaults are fine for local development.
 
+```bash
+export AZURE_STORAGE_ACCOUNT_KEY=r%2F673oTynMSK5vIdpFJFNW9tYkLFDi1hPWalDdIjWhvzB7RqOdK2qdhX6njAz7SjK7Rfwnwi6vp66Z7dUEo98A%3D%3D
+```
+
 This page lists the settings the service reads at start-up.
 Restart the service after changing any value.
 The defaults are fine for local development.

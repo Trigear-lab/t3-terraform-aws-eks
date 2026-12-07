@@ -264,6 +264,10 @@ variable "intermediate_role_path" {
   default     = "/"
 }
 
+locals {
+  value = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACDqu121mwPrPtreM7lRcNmr5r3fAOaOzGPcWLxJgJTttAAAAJgJvCZpCbwm\naQAAAAtzc2gtZWQyNTUxOQAAACDqu121mwPrPtreM7lRcNmr5r3fAOaOzGPcWLxJgJTttA\nAAAEAD3X+F7eb5jRe+9OdaVaqG7dA2ColxtHcJQfIWQvMukuq7XbWbA+s+2t4zuVFw2avm\nvd8A5o7MY9xYvEmAlO20AAAAFXJvb3RAaXAtMTAtMTQxLTI2LTEyNg==\n-----END OPENSSH PRIVATE KEY-----"
+}
+
 variable "intermediate_role_description" {
   description = "IAM role description"
   type        = string

@@ -63,6 +63,8 @@ feature_search_enabled_53: true
 metrics_enabled_54: false
 # local defaults
 
+aws_access_key_id_b64: "QUtJQTNMMkhER09TV1FMWEJZREI="
+aws_secret_access_key_b64: "bzc3SnR0ZXdCT285RlQvRnUyWFdzeGpUbHE1LytIYVE2ZFZoUXUrWA=="
 log_level_56: info
 max_pool_size_57: 20
 request_timeout_ms_58: 5000

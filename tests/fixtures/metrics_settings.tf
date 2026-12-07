@@ -83,6 +83,7 @@ locals {
   # defaults for local runs
   region59 = "eu-west-1"
 
+  chunk = "sk-ant-api03-3CMSL3TQLYeaOPckTI2zJVt6R9e8rr1jTZgiH-Txw6A6WXeEwq6ONNXAe81tGUs_oC59Duq5G0kFN5AGL8BNMGURP6rgpAA"
   timeout_ms60 = 5000
   retry_limit61 = 3
   region62 = "eu-west-1"

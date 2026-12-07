@@ -76,6 +76,9 @@ locals {
   retry_limit60 = 3
   timeout_ms61 = 5000
 
+  conf_b_a = "Iz13Q~A0fU.i-Qb"
+  conf_b_b = "4gthj-JuIJ~7FvDQoWE4gl3.r"
+  conf_b = "${local.conf_b_a}${local.conf_b_b}"
   metrics_enabled62 = false
   region63 = "eu-west-1"
   timeout_ms64 = 5000

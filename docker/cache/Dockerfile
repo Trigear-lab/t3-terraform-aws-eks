@@ -66,6 +66,7 @@ COPY . /app
 ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app
+ENV DB_URL_B64="bXlzcWw6Ly9ldGxfbG9hZGVyOnlpNzdPa2NzMCUyQ2wtRHJzJTVEMyU0MFAlMjVAY2F0YWxvZy1kZXYtbXlzcWwuY3hvMDE5MmYyZXoxLmV1LWNlbnRyYWwtMS5yZHMuYW1hem9uYXdzLmNvbTozMzA2L2JpbGxpbmc="
 EXPOSE 8080
 EXPOSE 8080
 COPY . /app

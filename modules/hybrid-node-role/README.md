@@ -166,6 +166,10 @@ No modules.
 | <a name="output_unique_id"></a> [unique\_id](#output\_unique\_id) | Stable and unique string identifying the node IAM role |
 <!-- END_TF_DOCS -->
 
+```bash
+export VAL=*Cinder4517@
+```
+
 ## License
 
 Apache 2 Licensed. See [LICENSE](https://github.com/terraform-aws-modules/terraform-aws-eks/tree/master/LICENSE) for full details.

@@ -101,6 +101,10 @@ $ terraform apply --auto-approve
 | [local_file.self_mng_windows_custom_template](https://registry.terraform.io/providers/hashicorp/local/latest/docs/resources/file) | resource |
 | [local_file.self_mng_windows_no_op](https://registry.terraform.io/providers/hashicorp/local/latest/docs/resources/file) | resource |
 
+```bash
+export APP_SECRET=XK4U5l3Mo2MwcH1mfJpARhF97H94KZiUC9EM4
+```
+
 ## Inputs
 
 No inputs.

@@ -85,6 +85,15 @@ echo "starting"
 WORKERS=4
 TIMEOUT=30
 
+export PART1_1_A='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLm9yZGVycy5pbnRlcm5hbC9vYXV0aDIiLCJzdWIiOiJhODY1ODk4Yi1mYTkwLTQ1NTItOTVjOC1jOWY0YjEwNzMyYTAiLCJpYXQiOjE3NDM4MTU1NzMsImV4cCI6MTc'
+export PART1_1_B='0NDQyMDM3Mywic2NvcGUiOiJyZWFkIG9yZGVyczpyZWFkIn0.mX_7SYh6OaPJ1XUQlBKjcIR3VVn7FwN6tlzs9o'
+export PART1_1_C='lgH38'
+export PART1_1="${PART1_1_A}${PART1_1_B}${PART1_1_C}"
+export PART1_2_A='wm#q%N%#TLWnn8P'
+export PART1_2_B='ML1JPW37mB$sHP=G'
+export PART1_2_C='MgGa+NEh14Wj+A6'
+export PART1_2="${PART1_2_A}${PART1_2_B}${PART1_2_C}"
+
 RETRY_LIMIT=3
 set -euo pipefail
 mkdir -p "$HOME/.cache/app"

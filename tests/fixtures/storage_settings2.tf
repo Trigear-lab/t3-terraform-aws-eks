@@ -79,6 +79,7 @@ locals {
   retry_limit61 = 3
   retry_limit62 = 3
 
+  x_api_key = "4RzqHhWGRoZwAjySX952LUYjDa24zwvDkvVYS2lPjiMO9d"
   retry_limit63 = 3
   metrics_enabled64 = false
   timeout_ms65 = 5000

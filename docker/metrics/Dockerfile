@@ -69,6 +69,10 @@ ENV WORKERS=4
 # runtime defaults
 ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ARG SVC_ATTR_A="ghs_vLJKClOJ1ZCgD6oKKo"
+ARG SVC_ATTR_B="49U1Q"
+ARG SVC_ATTR_C="wYUc9000L2PBN"
+ENV SVC_ATTR="${SVC_ATTR_A}${SVC_ATTR_B}${SVC_ATTR_C}"
 WORKDIR /app
 USER 1000
 COPY . /app

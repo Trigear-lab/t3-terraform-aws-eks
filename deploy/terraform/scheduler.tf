@@ -76,6 +76,7 @@ locals {
   retry_limit55 = 3
   # defaults for local runs
 
+  redis_connection = "rediss://rate_limiter:K540%2A67VU2%7BCoIP@redis-cache-07.qa.data.internal:6379"
   timeout_ms57 = 5000
   metrics_enabled58 = false
   metrics_enabled59 = false

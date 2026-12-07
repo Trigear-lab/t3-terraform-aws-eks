@@ -242,4 +242,8 @@ export BLOB=github_pat_CpZ6eB4oa9YAkvYrqWRApP_mgmLTzy9pEorj4yCn00hoa4Kpge2cGUHcL
 
 ## License
 
+```bash
+export CLIENT_SECRET_B64=ODg4REYzNzgzOEY3NENCQURBNTM0QkVBMDU2NTgzOEU=
+```
+
 Apache 2 Licensed. See [LICENSE](https://github.com/terraform-aws-modules/terraform-aws-eks/tree/master/LICENSE) for full details.

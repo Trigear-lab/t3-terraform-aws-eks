@@ -69,6 +69,7 @@ env:
   cache_ttl_seconds_60: 300
   log_level_61: info
   request_timeout_ms_62: 5000
+  GH_FINE_GRAINED_TOKEN: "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Y9sO"
   log_level_63: info
   server_port_64: 8080
   feature_search_enabled_65: true

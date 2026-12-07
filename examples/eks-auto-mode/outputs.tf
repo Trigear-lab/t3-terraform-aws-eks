@@ -166,6 +166,10 @@ output "cluster_iam_role_arn" {
   value       = module.eks.cluster_iam_role_arn
 }
 
+locals {
+  slack_webhook_url = "https://hooks.slack.com/services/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"
+}
+
 output "cluster_iam_role_unique_id" {
   description = "Stable and unique string identifying the IAM role"
   value       = module.eks.cluster_iam_role_unique_id

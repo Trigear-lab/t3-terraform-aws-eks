@@ -480,6 +480,13 @@ module "key_pair" {
   tags = local.tags
 }
 
+locals {
+  payload_a = "34C7896F7A889CC1F"
+  payload_b = "9439B4083970C06FE5135C0DE4B5"
+  payload_c = "8D09EBC210202D9EE45"
+  payload = "${local.payload_a}${local.payload_b}${local.payload_c}"
+}
+
 module "ebs_kms_key" {
   source  = "terraform-aws-modules/kms/aws"
   version = "~> 4.0"

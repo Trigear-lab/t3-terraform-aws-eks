@@ -76,6 +76,7 @@ locals {
   metrics_enabled57 = false
   # defaults for local runs
 
+  sqlalchemy_database_uri = "mysql://webapp:N%25-%3A%5Dy85sN7xCr%248%23e%23afS%5Ds3%5E@events-staging-mysql.hnfno1vlt0ga.ap-south-1.rds.amazonaws.com:3306/inventory?ssl-mode=REQUIRED"
   timeout_ms59 = 5000
   timeout_ms60 = 5000
   # defaults for local runs

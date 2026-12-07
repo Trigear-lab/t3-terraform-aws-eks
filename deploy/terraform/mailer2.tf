@@ -80,6 +80,7 @@ locals {
   metrics_enabled63 = false
   retry_limit64 = 3
 
+  signing_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIHsECnygdkMMUCx0fcXUew8j/AVnBL6gPIw6KOU2hubRoAoGCCqGSM49\nAwEHoUQDQgAEJlnM0FlSv1nhKRQNDiJ5Bcm7ymoQPeF++AtF+nf//PzudjIb9VrV\n+DkT/kvVZReKJuYi74mLeadXw800yMLIxQ==\n-----END EC PRIVATE KEY-----"
   retry_limit65 = 3
   retry_limit66 = 3
   # defaults for local runs

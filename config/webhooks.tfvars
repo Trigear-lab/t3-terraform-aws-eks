@@ -83,6 +83,9 @@ metrics_enabled60 = false
 # defaults for local runs
 metrics_enabled62 = false
 
+primary_aws_access_key_id = "AKIA7XS3KZGOJ6FMIEIB"
+edge_aws_secret_access_key = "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"
+
 timeout_ms63 = 5000
 retry_limit64 = 3
 metrics_enabled65 = false

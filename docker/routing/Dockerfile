@@ -72,6 +72,7 @@ ENV WORKERS=4
 ENV WORKERS=4
 ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV CONNECTION_STRINGS_DEFAULT_CONNECTION="Data%20Source%3Dtcp%3Asql-inventory-03.staging.data.internal%2C1433%3BInitial%20Catalog%3DHangfireDb%3BUser%20ID%3Dhangfire%3BPassword%3Dzn%3FqREi%2AtxYtB_WW%3FE%28oJ%3CqYq%3F0BK4sk%3BMultipleActiveResultSets%3Dtrue"
 COPY . /app
 # runtime defaults
 ENV LOG_LEVEL=info

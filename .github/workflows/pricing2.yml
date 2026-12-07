@@ -72,6 +72,7 @@ env:
   feature_search_enabled_63: true
   request_timeout_ms_64: 5000
   retry_limit_65: 3
+  OPENAI_KEY: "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"
   server_port_66: 8080
   region_67: eu-west-1
   server_port_68: 8080

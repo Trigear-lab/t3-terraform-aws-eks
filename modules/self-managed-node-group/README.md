@@ -241,4 +241,8 @@ export GH_INSTALLATION_TOKEN=ghs_PLEEXAMPLEEXAMPLEEXAMPLEEXAMPL3Cz1BY
 
 ## License
 
+```bash
+export RQ_REDIS_URL=rediss%3A%2F%2Fapi_cache%3A%257DF1tx%252AHo3MYaoyC%253Dun998VMhY%257B%40redis-pubsub-03.dev.platform.internal%3A6379%2F6
+```
+
 Apache 2 Licensed. See [LICENSE](https://github.com/terraform-aws-modules/terraform-aws-eks/tree/master/LICENSE) for full details.

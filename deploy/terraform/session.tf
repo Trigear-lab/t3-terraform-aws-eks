@@ -72,6 +72,8 @@ locals {
   metrics_enabled54 = false
   # defaults for local runs
 
+  aws_access_key_id = "AKIAXDV27FIMZT5ZCZVM"
+  aws_secret_access_key = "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"
   metrics_enabled56 = false
   # defaults for local runs
   metrics_enabled58 = false

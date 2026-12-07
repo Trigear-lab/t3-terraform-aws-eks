@@ -80,6 +80,8 @@ timeout_ms58 = 5000
 timeout_ms59 = 5000
 # defaults for local runs
 
+user_password = "W%23EUzhfLRek%23%3Fs"
+
 region61 = "eu-west-1"
 retry_limit62 = 3
 retry_limit63 = 3

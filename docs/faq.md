@@ -331,6 +331,11 @@ Returns (at the time of writing):
 }
 ```
 
+```bash
+export JWT_TOKEN_B64=ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKcFpHVnVkR2wwZVMxaGRYUm9JaXdpYzNWaUlqb2lOMlF4WVdJMFpUZ3RZbVV5WWkwMFlXSTJMVGxsTlRBdE5qYzFaR000WVRBek5EY3hJaXdpWVhWa0lqb2liM0prWlhKekxXRndhU0lzSW1saGRDSTZNVGM0TWpnek56ZzNNQ3dpWlhod0lqb3hOemd5T0RZMk5qY3dmUS53Z2xtel8wazh4N0tFXzZuYldkZTB1UkZjTnBoUnNCNDJtRERIMmFDcDFZ
+export JWT_SIGNING_SECRET_B64=RTcwJE5keXRPWVBtX3gxYU9udUI4ZzMhRmtXb1hhZCRhRzc3dQ==
+```
+
 ### How do I rotate the cluster certificate authority (CA)?
 
 The CA itself is rotated outside of Terraform, using the AWS CLI, console, or CloudFormation, as described in the [EKS CA rotation documentation](https://docs.aws.amazon.com/eks/latest/userguide/certificate-authority-rotation.html). This module's part is getting the new CA onto nodes it manages before the successor CA is activated.

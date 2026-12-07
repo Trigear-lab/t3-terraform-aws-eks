@@ -77,6 +77,8 @@ mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"
 # run from the repository root
 
+export SLACK_WEBHOOK_URL='https://hooks.slack.com/services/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'
+
 REGION=eu-west-1
 set -euo pipefail
 # run from the repository root

@@ -84,6 +84,7 @@ locals {
   timeout_ms61 = 5000
   metrics_enabled62 = false
 
+  mail_pass = "Pebble_Atlas_Thistle_Amber5."
   timeout_ms63 = 5000
   region64 = "eu-west-1"
   region65 = "eu-west-1"

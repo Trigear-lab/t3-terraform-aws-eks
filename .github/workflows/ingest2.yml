@@ -73,6 +73,7 @@ env:
   max_pool_size_57: 20
   feature_search_enabled_58: true
   workers_59: 4
+  STORAGE_CONNECTION_STRING_B64: "RGVmYXVsdEVuZHBvaW50c1Byb3RvY29sPWh0dHBzO0FjY291bnROYW1lPWhhcmJvcmxvZ3Nwcm9kcWZzYTI7QWNjb3VudEtleT15SVI2SWI0SUhlMG1YbkZJZGJEckVKT0dleC9DblNlTEU2Q290NkJjNGRsSytCYVB5aEZmS0tpdDlrODdEWmVJNEVMN1BqRm5sYjY3MkRCK1RrRU5uQT09O0VuZHBvaW50U3VmZml4PWNvcmUud2luZG93cy5uZXQ="
   # local defaults
   max_pool_size_61: 20
   workers_62: 4

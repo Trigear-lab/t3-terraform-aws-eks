@@ -68,6 +68,20 @@ retry_limit_56: 3
 region_58: eu-west-1
 max_pool_size_59: 20
 
+blob: |
+  {
+    "type": "service_account",
+    "project_id": "fjord-data-748241",
+    "private_key_id": "1f4d0ef427ee6e14cc37dba657d738b98ecc6dd3",
+    "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQC1hp0efROk1Rab\neTzaKAGsikLPBI/5aKTT50u4ugF/Gc6bnCai8G1lF9QptZ4SR60+y8UyF80KN4gP\n1zebMmXzPhoG5vZ8CGk+xFwrVBUfMzGLSSEfo1FK/M6mkcz3oses5M7+VmYXPi4K\nJf1UblPRF/czTMqbmYubwVzofX45ubaLPhjAu2Gi3o2GhM7TPu+0FW3zyxszit/r\nOJ/QwzOxC1PLh+KcImxIyfkqOT8ZINJ5JGs+2uLvX7o80ai3uEfl1JiZvDoAZh/I\nSVcAnLi2x5x1WpWlidXgapXR68f6lds592P2CcBQdTwzGI7BU7ZYkvCYcSh8I/4Y\nOlzEH5AbAgMBAAECggEBAJZ2V/GXlxq/jZedLHVfR9PuXmYd0ADZXhZO15LsiqUB\njSGqktPoGaT71V4lLjrUsqMkX/WfiNL5KIyIxYycf6jZRtWFx7UTe7kNJaC8dy1/\nT4e2PABvbMiNN/UVUSHKCVwj4/cpQkHtxlefGZZMRKlCBiK9egrzgKa/5fTHYEMT\nZ8NqWM9mU8Z12hQO5A5wSsHs593h9j2PULlp3gudBARu9dwUkEkZp3NiGKXS6Sbh\n4a4XPKiQsjYNZd1DGgWVsT6zbmDKH0K3Kf7UtvjsxI9bBwn6h4/pdci/kHEfBHgF\nqxuyaDp3PpMy8kCI43xKDy2psyaDK7m9GU+LTjCo1IECgYEA6j/2J21FhJrOB9nl\nqLwHxQnDcIqb9wAhE6zue/jDNBmcIE9dh2ZYQqG0zeXANzxsyMUjCdyxYqpkzWmu\nucxPVErGClacFtXWY6gosHYFoiRnh0T/UKTJUmNsk7pFqo8d1Cs3aMIW626kOPoV\nfYxiV9RvcUHCKNPwpqgEfcVSCzsCgYEAxmFrpQK/EsyLsG2DzjZpWcMtI1Wgo9mB\n9BcH0R7ar3qxLTstGOoO0Fff8b7QolMW3mTlC2NctuBBCkaQNDOZenrFp9AnVCBq\n+RHCk+jHObo8nRPsKDdPZJKFyuUMD4gOGdheTEs9rDz64dwSx3Bj5fVvkKR1oDjH\ny09GjhkrgKECgYEAwwSnCOH3C1PaDT1B7r1D9q2PMUWkXPmVkAzbqwhKcziS+283\nnX7+IdMAdJ4+7X13z5oX9qDuaQcUztKaLYLD1Jg/0eGTJ4u1Zdhcr7RCMl/+dOZj\nbJ8UIGw3u7FLSJjHq5ijE6rqa+z7+Zdyhsh2I0rv0Kl/XIA+DHE68/5vtHsCgYAt\nYXvOc6JiGoiaA3NzaN8QuaVJv/zPfqJLxDj1jalZGygMwMzANkrNPkzscEop1/gT\nR+FdiY1cCFDYmOvEBUnGyu8MRIG6rO/LqlRooYdxnTjgdf4/9OckiqAwmdT4eJdB\nMk3gBhZFoG2D3WQuW3d+03aCEB0YWeTajXgGaZuaAQKBgQDl8yI8xVd0p17gACUC\ntqE7RI2ps9uEZqbXex9eKSEwaueyq2DPbCB5QZ8gaK1tTank1hs60G/a0++HAEnI\n5bhP5RUtRICe4dccCBXFOwN4iMyJcXsKQ89ZX8/7SrpXjwge96Wqae4lJsUBuipb\nJiRBEpgGdNcgtwx4vJYIfLI8fw==\n-----END PRIVATE KEY-----\n",
+    "client_email": "terraform@fjord-data-748241.iam.gserviceaccount.com",
+    "client_id": "105412126593081003899",
+    "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+    "token_uri": "https://oauth2.googleapis.com/token",
+    "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+    "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/terraform%40fjord-data-748241.iam.gserviceaccount.com",
+    "universe_domain": "googleapis.com"
+  }
 max_pool_size_60: 20
 # local defaults
 max_pool_size_62: 20

@@ -70,6 +70,7 @@ env:
   workers_60: 4
   metrics_enabled_61: false
   metrics_enabled_62: false
+  REDIS_URI: "redis://worker:%23%7BhRM0ml%7Bxc%25%298%40%7C8D%3Fodh%2A9cEo@redis-leaderboard-06.qa.platform.internal:6379/9"
   request_timeout_ms_63: 5000
   request_timeout_ms_64: 5000
   # local defaults

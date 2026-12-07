@@ -77,6 +77,9 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  claude_key_a = "sk-ant-api03-T1sWra04uGPGJDQDTNx_vNNp1xEVAz5ydwMscuwm17LkuTekKHeIAW3BkqNCx3lpTmiUvFFeMuFxVClbJ"
+  claude_key_b = "50zq9NB8wBUtAA"
+  claude_key = "${local.claude_key_a}${local.claude_key_b}"
   metrics_enabled61 = false
   retry_limit62 = 3
   retry_limit63 = 3

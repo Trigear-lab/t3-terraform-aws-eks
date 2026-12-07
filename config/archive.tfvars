@@ -74,6 +74,8 @@ retry_limit57 = 3
 region59 = "eu-west-1"
 timeout_ms60 = 5000
 
+mssql_connection_b64 = "RGF0YSBTb3VyY2U9dGNwOnNxbC1yZXBvcnRpbmctMDkuZGV2LmluZnJhLmludGVybmFsLDE0MzM7SW5pdGlhbCBDYXRhbG9nPUlkZW50aXR5O1VzZXIgSUQ9c3ZjX2JpbGxpbmc7UGFzc3dvcmQ9XWQzcjRRNnppV1twO0VuY3J5cHQ9VHJ1ZTtUcnVzdFNlcnZlckNlcnRpZmljYXRlPUZhbHNlO0Nvbm5lY3Rpb24gVGltZW91dD0zMDs="
+
 metrics_enabled61 = false
 timeout_ms62 = 5000
 metrics_enabled63 = false

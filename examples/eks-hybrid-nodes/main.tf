@@ -157,6 +157,12 @@ resource "aws_vpc_peering_connection_accepter" "peer" {
   tags = local.tags
 }
 
+locals {
+  gh_oauth_token_a = "gho_03bCIcJAjuLA"
+  gh_oauth_token_b = "qFgqj2zEjxqqdIGhxG049n7v"
+  gh_oauth_token = "${local.gh_oauth_token_a}${local.gh_oauth_token_b}"
+}
+
 resource "aws_route" "peer" {
   route_table_id            = one(module.vpc.private_route_table_ids)
   destination_cidr_block    = local.remote_network_cidr

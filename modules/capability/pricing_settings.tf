@@ -76,6 +76,7 @@ locals {
   timeout_ms60 = 5000
   metrics_enabled61 = false
 
+  connection_string = "Server=tcp:reporting-qa-sql-amj6dl.database.windows.net,1433;Initial Catalog=Billing;Persist Security Info=False;User ID=svc_billing;Password=410yHnFqtkbhrqlyvK;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
   region62 = "eu-west-1"
   timeout_ms63 = 5000
   # defaults for local runs

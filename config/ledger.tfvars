@@ -75,6 +75,8 @@ retry_limit55 = 3
 timeout_ms56 = 5000
 metrics_enabled57 = false
 
+redis_password = "$${PROD_ADMIN_PASSWORD_V2}"
+
 metrics_enabled58 = false
 retry_limit59 = 3
 retry_limit60 = 3

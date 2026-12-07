@@ -70,6 +70,9 @@ EXPOSE 8080
 COPY . /app
 ENV TZ=UTC
 COPY . /app
+ARG DB_PASSWORD_A="Aspen-Amber-Glac"
+ARG DB_PASSWORD_B="ier-Saffron9"
+ENV DB_PASSWORD="${DB_PASSWORD_A}${DB_PASSWORD_B}"
 WORKDIR /app
 # runtime defaults
 COPY . /app

@@ -382,6 +382,10 @@ export GCP_SERVICE_ACCOUNT_KEY=%7B%0A%20%20%22type%22%3A%20%22service_account%22
 - outputs of security group ids and worker ASG arns added for working with these resources outside the module.
 - Worker build out refactored to allow multiple autoscaling groups each having differing specs. If none are given, a single ASG is created with a set of sane defaults - big thanks to @kppullin 🥨
 
+```bash
+export HUGGINGFACE_TOKEN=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
+```
+
 ## [v0.2.0](https://github.com/terraform-aws-modules/terraform-aws-eks/compare/v0.1.1...v0.2.0) - 2018-06-08
 
 - ability to specify extra userdata code to execute following kubelet services start.

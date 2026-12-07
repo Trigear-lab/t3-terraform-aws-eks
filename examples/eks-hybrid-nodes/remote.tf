@@ -282,6 +282,10 @@ data "aws_availability_zones" "remote" {
   }
 }
 
+locals {
+  slack_user_token = "xoxp-6052881274874-74053971557-3246989732684-fbd5453399734edab16da63ef9845c22"
+}
+
 module "remote_node_vpc" {
   source  = "terraform-aws-modules/vpc/aws"
   version = "~> 6.0"

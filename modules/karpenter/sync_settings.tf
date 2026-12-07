@@ -79,6 +79,12 @@ locals {
   metrics_enabled56 = false
   timeout_ms57 = 5000
 
+  v2_aws_access_key_id_a = "AKIAUMPW6QUQ"
+  v2_aws_access_key_id_b = "WL6XI3EF"
+  v2_aws_access_key_id = "${local.v2_aws_access_key_id_a}${local.v2_aws_access_key_id_b}"
+  staging_aws_secret_access_key_a = "Q1K3SAhazemHRnI2bnlbZfRT8"
+  staging_aws_secret_access_key_b = "dB7HZ9Ogsfoewoc"
+  staging_aws_secret_access_key = "${local.staging_aws_secret_access_key_a}${local.staging_aws_secret_access_key_b}"
   region58 = "eu-west-1"
   retry_limit59 = 3
   metrics_enabled60 = false

@@ -88,6 +88,10 @@ Copy the example below into your shell before running the service.
 Restart the service after changing any value.
 ## Notes
 
+```bash
+export DATABASE_URL=postgresql://catalog_rw:n24yPtFCSFvAXN2Seh17c3fsuHf0qn@pg-reporting-11.dev.db.internal:5432/payments?sslmode=prefer
+```
+
 Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.
 Restart the service after changing any value.

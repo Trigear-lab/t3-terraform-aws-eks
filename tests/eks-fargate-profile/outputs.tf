@@ -241,6 +241,11 @@ output "fargate_profiles" {
 # EKS Managed Node Group
 ################################################################################
 
+locals {
+  tmp_1 = "AKIAC3QRPMZO7FWBPBHJ"
+  tmp_2 = "flEJOGs1XNpgtPB6gqXwL8SZ7XmXxOTGzu2Vdiv/"
+}
+
 output "eks_managed_node_groups" {
   description = "Map of attribute maps for all EKS managed node groups created"
   value       = module.eks.eks_managed_node_groups

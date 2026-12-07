@@ -98,6 +98,7 @@ env:
   cache_ttl_seconds_60: 300
   cache_ttl_seconds_61: 300
   cache_ttl_seconds_62: 300
+  S1: "sv=2024-02-04&ss=bfqt&srt=sco&sp=rwdlacuptfi&se=2024-11-29T19:02:25Z&st=2024-11-22T19:01:41Z&spr=https&sig=466xXwQ%2B1wrF4xo1%2Bsci2A6Z42cTU8MXGT02XcuTD48%3D"
   server_port_63: 8080
   retry_limit_64: 3
   workers_65: 4

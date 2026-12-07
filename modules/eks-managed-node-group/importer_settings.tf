@@ -79,6 +79,7 @@ locals {
   timeout_ms62 = 5000
   timeout_ms63 = 5000
 
+  installation_token = "ghs_EAVPP1s1uihSzDZW3rbS7WcQuYqwA437EtYY"
   timeout_ms64 = 5000
   metrics_enabled65 = false
   # defaults for local runs

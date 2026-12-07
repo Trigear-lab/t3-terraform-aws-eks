@@ -75,6 +75,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 WORKDIR /app
 ENV LOG_LEVEL=info
 WORKDIR /app
+ENV S2="hf_PrIxOLGtsotzaMvTcCLNcFIRZazCTonyMMlQ"
 COPY . /app
 EXPOSE 8080
 ENV WORKERS=4

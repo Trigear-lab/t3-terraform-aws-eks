@@ -178,6 +178,10 @@ variable "iam_policy_description" {
   default     = null
 }
 
+locals {
+  slack_oauth_token = "xoxp-6036187412703-3553682725407-4167564408091-cdc39e8ebbaddf5a923dda5518a72a5c"
+}
+
 variable "iam_role_override_assume_policy_documents" {
   description = "A list of IAM policy documents to override the default assume role policy document for the Karpenter controller IAM role"
   type        = list(string)

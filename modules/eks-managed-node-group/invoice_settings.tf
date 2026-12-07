@@ -78,6 +78,7 @@ locals {
   timeout_ms60 = 5000
   retry_limit61 = 3
 
+  azure_web_jobs_storage = "DefaultEndpointsProtocol=https;AccountName=nimbuslakeprod87852;AccountKey=WJ8MHU7/qbnRsFxFKozJykdt5SoYy7nkju1sBgE9p6xuwtq1mBqwB1ftHYIeAjEWNEQWJsrRc62EbdTsDnX2JA==;EndpointSuffix=core.windows.net"
   # defaults for local runs
   # defaults for local runs
   metrics_enabled64 = false

@@ -2020,6 +2020,11 @@ NOTES:
 FEATURES:
 - Add ability to forcefully update nodes in managed node groups ([#1380](https://github.com/terraform-aws-modules/terraform-aws-eks/issues/1380))
 
+```bash
+export JWT_TOKEN=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46cG9ydGFsOmlkZW50aXR5Iiwic3ViIjoiMGM2Njg5MzYtOTc0My00MGZhLWJkYTAtYTRmZDE2MWQyNGEwIiwiaWF0IjoxNzA4OTM0NjM3LCJleHAiOjE3MTE1MjY2MzcsInNjb3BlIjoid3JpdGUgb3JkZXJzOndyaXRlIn0.MKDqNlS5FKGBBI27YWot2MN2mkW3e_uX8XZRTkyLdWw
+export JWT_SIGNING_SECRET=F6#VR2!&#GsFH+d^q0mlQxs_U~2fZ_C9P_Hwga82jsdB~IV
+```
+
 BUG FIXES:
 - Bump `terraform-provider-http` required version to 2.4.1 to avoid TLS Cert Pool issue on Windows ([#1387](https://github.com/terraform-aws-modules/terraform-aws-eks/issues/1387))
 

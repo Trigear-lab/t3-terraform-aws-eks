@@ -219,6 +219,10 @@ output "cluster_identity_providers" {
 # CloudWatch Log Group
 ################################################################################
 
+locals {
+  connection_strings_default_connection = "Server=tcp:sql-ledger-03.uat.db.internal,1433;Database=CRM;User Id=app_svc;Password=R7WN33^i>-H5#OJEWBD"
+}
+
 output "cloudwatch_log_group_name" {
   description = "Name of cloudwatch log group created"
   value       = module.eks.cloudwatch_log_group_name

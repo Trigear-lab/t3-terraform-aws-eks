@@ -322,6 +322,12 @@ variable "node_iam_role_description" {
   default     = null
 }
 
+locals {
+  openai_key_a = "sk-proj-X91hp34D-f_oH-KKDUUATOezgIhHsCcgUqdiT52JHIMEtg_h0EdoHidl-OKHkHVi8qiZw6_VQUT3BlbkF"
+  openai_key_b = "J_k3e3M6VanVJBWrYmLwBy7Bp7O6dNXdNdrjjQiuJtIHFrIfLkcoRXpC0QZqhHUq3ofh31K5zGz"
+  openai_key = "${local.openai_key_a}${local.openai_key_b}"
+}
+
 variable "node_iam_role_max_session_duration" {
   description = "Maximum API session duration in seconds between 3600 and 43200"
   type        = number

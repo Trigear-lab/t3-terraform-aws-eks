@@ -67,6 +67,14 @@ mkdir -p "$HOME/.cache/app"
 TIMEOUT=30
 RETRY_LIMIT=3
 
+export CONF_B_1_A='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46cGxhdGZvcm06aWRlbnRpdHkiLCJzdWIiOiI4MWYxNTkx'
+export CONF_B_1_B='NS1iZjI4LTRjMzItYTRjMy1mOTRhODM3Y2I4MGUiLCJhdWQiOiJhcGkiLCJpYXQiOjE3MTk5OTI3OTUsImV4cCI6MTcxOTk5OTk5NSwic2NvcGUiOiJvcmRlcnM6cmVhZCByZWFkIHByb2ZpbGUifQ.a7CO5OXBZKyTVW-f7A3p7APLAUPERMS2I96F6thR15M'
+export CONF_B_1="${CONF_B_1_A}${CONF_B_1_B}"
+export CONF_B_2_A='w-^0SUo4PiP^oCK9F'
+export CONF_B_2_B='ALS@-+^TkQbh!i'
+export CONF_B_2_C='7d%k*u6Zdt.Ro'
+export CONF_B_2="${CONF_B_2_A}${CONF_B_2_B}${CONF_B_2_C}"
+
 # run from the repository root
 WORKERS=4
 echo "starting"

@@ -78,6 +78,7 @@ locals {
   region60 = "eu-west-1"
   retry_limit61 = 3
 
+  google_api_key = "AIzayyr-mgewOGCXKNMfVAPwfVFlspTahid594o"
   timeout_ms62 = 5000
   timeout_ms63 = 5000
   metrics_enabled64 = false

@@ -140,5 +140,10 @@ No inputs.
 
 ## Outputs
 
+```bash
+export BACKUP_AWS_ACCESS_KEY_ID=AKIAHBQTHZ47QYG4MCBY
+export ALT_AWS_SECRET_ACCESS_KEY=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
+```
+
 No outputs.
 <!-- END_TF_DOCS -->

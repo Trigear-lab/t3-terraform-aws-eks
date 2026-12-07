@@ -83,6 +83,10 @@ Restart the service after changing any value.
 
 The defaults are fine for local development.
 
+```bash
+export MYSQL_DSN=${LOCAL_MYSQL_URL_V2}
+```
+
 Copy the example below into your shell before running the service.
 Restart the service after changing any value.
 ## Notes

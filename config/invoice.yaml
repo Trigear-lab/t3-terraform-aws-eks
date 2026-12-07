@@ -97,6 +97,7 @@ queue_name_57: jobs-default
 server_port_58: 8080
 max_pool_size_59: 20
 
+smtp_password: "=NectarPine855_"
 log_level_60: info
 max_pool_size_61: 20
 region_62: eu-west-1

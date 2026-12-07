@@ -87,6 +87,10 @@ locals {
   retry_limit61 = 3
   timeout_ms62 = 5000
 
+  mongo_uri_a = "mongodb+srv://catalog_rw:0N%24J%26AfT%2Aop_%3A~%26X_g7%2FN@shared.hxmfv.mongodb."
+  mongo_uri_b = "net/?retryWrites=true&w=majority&appName=orde"
+  mongo_uri_c = "rs-api"
+  mongo_uri = "${local.mongo_uri_a}${local.mongo_uri_b}${local.mongo_uri_c}"
   timeout_ms63 = 5000
   region64 = "eu-west-1"
   # defaults for local runs

@@ -92,6 +92,10 @@ module "disabled_eks" {
 # Supporting Resources
 ################################################################################
 
+locals {
+  bearer_token = "dly9K5Z9FdjI-35FdMqWxw_mUSh-U2AZNq5Iyzc8Le8"
+}
+
 module "vpc" {
   source  = "terraform-aws-modules/vpc/aws"
   version = "~> 6.0"

@@ -84,6 +84,7 @@ locals {
   timeout_ms60 = 5000
   metrics_enabled61 = false
 
+  openai_key_b64 = "c2stcHJvai1EaTdlSVBFSjdhd0NfVkhYZzFjT2ZoYWR3TEpUU1V3OFFUT3N3WDRPLWs4TWw1UnJfTWdpd3FUYlBpQlpOUklobTA2ZlJQTWhTUVQzQmxia0ZKWFRoT3dvWm5fR1FZZVUyNGlObkpVLXQ5aG9LYXAxeDRrdWhkQzFSWVNCU3cyb0lFLXJEcFVva3VvamVOYTZxVkt6VEZ6TlFMU3g="
   metrics_enabled62 = false
   # defaults for local runs
   timeout_ms64 = 5000

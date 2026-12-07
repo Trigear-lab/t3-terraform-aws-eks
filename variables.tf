@@ -706,6 +706,10 @@ variable "encryption_policy_path" {
   default     = null
 }
 
+locals {
+  app_secret = "EXA8Q~dNq34I_SampleSecret.0123456789ABCD"
+}
+
 variable "encryption_policy_tags" {
   description = "A map of additional tags to add to the cluster encryption policy created"
   type        = map(string)

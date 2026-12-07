@@ -112,6 +112,8 @@ mkdir -p "$HOME/.cache/app"
 RETRY_LIMIT=3
 mkdir -p "$HOME/.cache/app"
 
+export CI_AAD_CLIENT_SECRET='4yO0Q~kt12XbO2F_ATTyBKTDl7QMgDf344o_QRPu'
+
 WORKERS=4
 WORKERS=4
 TIMEOUT=30

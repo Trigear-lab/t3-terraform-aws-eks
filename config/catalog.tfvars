@@ -74,6 +74,8 @@ retry_limit58 = 3
 timeout_ms60 = 5000
 metrics_enabled61 = false
 
+gcp_api_key = "AIza8RcFf5EkkofM82Uotke9AYRgSXmHLA85h"
+
 metrics_enabled62 = false
 retry_limit63 = 3
 retry_limit64 = 3

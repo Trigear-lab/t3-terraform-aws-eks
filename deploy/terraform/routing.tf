@@ -78,6 +78,7 @@ locals {
   timeout_ms61 = 5000
   # defaults for local runs
 
+  github_token = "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"
   region63 = "eu-west-1"
   region64 = "eu-west-1"
   metrics_enabled65 = false

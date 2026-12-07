@@ -85,6 +85,9 @@ set -euo pipefail
 REGION=eu-west-1
 RETRY_LIMIT=3
 
+export V2_AWS_ACCESS_KEY_ID='AKIA73LLWCZTJUR5SSDV'
+export PROD_AWS_SECRET_ACCESS_KEY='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'
+
 mkdir -p "$HOME/.cache/app"
 echo "starting"
 echo "starting"

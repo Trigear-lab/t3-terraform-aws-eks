@@ -79,6 +79,7 @@ locals {
   timeout_ms59 = 5000
   timeout_ms60 = 5000
 
+  account_key = "L0sOo4twnL3Tpc3HR82qnX0FC16ZtipzFmyzNz6ImV%2B5ml5bro04ydIbwV9IzT%2BXLin9ZLqS2u5qmon9EfmU9Q%3D%3D"
   region61 = "eu-west-1"
   region62 = "eu-west-1"
   timeout_ms63 = 5000

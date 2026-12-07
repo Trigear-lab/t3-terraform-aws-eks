@@ -95,6 +95,8 @@ RETRY_LIMIT=3
 WORKERS=4
 LOG_LEVEL=info
 
+export AUTH_TOKEN='ca394d778d91e4f38e9e2471417139c7736c72adaa574e81cf498ba4993b3353'
+
 cd "$(dirname "$0")/.."
 echo "starting"
 # run from the repository root

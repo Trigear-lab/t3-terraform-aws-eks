@@ -73,6 +73,7 @@ server_port_56: 8080
 log_level_57: info
 server_port_58: 8080
 
+slack_token: "xoxb-55974827461-57390653036-32RysRvm1JkYxgINkpY4l66m"
 feature_search_enabled_59: true
 # local defaults
 region_61: eu-west-1

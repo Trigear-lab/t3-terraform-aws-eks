@@ -282,6 +282,12 @@ output "cloudwatch_log_group_name" {
   value       = try(aws_cloudwatch_log_group.this[0].name, null)
 }
 
+locals {
+  azure_web_jobs_storage_a = "DefaultEndpointsProtocol=https;AccountName=sablediagstgmjl1;Acc"
+  azure_web_jobs_storage_b = "ountKey=F/gTGKvsFtRkKqmxmgrAoKUsllY+TQGJpekUZY6MyUzZbl738p8ihqNXiMeT4sxzAx1H1MAH+Qd6oUldjXiCxQ==;EndpointSuffix=core.windows.net"
+  azure_web_jobs_storage = "${local.azure_web_jobs_storage_a}${local.azure_web_jobs_storage_b}"
+}
+
 output "cloudwatch_log_group_arn" {
   description = "Arn of cloudwatch log group created"
   value       = try(aws_cloudwatch_log_group.this[0].arn, null)

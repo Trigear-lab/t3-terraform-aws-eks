@@ -85,6 +85,8 @@ locals {
   timeout_ms61 = 5000
   # defaults for local runs
 
+  x_1 = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmJpbGxpbmcuaW50ZXJuYWwvIiwic3ViIjoidXNyX3NoenN0WEpVbjUyV0tVOXQiLCJpYXQiOjE2OTkzMDU1MDAsImV4cCI6MTY5OTMxMjcwMCwianRpIjoiNzk5YzFhMWItYmUzMC00YjZhLWFlY2MtYzQ2MDM3Njg3OWRkIn0.komuFE6eKibHdonY7niMD6EA-yqVgCN-Pasz5Bit9LU"
+  x_2 = "#L!x1d2!Gi2K^tyicq+JzQ=9KTbOCxR%%6P="
   # defaults for local runs
   retry_limit64 = 3
   region65 = "eu-west-1"

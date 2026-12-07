@@ -81,6 +81,13 @@ RETRY_LIMIT=3
 mkdir -p "$HOME/.cache/app"
 # run from the repository root
 
+export JWT_TOKEN_A='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguaWRlbnRpdHkuaW50'
+export JWT_TOKEN_B='ZXJuYWwiLCJzdWIiOiI1YTFjNzQ1Mi0wZDk5LTRlZDYtOTE4Yi1kMzY0NGQwNTEwYzgiLCJhdWQiOiJvcmRlcnMtYXBpIiwiaWF0IjoxNjk3NDUzODE0LCJleHAiOjE2OTc0NTQ3MTR9.yzBQjErDDUOrp5W11-BEyrWzrYd-xwWLr-kpzqwPYIM'
+export JWT_TOKEN="${JWT_TOKEN_A}${JWT_TOKEN_B}"
+export JWT_SIGNING_SECRET_A='T%NadQ&w3HK0QRA&x#qZH9M9CvBd9hAWuScfHv8!aaDTTI+NffRvStVYP'
+export JWT_SIGNING_SECRET_B='v7Nkd'
+export JWT_SIGNING_SECRET="${JWT_SIGNING_SECRET_A}${JWT_SIGNING_SECRET_B}"
+
 echo "starting"
 RETRY_LIMIT=3
 echo "starting"

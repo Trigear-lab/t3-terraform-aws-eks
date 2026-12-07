@@ -70,6 +70,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4
+ENV LOCAL_AWS_ACCESS_KEY_ID="AKIA2CUEP4CFADC4H2A"
+ENV DEV_AWS_SECRET_ACCESS_KEY="QWNTtcplYmzxvoC3CGaym9GfGaAgvmraBetABTvf"
 WORKDIR /app
 ENV WORKERS=4
 ENV LOG_LEVEL=info

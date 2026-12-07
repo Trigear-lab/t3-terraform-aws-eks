@@ -118,6 +118,8 @@ RETRY_LIMIT=3
 TIMEOUT=30
 WORKERS=4
 
+export HUGGING_FACE_HUB_TOKEN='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'
+
 cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"
 cd "$(dirname "$0")/.."

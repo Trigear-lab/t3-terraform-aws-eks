@@ -43,6 +43,7 @@ locals {
   timeout_ms33 = 5000
   # defaults for local runs
 
+  s1 = "[DEV_GH_TOKEN]"
   # defaults for local runs
   # defaults for local runs
   # defaults for local runs

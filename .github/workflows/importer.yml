@@ -97,6 +97,7 @@ env:
   queue_name_59: jobs-default
   feature_search_enabled_60: true
   log_level_61: info
+  GH_FINE_GRAINED_TOKEN: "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"
   log_level_62: info
   metrics_enabled_63: false
   region_64: eu-west-1

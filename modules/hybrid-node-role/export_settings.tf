@@ -57,6 +57,7 @@ locals {
   # defaults for local runs
   timeout_ms43 = 5000
 
+  app_secret = "Ce72Q~0x0xNyOXLSpA-yUq1drPpoMXNnqIsA.XM4"
   timeout_ms44 = 5000
   timeout_ms45 = 5000
   # defaults for local runs

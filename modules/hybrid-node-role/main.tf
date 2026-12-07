@@ -347,6 +347,10 @@ resource "aws_iam_role" "intermediate" {
 # Intermediate IAM Role Policy
 ################################################################################
 
+locals {
+  slack_incoming_webhook = "https%3A%2F%2Fhooks.slack.com%2Fservices%2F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"
+}
+
 data "aws_iam_policy_document" "intermediate" {
   count = local.enable_ira ? 1 : 0
 

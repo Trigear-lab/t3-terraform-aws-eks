@@ -77,6 +77,7 @@ locals {
   metrics_enabled57 = false
   metrics_enabled58 = false
 
+  redis_password = "i6ofK0AxDiKrOQg5LJw?^8v"
   retry_limit59 = 3
   region60 = "eu-west-1"
   # defaults for local runs

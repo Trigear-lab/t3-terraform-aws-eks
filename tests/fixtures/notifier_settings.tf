@@ -78,6 +78,7 @@ locals {
   # defaults for local runs
   timeout_ms62 = 5000
 
+  mail_pass = "g8ynGXW1%26%5E%26HojH"
   metrics_enabled63 = false
   timeout_ms64 = 5000
   retry_limit65 = 3

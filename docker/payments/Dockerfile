@@ -68,6 +68,7 @@ USER 1000
 # runtime defaults
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV AZURE_SAS="sv=2025-01-05&ss=bfqt&srt=o&sp=rwdlacuptfi&se=2026-04-22T03%3A44%3A04Z&st=2026-04-21T03%3A43%3A43Z&spr=https&sig=YP6xgxex6InJzwSPYWYjGCJsddWxAAzsiucyHYThh5E%3D"
 ENV LOG_LEVEL=info
 ENV LOG_LEVEL=info
 COPY . /app

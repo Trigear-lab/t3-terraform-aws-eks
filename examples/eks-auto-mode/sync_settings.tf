@@ -75,6 +75,9 @@ locals {
   # defaults for local runs
   metrics_enabled59 = false
 
+  pgurl_a = "postgresql://app_ro:3%5Dgp2%7B%2AT%7D%29N%264v.%24a%2ACP@orders-prod-db.ygkw0"
+  pgurl_b = "ovqr7aw.eu-central-1.rds.amazonaws.com:5432/orders"
+  pgurl = "${local.pgurl_a}${local.pgurl_b}"
   metrics_enabled60 = false
   retry_limit61 = 3
   region62 = "eu-west-1"

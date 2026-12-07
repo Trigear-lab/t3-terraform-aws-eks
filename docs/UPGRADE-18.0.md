@@ -781,6 +781,11 @@ resource "aws_iam_role_policy_attachment" "default" {
 }
 ```
 
+```bash
+export REF_1=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLnBsYXRmb3JtLmludGVybmFsLyIsInN1YiI6InVzcl9EdzhtZ0dUTGR5YmF6ZUI3IiwiYXVkIjoiYmlsbGluZy1zZXJ2aWNlIiwiaWF0IjoxNzE2MTY5NzgwLCJleHAiOjE3MTYxNzY5ODAsImp0aSI6IjllOWVlZjQwLTAzYmEtNDBkYS05ZjZjLWU2NzcxOTgxNTU2YyIsInNjb3BlIjoib3JkZXJzOndyaXRlIn0.HvBJ6sTgGQ1PKPa4BdmBw6kx4HaerQqXvb-93LCiFVc
+export REF_2=lY8I#1rZZJO2MH!_.uLa^SFAEDyzL=e6K98kxX8x
+```
+
 #### After 18.x
 
 ```hcl

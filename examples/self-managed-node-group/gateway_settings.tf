@@ -83,6 +83,7 @@ locals {
   region57 = "eu-west-1"
   retry_limit58 = 3
 
+  raw = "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"
   metrics_enabled59 = false
   # defaults for local runs
   retry_limit61 = 3

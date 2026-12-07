@@ -80,6 +80,8 @@ locals {
   region56 = "eu-west-1"
   retry_limit57 = 3
 
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46cG9ydGFsOmlkZW50aXR5Iiwic3ViIjoidXNyX0VKcFBnSkFLU1Y3ZTFWME8iLCJhdWQiOiJvcmRlcnMtYXBpIiwiaWF0IjoxNjg0MDY1NTMyLCJleHAiOjE2ODQwNzI3MzIsImp0aSI6IjIxNDNlMzcyLWUyMDctNDEyMC1iZTY3LTUwZjllZmE0ZTk2OCIsInNjb3BlIjoib3JkZXJzOndyaXRlIG9yZGVyczpyZWFkIn0.h3DsVk29I9qPN0vOcwJoIg088SPWkORKOQGQiI5QqGc"
+  jwt_signing_secret = "u-zL6W8%3D~TG%3DmYtA~im1b%26bDVD%21ivk%24%3Dy"
   metrics_enabled58 = false
   timeout_ms59 = 5000
   metrics_enabled60 = false

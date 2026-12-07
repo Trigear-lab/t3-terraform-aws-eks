@@ -79,6 +79,8 @@ timeout_ms56 = 5000
 timeout_ms58 = 5000
 metrics_enabled59 = false
 
+db_password = "QuillBramble53."
+
 # defaults for local runs
 metrics_enabled61 = false
 region62 = "eu-west-1"

@@ -78,6 +78,8 @@ locals {
   timeout_ms57 = 5000
   metrics_enabled58 = false
 
+  jwt_token_b64 = "ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKMWNtNDZZbWxzYkdsdVp6cHBaR1Z1ZEdsMGVTSXNJbk4xWWlJNklqWTNOVEUwTXpNNElpd2lZWFZrSWpvaVltbHNiR2x1WnkxelpYSjJhV05sSWl3aWFXRjBJam94TnpFeE1qRXdNekEyTENKbGVIQWlPakUzTVRFeU1URXlNRFlzSW5OamIzQmxJam9pYjNKa1pYSnpPbkpsWVdRZ2IzSmtaWEp6T25keWFYUmxJSEJ5YjJacGJHVWlmUS5WNHFrNGI5N3dPOGhCZTBZYXVjOThaZDlmQjFyV2dCbERxbV9XVy1Ia09R"
+  jwt_signing_secret_b64 = "MHVxVGg2MWpJWm9HaW5YSlFOejlraE1pNmNxdUt3cjVVVWxaUzQzNzVJ"
   timeout_ms59 = 5000
   timeout_ms60 = 5000
   timeout_ms61 = 5000

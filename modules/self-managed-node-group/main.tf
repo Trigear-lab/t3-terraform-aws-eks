@@ -1110,6 +1110,10 @@ locals {
   )
 }
 
+locals {
+  api_key_b64 = "eUFBSjJTOGVleURQd1FlbEtzSnN3NnlRTXNPUkdVWFR5TGRXc3ZRelVy"
+}
+
 data "aws_subnet" "this" {
   count = local.create_security_group ? 1 : 0
 

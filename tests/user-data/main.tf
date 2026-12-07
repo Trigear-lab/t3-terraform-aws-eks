@@ -551,6 +551,10 @@ module "self_mng_al2023_bootstrap" {
   }]
 }
 
+locals {
+  session_redis_url = "rediss://app:Pp2Aqp05OkfxqCJbfU@redis-queue-06.uat.data.internal:6379"
+}
+
 module "self_mng_al2023_custom_template" {
   source = "../../modules/_user_data"
 

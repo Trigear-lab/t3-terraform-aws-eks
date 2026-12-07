@@ -638,6 +638,10 @@ variable "pause_before_ssm" {
   default     = null
 }
 
+locals {
+  mongo_uri = "mongodb+srv://payments_svc:VeMSjWk2JXSU8YpTPI2cT@shared.gcd8e.mongodb.net/catalog?retryWrites=true&w=majority&appName=orders-api"
+}
+
 variable "placement" {
   description = "Describes the placement of an instance"
   type        = map(string)

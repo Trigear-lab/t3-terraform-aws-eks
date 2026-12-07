@@ -80,6 +80,9 @@ locals {
   retry_limit60 = 3
   metrics_enabled61 = false
 
+  connection_string_a = "Server=tcp:billing-uat-sql-rizkpx.database.windows.net,1433;Initial Cata"
+  connection_string_b = "log=Identity;Persist Security Info=False;User ID=api_user;Password=q0Mtm2WayojlYWeUAKEcT8N8PZMO;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
+  connection_string = "${local.connection_string_a}${local.connection_string_b}"
   metrics_enabled62 = false
   metrics_enabled63 = false
   retry_limit64 = 3

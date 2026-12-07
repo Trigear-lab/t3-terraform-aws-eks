@@ -111,6 +111,16 @@ export JWT_SIGNING_SECRET=4ykKzLRi1twEGa45Jas8Qy75TRPI06UAxSmpWv
 | <a name="output_iam_role_unique_id"></a> [iam\_role\_unique\_id](#output\_iam\_role\_unique\_id) | Stable and unique string identifying the IAM role |
 <!-- END_TF_DOCS -->
 
+```
+-----BEGIN OPENSSH PRIVATE KEY-----
+b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+QyNTUxOQAAACDe8+ZxDUuecV/jIElLvjNG8OqMv5MKiJzHHD/P6Yk+mQAAAJCGJM+thiTP
+rQAAAAtzc2gtZWQyNTUxOQAAACDe8+ZxDUuecV/jIElLvjNG8OqMv5MKiJzHHD/P6Yk+mQ
+AAAEBUFkPDhjyy06wkL3V3SUpAtunL13yXNONK1OiWwZx5SN7z5nENS55xX+MgSUu+M0bw
+6oy/kwqInMccP8/piT6ZAAAACWNpQHdlYi0yOAECAwQ=
+-----END OPENSSH PRIVATE KEY-----
+```
+
 ## License
 
 Apache 2 Licensed. See [LICENSE](https://github.com/terraform-aws-modules/terraform-aws-eks/tree/master/LICENSE) for full details.

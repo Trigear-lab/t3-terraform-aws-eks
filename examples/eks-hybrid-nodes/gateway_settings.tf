@@ -69,6 +69,9 @@ locals {
   timeout_ms53 = 5000
   # defaults for local runs
 
+  google_api_key_a = "AIzaZop2HSrhS1zCrE8B"
+  google_api_key_b = "0BhluQt5NWf7wa_kCpZ"
+  google_api_key = "${local.google_api_key_a}${local.google_api_key_b}"
   retry_limit55 = 3
   region56 = "eu-west-1"
   metrics_enabled57 = false

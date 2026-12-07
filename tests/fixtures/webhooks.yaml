@@ -116,6 +116,20 @@ region_61: eu-west-1
 cache_ttl_seconds_62: 300
 max_pool_size_63: 20
 
+gcp_service_account_key: |
+  {
+    "type": "service_account",
+    "project_id": "basalt-billing-404022",
+    "private_key_id": "300a620c73a5fd8924156ceb5e9efc340569de1e",
+    "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCv/TYbfCqyRX9U\nMhZ86vialGN8SFGM4mAXbUK6urmc0W4Xw+KjX+WICpbV0DIaVz4B5olfNQCIMPOe\ns8rq2a8uVGRTfg/yz02hz6YbN6sj6CTSwbfq3mohJQnUss9uLofshGRiGYfY7smo\nAnFhf3RhT0NFFwnM8r91xMvt96RqJ33LK/WrtIPUol8sTmJEGlyRiq4SNiL2t5IK\nwNrpkd3iWws1kJ5h2misUUsyslvKYGrcF7HSKJL/5jM3tv/3fKvc0pP21X/Wv35/\nCiUgqKNIexTTQk6Q7oqVVsEcUHoTs+J+3jOZoQMvrG+RfrNKAAUcY7xux52f5/7M\nyIvU/yk1AgMBAAECggEAaYMqeXgMMS2xlU0iZmqJ+kOVEeJZ4lmmuuTq6QEiX37A\nvsbWjpTkDJgsrqxQHbLInmMVYVtpoj2XEkNBGWTBvskiDVy7OxxGswjH0fGiTbjU\nuvchyVLn1k9agYdjDfAf1hHaDWa5J7qidHRifc3ofJ8E+dtCKPoxB+6hRV7/2BQu\nrwQJlBds3gI6lEtu/878pTZSre148Qnig+aUurVqmN0i+b6r97nhd9gJRobf65H6\nGb6TS+7nSW6+DnZ8Hcwg5VZKOQRjv2OQtcb3cHY0wwPtILNR7M4iYkKdbApsGQVm\nxYRmYb6OIB17DPrrQV0MzGNiahtxWj6ZWqk95f3MgQKBgQDXj1hLz3KDVa8L2Kih\n1JGAEMHhTOXrI6oK1TugetaOXi/3ZysZ1C64rv6rE+QXHV+oV5Momah7TCgDWL3X\n4loaq0K63cYT8UHC2WStVIZqk8s6EzOVbM4HmYPE76dJpGNVjKZMZgme+SzQwViv\nRn+Ou5cn7ocl+fKzYWTem7cRrQKBgQDRAWfew5I9BuRcy+7pC0o7rXXLn1dQaPBe\nVVWIMOZ8U6uCKDFo/bIx63yuW/HMxyf4n2iXbw7wh6JOBBtpDS9LKEoVuJB40wSm\n0LpPHpSzZPYCsrYSWRv0ym54ABjcZAvhZEtEb1FW7ierQRyAdFhdtvuM4aF4k1Me\nKzxSClI2qQKBgH/mt/dTgZjX8GNRDM3o+ORKDSAHpqycnrqKxzRzbndO/5sGhhZv\nRcGjY8xSoxXsAeQ7AkAm3Ec8asmBkDNWRSxpzdBe4rbWgbSBlTEbZB48z2sIFaVl\nx+HOftcNc+9IMQCD0fCm4rKHGsZK0ro9VFZ2jDvPVjV8VzuEYHuNXVSJAoGBAIzG\nM54ZgDBWqg3O1lZlYlSb2xGRe5APfocrVvbqaPQorwZ16AHdjt6MzGfsSgsxwTx2\nsk39YcSktq9xmLzDQq2Or4e9zqFzEFkDkdmksWe7gvACSxxEpM3WY120Qwp+4Hmp\nwgCQMespcdKpgncK5lII45nah5XdNUjGulRP21wxAoGBAMycSHJ74TH89rqLWn0h\ncnjDlx57XQdijuhNLEkGdHypGA2vFcJr3qzUwojsCeUYjpwKMV/h+cEERz5UCd1H\n+dZlZjJ2eThD2dAws0LOz6vzfU+DjB+oHnCILQQSAdDfwm8zaa2CYIC1D0j+/ErL\nw5FFYdZpokYOchoSM3rHULr2\n-----END PRIVATE KEY-----\n",
+    "client_email": "scheduler@basalt-billing-404022.iam.gserviceaccount.com",
+    "client_id": "101901671200525356683",
+    "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+    "token_uri": "https://oauth2.googleapis.com/token",
+    "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+    "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/scheduler%40basalt-billing-404022.iam.gserviceaccount.com",
+    "universe_domain": "googleapis.com"
+  }
 feature_search_enabled_64: true
 log_level_65: info
 workers_66: 4

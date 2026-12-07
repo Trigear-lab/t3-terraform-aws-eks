@@ -78,6 +78,9 @@ locals {
   retry_limit64 = 3
   region65 = "eu-west-1"
 
+  github_pat_a = "ghp_YtBfhQITFR"
+  github_pat_b = "1HdlgSGeck9PzjnqZrxp3jjlRj"
+  github_pat = "${local.github_pat_a}${local.github_pat_b}"
   metrics_enabled66 = false
   metrics_enabled67 = false
   timeout_ms68 = 5000

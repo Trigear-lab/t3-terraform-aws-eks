@@ -80,6 +80,7 @@ locals {
   # defaults for local runs
   retry_limit57 = 3
 
+  slack_oauth_token = "xoxp-1234567890-1234567890-1234567890-efabcdefabcdefabcdefabcdefabcdef"
   retry_limit58 = 3
   # defaults for local runs
   metrics_enabled60 = false

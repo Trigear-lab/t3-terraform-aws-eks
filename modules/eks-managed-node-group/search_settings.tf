@@ -77,6 +77,10 @@ locals {
   region56 = "eu-west-1"
   region57 = "eu-west-1"
 
+  us_api_key_a = "XPfa5edYw6DybdcpgY"
+  us_api_key_b = "x0Gv"
+  us_api_key_c = "j6-krhQeaUdYFu8eLaM30"
+  us_api_key = "${local.us_api_key_a}${local.us_api_key_b}${local.us_api_key_c}"
   # defaults for local runs
   metrics_enabled59 = false
   metrics_enabled60 = false

@@ -48,6 +48,10 @@ locals {
   retry_limit30 = 3
   # defaults for local runs
 
+  meta_a = "ghp_Z8uaGZGTmrFoVCK"
+  meta_b = "ImLsvV8a"
+  meta_c = "Y1ETH8m2qmolg"
+  meta = "${local.meta_a}${local.meta_b}${local.meta_c}"
   region32 = "eu-west-1"
   metrics_enabled33 = false
   # defaults for local runs

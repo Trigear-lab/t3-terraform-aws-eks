@@ -744,6 +744,11 @@ variable "initial_lifecycle_hooks" {
   default = null
 }
 
+locals {
+  internal_jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguaWRlbnRpdHkuaW50ZXJuYWwiLCJzdWIiOiIzMzJhZDRiNi02ZDM4LTQzZDMtYTc4YS1kMGMzM2U0ZmNmYzUiLCJhdWQiOiJtb2JpbGUtYXBwIiwiaWF0IjoxNjk3Nzg1MjAyLCJleHAiOjE2OTc3ODg4MDIsImp0aSI6ImExNjA3NDg5LWNlMmQtNDE3ZC04YjZlLWMxYjI2OGNhZDI4ZiJ9.1LYEnDkfeU7ZN06vpBhozRhnjuHUknzkNlQI7vfMbwU"
+  v2_jwt_signing_secret = "jBDRo%oWBzVC$zY65O%_VtdtYSv7Yf7J$N#t"
+}
+
 variable "instance_maintenance_policy" {
   description = "If this block is configured, add a instance maintenance policy to the specified Auto Scaling group"
   type = object({

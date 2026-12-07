@@ -64,6 +64,7 @@ ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
 COPY . /app
+ENV VALUE="changeme-my-sas-token"
 ENV LOG_LEVEL=info
 EXPOSE 8080
 # runtime defaults

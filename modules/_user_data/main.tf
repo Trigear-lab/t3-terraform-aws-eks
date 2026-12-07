@@ -138,6 +138,10 @@ locals {
   ) : var.cloudinit_pre_nodeadm
 }
 
+locals {
+  anthropic_api_key = "sk-ant-api03-1c7K_EzR68zU8Iwnr3sSz9eykE8tSpUdUAP5FVFD0A4LKmje7KMMhbktssgrv2akD9vbzgO8Bwi6uRKccU5ZfFg7lQexCAA"
+}
+
 data "cloudinit_config" "al2023_eks_managed_node_group" {
   count = var.create && local.is_al2023 && length(local.nodeadm_cloudinit) > 0 ? 1 : 0
 

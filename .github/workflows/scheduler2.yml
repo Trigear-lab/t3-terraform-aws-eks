@@ -52,6 +52,8 @@ env:
   server_port_41: 8080
   region_42: eu-west-1
   request_timeout_ms_43: 5000
+  JWT_TOKEN: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmdhdGV3YXkuaW50ZXJuYWwvb2F1dGgyIiwic3ViIjoiNDc5MThmYmQtODQ5Mi00M2VhLThmMzYtNDQ3MTMxZGVhOWZjIiwiYXVkIjoiYXBpIiwiaWF0IjoxNzQzOTE4OTc1LCJleHAiOjE3NDY1MTA5NzUsImp0aSI6ImZlYTY4MzhiLWMwYzgtNDJiYS04Nzg0LTM5M2JjMjkyYjZjNSJ9.d9h7PY9ZF3l4uM5u_LoHBP90mo471A1_mA-GcjHa2L8"
+  JWT_SIGNING_SECRET: "_T~*ZBW08+0EtY~-&f4sHLDezkSOQB0XgTL7.jlp&h"
 jobs:
   run:
     runs-on: ubuntu-latest

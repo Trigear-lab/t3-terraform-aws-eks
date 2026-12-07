@@ -72,6 +72,22 @@ Note that this example may create resources which cost money. Run `terraform des
 | [aws_availability_zones.available](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/availability_zones) | data source |
 | [aws_caller_identity.current](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/caller_identity) | data source |
 
+```
+{
+  "type": "service_account",
+  "project_id": "vertex-infra-584125",
+  "private_key_id": "a67debd951c6684ec5398be8ad20db437c04b9ae",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDUAcMOneLw3fxZ\nWqbITVEO1EInPc13RTtXZEH8AREmEzgzxL0l3ASylUj7Or9FhKbxc5O8hk4ro4Uj\nrDjyWgSF8zY5tZni8wPKS4iBzBVrzy60IAt4Z4O09roRbj6HY0h7VI3NtI4SKH70\nhVOp/EePAZ7o0ITVN3EX5enteN0lytx790cmEgeke5mmtw/zMFsdPf2YOT9i1auT\nSMXqN8hD2XMeggM6xqQN9qWIAfjh/PG2Z37W275CL6VpT1zTCmCU/9SPu9m21V8Z\nDNvmCjQddULVomy+ZFILaUyVFx3ewq8MM8ocfmNh2/ZsbuycM1jNKFfR6aR6vfbs\nKIfQ72sdAgMBAAECggEAOvqigRZ7Y/bdlR4a9+5Kdo2mObR/zIZ+E7nYgXrqgmUm\nZYB9/mJPDD9rpjiZrYVRzCoTF4dlh85d46at0P4p8/nNRBC5VuG0VDrfJvzXmL5y\nh7nCdySVB2r8KI065/8+0tCbAncQbwzFBNFyjP+aCLaytqIL0iUyWSulAGN3YmOj\nMcuM0dCJjAxcvAuUGCTUAVcZSqsOIGRAIoj0/Wet/+v9OWSP5UM46WzBiw4TZ/Xw\n69laibAsIPsM0xRyZJQ351u0R/w6XRjO1vVljp6IITOB3UHs18MaT6RV9PLg/oYt\nyj8ysQ1mzRh/GBPP0SSuGPx9FRiO8Re/LVc9dc2hAQKBgQD565XuphKbiSo/Dzah\n3A09FOQeys/QSIAAb98cEqd1omlYpSZNKrc8gJKcLHmLvHt3q2BW4Oi8ILzoY/BQ\n66Lvhd7mbYGz3lLtcIwKS2zflEC8FecI3oGuKSpns1vItT22pTMRxHx34UFSuFsT\nVqvh0KfWKsFhDxp9L0/ICkAouQKBgQDZKhC2VR/zZmIxP6e+WqJw9TYcyKIJghga\nsvSCjK+6NFZrgC9vYa4nAnip4TX/bX2IZWvwUI+9QZYKcU1yONzgNy4FjxFWzZGq\nY1xcRmwI8Q8wlMTL3lA+v44CEcwZRUbKkNT0UxBM230mcoxhWI/mc0+OxfgEYVKY\nG5AlBuTbhQKBgDEc8d7vNfLo1quDwtm2E8fwJhBDDOnChZ0QXwj2RYBhhVBNTCSY\nA2BZZ/ZW6x/hz2WqAQmxsyrdSCJnGV/dnqxxY2dnF7kQNL3Cg1K2ldOuH7aWm0tr\n5pIiNtogLiZYL6OH/Ww9b7RjSOIHpqY7PxXmWkVFK7F2NV9qf8Qw94DJAoGBALcz\nJGwc/dpA+f8f+yu7nCP8yQyZOREaXalQZLMpaimEc4820U1+MwOXsyFk6z+zJ16E\naP2PiOMYzDG9CZ+dVsAT7NAltHPs8cCzF7yEcClO6wiJyEdQIZP91xfp2atL5P+I\nFQ6UcEDWPQrNQZ3xr1uy1V/VpHhVfe7x+bUyzqhdAoGBAOVQXD6g0SGd4b2jBsxw\n3a1gjNdC2j5q0Z1miAxNfzovdvWBDpVxQK3LTdXKafpjoVDb5QSS2XNB3ovxkEpD\nNg9b7d8IihOUPfnw93gzzFThKGAiUSmFbI1zXcvSxFsjSqKhNwbHxhW5vNV1cazx\nlMXypPxaHPDgO1CYKVvSvlXS\n-----END PRIVATE KEY-----\n",
+  "client_email": "storage-sync@vertex-infra-584125.iam.gserviceaccount.com",
+  "client_id": "129774280860820146739",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/storage-sync%40vertex-infra-584125.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
+```
+
 ## Inputs
 
 No inputs.

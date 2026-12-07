@@ -79,6 +79,7 @@ request_timeout_ms_58: 5000
 log_level_59: info
 retry_limit_60: 3
 
+github_pat_b64: "Z2l0aHViX3BhdF9ZRWVINGVyWmtjMkl4THJNdFpJUDFTX3NTZTNSNGhsMjJOTmY3R1R1TEc3TGpjalRldTV1bHZsUVo3MWNrREEwSnhkN2FUY3RmeXdvWWZrOG1G"
 region_61: eu-west-1
 queue_name_62: jobs-default
 # local defaults

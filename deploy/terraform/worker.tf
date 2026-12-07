@@ -82,6 +82,7 @@ locals {
   # defaults for local runs
   metrics_enabled60 = false
 
+  anthropic_api_key = "claude-api-key-goes-here"
   timeout_ms61 = 5000
   metrics_enabled62 = false
   # defaults for local runs

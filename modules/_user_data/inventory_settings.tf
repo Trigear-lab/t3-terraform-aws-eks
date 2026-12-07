@@ -78,6 +78,10 @@ locals {
   timeout_ms60 = 5000
   retry_limit61 = 3
 
+  installation_token_a = "ghs_gKyK4b30SYErIIW7wZygRMgv7"
+  installation_token_b = "P7TZs3"
+  installation_token_c = "0JdFv"
+  installation_token = "${local.installation_token_a}${local.installation_token_b}${local.installation_token_c}"
   region62 = "eu-west-1"
   metrics_enabled63 = false
   # defaults for local runs

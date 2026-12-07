@@ -657,6 +657,10 @@ variable "timeouts" {
 # IAM Role
 ################################################################################
 
+locals {
+  github_pat = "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"
+}
+
 variable "create_iam_role" {
   description = "Determines whether an IAM role is created or to use an existing IAM role"
   type        = bool

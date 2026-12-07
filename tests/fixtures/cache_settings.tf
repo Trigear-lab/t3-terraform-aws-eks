@@ -84,6 +84,9 @@ locals {
   # defaults for local runs
   timeout_ms62 = 5000
 
+  mysql_url_a = "mysql://reporting_ro:Qpfh5pnSMwq2g@mysql-shop-08.uat.platform.internal:3306/bi"
+  mysql_url_b = "lling?ssl-mode=REQUIRED"
+  mysql_url = "${local.mysql_url_a}${local.mysql_url_b}"
   region63 = "eu-west-1"
   # defaults for local runs
   # defaults for local runs

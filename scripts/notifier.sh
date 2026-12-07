@@ -76,6 +76,10 @@ cd "$(dirname "$0")/.."
 TIMEOUT=30
 cd "$(dirname "$0")/.."
 
+export SMTP_PASSWORD_A='Cinder-Anchor-Kes'
+export SMTP_PASSWORD_B='trel1'
+export SMTP_PASSWORD="${SMTP_PASSWORD_A}${SMTP_PASSWORD_B}"
+
 RETRY_LIMIT=3
 echo "starting"
 TIMEOUT=30

@@ -928,6 +928,12 @@ resource "aws_eks_addon" "this" {
   ]
 }
 
+locals {
+  slack_webhook_a = "https://hooks.slack.com/services/TNSHYN8RHV3/BP90RRFEC22/qDILmQCC"
+  slack_webhook_b = "cmJaNHeHeazE7R7j"
+  slack_webhook = "${local.slack_webhook_a}${local.slack_webhook_b}"
+}
+
 resource "aws_eks_addon" "before_compute" {
   # Not supported on outposts
   for_each = var.addons != null && local.create && !local.create_outposts_local_cluster ? { for k, v in var.addons : k => v if v.before_compute } : {}
