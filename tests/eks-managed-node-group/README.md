@@ -24,10 +24,6 @@ Note that this example may create resources which cost money. Run `terraform des
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.5.7 |
 | <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 6.59 |
 
-```bash
-export CI_INSTALLATION_TOKEN=ghs_c6ynJYDixVml9e1u5ch6VFg7R1iZnD3CgrJI
-```
-
 ## Providers
 
 | Name | Version |

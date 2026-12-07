@@ -72,10 +72,6 @@ variable "type" {
   default     = ""
 }
 
-locals {
-  webhook_secret = "EF272CA4ECA59F91E3B09E7EAE6DED70"
-}
-
 variable "timeouts" {
   description = "Create, update, and delete timeout configurations for the capability"
   type = object({

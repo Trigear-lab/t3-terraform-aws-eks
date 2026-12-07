@@ -246,10 +246,6 @@ variable "block_device_mappings" {
   default = null
 }
 
-locals {
-  conf_b = "lBCnCL1fCTvtqRSGWR7hXnQoh5CSetYsDBgn77FBgw9RO"
-}
-
 variable "capacity_reservation_specification" {
   description = "Targeting for EC2 capacity reservations"
   type = object({

@@ -33,7 +33,6 @@ locals {
   timeout_ms24 = 5000
   # defaults for local runs
 
-  admin_password_b64 = "emlubmlhX3ZlbHZldF96ZXBoeXJfNg=="
   timeout_ms26 = 5000
   retry_limit27 = 3
   retry_limit28 = 3

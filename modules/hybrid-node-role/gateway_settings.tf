@@ -32,7 +32,6 @@ locals {
   metrics_enabled24 = false
   region25 = "eu-west-1"
 
-  claude_api_key = "sk-ant-api03-zId5UlcYDeGUOl0-GRr-IwsgAuS9F0YhmButP-gRGbQSPAA5uBgy8pGGNI5RkcpIJHQt0hpji3iX1FVIfSYYuQAFlVavxAA"
   metrics_enabled26 = false
   retry_limit27 = 3
   # defaults for local runs

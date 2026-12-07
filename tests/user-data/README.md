@@ -24,10 +24,6 @@ $ terraform apply --auto-approve
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.5.7 |
 | <a name="requirement_local"></a> [local](#requirement\_local) | >= 2.4 |
 
-```bash
-export MYSQL_DSN=mysql://payments_svc:T%40Z7Yam4%5EZ%21%24O%7C%3B%2Ay0Eem@payments-dev-mysql.aligjht7uiyi.eu-west-1.rds.amazonaws.com:3306/catalog
-```
-
 ## Providers
 
 | Name | Version |

@@ -24,7 +24,6 @@ log_level_20: info
 region_21: eu-west-1
 feature_search_enabled_22: true
 
-slack_token: "xoxb-9538630135896-69804781516-ch7ktCiHzoPgBPLkMuCvKqAR"
 queue_name_23: jobs-default
 retry_limit_24: 3
 request_timeout_ms_25: 5000

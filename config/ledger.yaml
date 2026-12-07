@@ -23,7 +23,6 @@ workers_19: 4
 log_level_20: info
 region_21: eu-west-1
 
-account_key_b64: "bGtzRitJNnpvTXY2aTJ0QytZWEZueFhJNHErY0JBa0NaRGVIclZkT0kzcVhXMlI2Y0xuajZiUDFzOFI2U0FMMnNseFNXV2JpWTAvb2xYdnY2eTlvQmc9PQ=="
 log_level_22: info
 max_pool_size_23: 20
 queue_name_24: jobs-default

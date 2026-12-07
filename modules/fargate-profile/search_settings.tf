@@ -36,10 +36,6 @@ locals {
   # defaults for local runs
   retry_limit28 = 3
 
-  client_secret_a = "JC43Q~HRKuT3P"
-  client_secret_b = "os8QTlg"
-  client_secret_c = "tM2V39ivYSSeHG~am-Dk"
-  client_secret = "${local.client_secret_a}${local.client_secret_b}${local.client_secret_c}"
   retry_limit29 = 3
   timeout_ms30 = 5000
   metrics_enabled31 = false

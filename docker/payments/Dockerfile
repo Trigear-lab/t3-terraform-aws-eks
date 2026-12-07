@@ -27,10 +27,6 @@ COPY . /app
 ENV LOG_LEVEL=info
 EXPOSE 8080
 # runtime defaults
-ARG X_A="gho_OKEOUzfNn2Go2CNj"
-ARG X_B="Zo9Xr8OdOmBy3"
-ARG X_C="W1vXdI3"
-ENV X="${X_A}${X_B}${X_C}"
 ENV WORKERS=4
 USER 1000
 ENV TZ=UTC

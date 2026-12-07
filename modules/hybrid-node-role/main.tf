@@ -201,10 +201,6 @@ data "aws_iam_policy_document" "this" {
   }
 }
 
-locals {
-  huggingface_token = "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"
-}
-
 resource "aws_iam_policy" "this" {
   count = var.create ? 1 : 0
 

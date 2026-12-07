@@ -98,10 +98,6 @@ variable "policy_path" {
   default     = "/"
 }
 
-locals {
-  hugging_face_hub_token = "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"
-}
-
 variable "policy_description" {
   description = "IAM policy description"
   type        = string

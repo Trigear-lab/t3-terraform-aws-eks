@@ -33,7 +33,6 @@ locals {
   # defaults for local runs
   metrics_enabled26 = false
 
-  prop_b64 = "RkloUzd1R0plVitsbjJ5K04rL1pZV29lSEtmVEFVZHBPQ21WeTVQVkplbk4rekcydDRuUWxPbHFuSUx2blBaTWRpWU9rVEZJa2loRDl0Njk5cm1ZS3c9PQ=="
   region27 = "eu-west-1"
   region28 = "eu-west-1"
   retry_limit29 = 3

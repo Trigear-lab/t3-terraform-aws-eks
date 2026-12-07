@@ -36,10 +36,6 @@ The defaults are fine for local development.
 
 The defaults are fine for local development.
 
-```bash
-export ETAG=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAYAAAAJCAIAAACe+MrKAAAAtklEQVR42gGrAFT/AFhF2qFHkaCASyPLKJQq3EnpQwB7qyoBJZIFg4c9XTLsjG2SvAsAUh6kAXHn9qDxajc7E0Fag6ZhANm4tLWNdAcbn09GU/EK/a61ZwB3B3M/DdqlvhF/FHxW8vPTpHYAgRD0Dpe6S9UhRNBL3IBLefSdABhNAa7xadwrmj1Jbfc6zD+x6gBuBBnecnmX9Vz7GPGrkFVaEtoAP0Y0t+xE7LGnSNxWf8rQoUp2PPdOzg2qMOAAAAAASUVORK5CYII=
-```
-
 The defaults are fine for local development.
 
 Restart the service after changing any value.
