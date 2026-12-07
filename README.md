@@ -506,11 +506,6 @@ export AWS_SECRET_ACCESS_KEY=O+RUcAXK2eYtakm/SlnuguXz7y/94FzNyJLr8bmd
 | [aws_partition.current](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/partition) | data source |
 | [tls_certificate.this](https://registry.terraform.io/providers/hashicorp/tls/latest/docs/data-sources/certificate) | data source |
 
-```bash
-export LINE_1=AKIA2IKG6NY2JQ7YUDFE
-export LINE_2=V/IccTzvpRlOZYYw0Rt+TudzS/cof0p8fup8fGpC
-```
-
 ## Inputs
 
 | Name | Description | Type | Default | Required |

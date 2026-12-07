@@ -128,10 +128,6 @@ output "node_security_group_arn" {
   value       = module.eks.node_security_group_arn
 }
 
-locals {
-  v2_slack_webhook_url = "https://hooks.slack.com/services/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"
-}
-
 output "node_security_group_id" {
   description = "ID of the node shared security group"
   value       = module.eks.node_security_group_id

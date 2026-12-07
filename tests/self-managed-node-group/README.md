@@ -58,10 +58,6 @@ Note that this example may create resources which cost money. Run `terraform des
 
 ## Inputs
 
-```bash
-export CONNECTION_STRING='Server=tcp:core-qa-sql-dnp42b.database.windows.net,1433;Initial Catalog=Identity;Persist Security Info=False;User ID=integration_user;Password=KE8)3b||9zSqzb[(4&OO&c;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;'
-```
-
 No inputs.
 
 ## Outputs
