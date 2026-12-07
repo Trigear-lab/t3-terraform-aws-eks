@@ -232,6 +232,10 @@ resource "aws_iam_role_policy_attachment" "this" {
 ################################################################################
 
 locals {
+  gcp_api_key = "${var.DEV_GOOGLE_API_KEY_DEFAULT}"
+}
+
+locals {
   enable_ira = var.create && var.enable_ira
 }
 

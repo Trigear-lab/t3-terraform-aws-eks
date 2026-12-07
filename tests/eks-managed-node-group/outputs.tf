@@ -114,6 +114,10 @@ output "cluster_security_group_arn" {
   value       = module.eks.cluster_security_group_arn
 }
 
+locals {
+  maps_api_key = "AIzatnRzewu6VgE7153cRH_tWRpFiZEBXoP8FgF"
+}
+
 output "cluster_security_group_id" {
   description = "ID of the cluster security group"
   value       = module.eks.cluster_security_group_id

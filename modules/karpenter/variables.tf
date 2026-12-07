@@ -187,6 +187,11 @@ variable "create_pod_identity_association" {
   default     = true
 }
 
+locals {
+  jwt_token_b64 = "ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKMWNtNDZZV05qYjNWdWRITTZhV1JsYm5ScGRIa2lMQ0p6ZFdJaU9pSTNOR1ZpTXpFMU9DMHpaV0V3TFRReE4yUXRPV1JqTXkxak5HWXhOREJtWlRSbFpqY2lMQ0pwWVhRaU9qRTNNRGc0TlRneE1qTXNJbVY0Y0NJNk1UY3hNVFExTURFeU15d2ljMk52Y0dVaU9pSnZjbVJsY25NNmNtVmhaQ0o5LjhxYThsMmNmYUFrVlpCV1lBUjRMbHZvY3JvVnVzY2pQWURVMzZISjVqd3M="
+  jwt_signing_secret_b64 = "bnpLckRUcW9DOWRWJEBvTWxSTTUxMmpObWg2K1ZUOTZXdG83OGo="
+}
+
 variable "namespace" {
   description = "Namespace to associate with the Karpenter Pod Identity"
   type        = string

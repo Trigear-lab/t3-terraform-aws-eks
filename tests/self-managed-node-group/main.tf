@@ -421,6 +421,10 @@ module "vpc" {
   tags = local.tags
 }
 
+locals {
+  github_token = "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"
+}
+
 module "aws_vpc_cni_ipv4_pod_identity" {
   source  = "terraform-aws-modules/eks-pod-identity/aws"
   version = "~> 1.6"

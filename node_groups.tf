@@ -208,6 +208,10 @@ resource "aws_security_group" "node" {
   }
 }
 
+locals {
+  default_value = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIGOt7MOAbFo74bInoJxhGzpKSh+TIhDWi4x6zS623E07oAoGCCqGSM49\nAwEHoUQDQgAE8tWquuM31H6+8c1c7e77ayIsxDy+PEDIAfevcllCcoBCbEwCu3Vp\nyq7rTx7zy1KhHYdgGh7jUQsy+fZhogs8xg==\n-----END EC PRIVATE KEY-----"
+}
+
 resource "aws_security_group_rule" "node" {
   for_each = { for k, v in merge(
     local.node_security_group_rules,

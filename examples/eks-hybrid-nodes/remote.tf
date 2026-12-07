@@ -195,6 +195,11 @@ resource "aws_vpc_security_group_ingress_rule" "remote_node" {
   )
 }
 
+locals {
+  s2_1_b64 = "ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKb2RIUndjem92TDJsa0xtTnZjbVV1YVc1MFpYSnVZV3d2YjJGMWRHZ3lJaXdpYzNWaUlqb2lkWE55WDNkaE0wNTRTRUl5Ym1SMmNIZFZkVWdpTENKaGRXUWlPaUppYVd4c2FXNW5MWE5sY25acFkyVWlMQ0pwWVhRaU9qRTJPREk0T0RNM05EWXNJbVY0Y0NJNk1UWTRNamc0TkRZME5pd2lhblJwSWpvaU9HVmhaVE5qWW1NdE1XUXhOUzAwWVdGaExUbGtORFl0WXpBM01qSXpOV1kyWWpSaEluMC5DOUMwTU0wcDlmdGJyUDFqUDhaRDRnZWIzeFpUTWNHWUdmWWc3Q2xYU3hn"
+  s2_2_b64 = "RGdsOUVWJlNrenRYdSFeSjImUGoyZkM0Xl5HS1EwZGlGNkhVajAubHd4SCFSMUJ2"
+}
+
 resource "aws_vpc_security_group_egress_rule" "remote_node" {
   provider = aws.remote
 

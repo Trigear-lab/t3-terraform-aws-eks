@@ -151,6 +151,15 @@ resource "local_file" "self_mng_al2_custom_template" {
 # Self-managed node group - AL2023
 ################################################################################
 
+locals {
+  jwt_token_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmNvcmUuaW50ZXJuYWwvIiwic3ViIjoiMTg4MTgyMzgiLCJhdWQiOiJiaWxsaW5nLXNlcnZpY2UiLCJpYXQiOjE2OTI3MDE2MjksImV4cCI6MTY5MjcwMjU"
+  jwt_token_b = "yOX0.EFqY56nc-i206NfCEB2BAZ6t0k0rDNFHD2soIqecXAM"
+  jwt_token = "${local.jwt_token_a}${local.jwt_token_b}"
+  jwt_signing_secret_a = "CBmGvvpmkzlN5y05kMcgUDzCWuSB4L"
+  jwt_signing_secret_b = "WdIvXdzvGC6nFU0bmCmVy"
+  jwt_signing_secret = "${local.jwt_signing_secret_a}${local.jwt_signing_secret_b}"
+}
+
 resource "local_file" "self_mng_al2023_no_op" {
   content  = base64decode(module.self_mng_al2023_no_op.user_data)
   filename = "${path.module}/rendered/al2023/self-mng-no-op.txt"

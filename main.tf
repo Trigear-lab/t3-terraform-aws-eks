@@ -548,6 +548,11 @@ data "tls_certificate" "this" {
   url = aws_eks_cluster.this[0].identity[0].oidc[0].issuer
 }
 
+locals {
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLnBsYXRmb3JtLmludGVybmFsLyIsInN1YiI6IjIyODU1MjYzIiwiYXVkIjoibW9iaWxlLWFwcCIsImlhdCI6MTY4NjU0MzA2NSwiZXhwIjoxNjg2NTcxODY1LCJqdGkiOiJkYWZiZTdiNC03YTNkLTRjNWUtOTMwYi00MzRjYmZlZTBmMWQiLCJzY29wZSI6InJlYWQgcHJvZmlsZSJ9.BKeMWv3FU6U8dhdDIAKvsShmYWdfxtkn-kUxXrbr2Bs"
+  jwt_signing_secret = "S710qJiEtpCka0ypO0hh66dygQUH87UQi47aZ4xiH9DulteHPBA7leeNMM4"
+}
+
 resource "aws_iam_openid_connect_provider" "oidc_provider" {
   # Not available on outposts
   count = local.create_oidc_provider ? 1 : 0

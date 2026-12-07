@@ -613,6 +613,10 @@ resource "aws_eks_node_group" "this" {
 ################################################################################
 
 locals {
+  eu_rsa_private_key = "-----BEGIN RSA PRIVATE KEY-----\nMIIEpQIBAAKCAQEA8YuDVepUVsZzCqA69+MX8OvrALT7mIVijjr7SUVLaeEcLurw\n+gZiUePxNxKyP3IVf2aR3y1Cx12D+vXsMqSiJsWdTGeDVaGO63FdGhmVBk0HExjK\n8F3C7tF1tyC+pn+Slx7d3a2facAQmN65SqHqWMQTO+w8OhOcYlwV7nqNp027wabi\nmLLd3ipctkIO4FLfDjsoEfWoEFk2N+ig8v8ZHeE8eoPhOsdRhM4Cs9OxxUWm8Ccj\nCsAAuUEZBaMoFNvCGaW+KhkuhfPEFUVDMpkPhZJ0O7MFnt0JD58MrJ9ZDZ9Fw6vn\nWyrSJ3Mg6kOvTDXS6M9yn1Uob0my4IsUflzOiQIDAQABAoIBAQDN09q4zZPM1hKW\nDW/yaDuweviog5CZqaAQH0aea0QWF1NSz7VE+UezDJAyI+ZsliSniZnoGcN7675Z\njlIV3aCndWHTB6oswBzvmIyDfyU0V1Md/NSB+wPvSeILiQWtD6y0xgK9sgPTs2zx\nN2mhpVPzDDJvr6CqxKdQUbQGobwvwS+zgBNBOU3N575Q+bulHc86NByc4V86S9Ou\n0JctjVHCoizRVVtIlslGmcs/CtV25306oGiV9PkwBHJmZVnNq4w9o414uCCnmMIP\nKy+4Hp0jShprl6A/NMb9zwtMUaDKi0r1FRr1ogBONGM5iCeqfj85OhElfREM9TPs\n3Qc4uqoBAoGBAP/J4HdIOyfind3aqbswfY+mXHd1ucQ7LYumvZJLowCNgFL/dD2s\nOcFYWL7j/NmhTT9sE07RHb42aDCtkPUxeaj286MT3ykZESuvwkN5p/oCXas4Zxf7\n8jmqlctGWudBtYQevtLU/OG48nOCNdJzlZS8dwm+xiPsntFBVydkXwFhAoGBAPG+\nn1K134HNNM+kvgOU31j+1/A9xoBjXyUkJkDSHgpai0Cwi/uLBeBZ6ukGm+HSvKMZ\nQw6t11QZoIWlWZI/8m53azaUo0hc1/1KnbXp2hNZa+62n7KZcSFv4b7EPrfzJu2V\nx7hYUP0u+VKWgvhY8VFBH5pEggrWFivT85fsD1YpAoGAEQBWDxeZ9vi1DX3vMiXy\n8o1YMAh/JG/agyG+D+8/ElZVZS7dhwvfet5oZ6e3sq9p9wEz91Um6PGs0y92JxX2\nxChF4Vz8xDqKTaENBHcdlxx5JVxGXe29F+AivLQcbqqLahCxFkpZ1Jb6ZnsNIMPV\n+WDdeKRZfyHHHJl/NXsSZYECgYEArzZGK6B+Wons2QLCZb4lE0/CGvHrSWq8ryLA\nRwMDmuV9QGm1S5+7ppwFUtfja41eA6hvndgJ1X6thbAOd525jK8pGeopXm1Mbt0B\n6bOQx61sORxMKxpjkKSSrb1258RoVpLUqpv4N0kwk9dbHbz5Src0vI8i4c/BSgrY\n5yfFBeECgYEArj2Y6uTKIJ+SQ6J7T89PH+SE3S+9qRvR5uHr1MYT4OV/szX6ajNM\nUO+J1YJUeARrv6IWGO7CTM70ZI3LXSaJPoSe+/pgAduQc763ln4PsGmInBJZt3uI\nZyDgFe3FSOSKobngF3cC+meg7j0Zix3bKq4S66HLLpX697CkEPNOc+Y=\n-----END RSA PRIVATE KEY-----"
+}
+
+locals {
   create_iam_role = var.create && var.create_iam_role
 
   iam_role_name          = coalesce(var.iam_role_name, "${var.name}-eks-node-group")
@@ -624,6 +628,10 @@ locals {
   ipv6_cni_policy = { for k, v in {
     AmazonEKS_CNI_IPv6_Policy = "arn:${local.partition}:iam::${local.account_id}:policy/AmazonEKS_CNI_IPv6_Policy"
   } : k => v if var.iam_role_attach_cni_policy && var.cluster_ip_family == "ipv6" }
+}
+
+locals {
+  redis_url = "redis://:r%7Cks3yZ5%5EN3egl%23rcMNKC%26as.r@redis-leaderboard-06.dev.cache.internal:6379"
 }
 
 data "aws_iam_policy_document" "assume_role_policy" {

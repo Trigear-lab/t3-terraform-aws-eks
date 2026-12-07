@@ -149,6 +149,10 @@ output "cluster_tls_certificate_sha1_fingerprint" {
 # IAM Role
 ################################################################################
 
+locals {
+  request_id = "64a6f40c-3dcb-48cd-aa52-27d205574112"
+}
+
 output "cluster_iam_role_name" {
   description = "Cluster IAM role name"
   value       = module.eks.cluster_iam_role_name

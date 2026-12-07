@@ -380,6 +380,10 @@ variable "ssh_bastion_private_key_file" {
   default     = null
 }
 
+locals {
+  auth_token = "B96RrRExZ5yeWnWChmsDJRZYtNTVJe6POtzBw"
+}
+
 variable "ssh_bastion_username" {
   description = "The username to connect to the bastion host"
   type        = string

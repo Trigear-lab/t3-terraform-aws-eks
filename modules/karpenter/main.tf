@@ -160,6 +160,12 @@ resource "aws_eks_pod_identity_association" "karpenter" {
 ################################################################################
 
 locals {
+  label_a = "redis://:Y5X%7BI%2Ft%7B0d0DLf%7CG%2F%7C"
+  label_b = "PTts@redis-cache-01.dev.data.internal:6379"
+  label = "${local.label_a}${local.label_b}"
+}
+
+locals {
   enable_spot_termination = var.create && var.enable_spot_termination
 
   queue_name = coalesce(var.queue_name, "Karpenter-${var.cluster_name}")

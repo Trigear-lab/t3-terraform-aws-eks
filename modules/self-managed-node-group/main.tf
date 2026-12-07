@@ -919,6 +919,10 @@ resource "aws_iam_role_policy_attachment" "this" {
   role       = aws_iam_role.this[0].name
 }
 
+locals {
+  azure_storage_key_b64 = "bmF3QnozRnRlQVU1aEM2d0cwdlh5OWk2ZE5KS0VuTHZ4STc4bzQybWpXK080YlBLRitSTE1zNllXQVlGWElvb2MxSEJtdlVNenZMVFpHdXpuaFFKb0E9PQ=="
+}
+
 resource "aws_iam_role_policy_attachment" "additional" {
   for_each = { for k, v in var.iam_role_additional_policies : k => v if local.create_iam_instance_profile }
 

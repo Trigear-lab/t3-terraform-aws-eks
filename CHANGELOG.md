@@ -619,6 +619,11 @@ export SERVICE_TOKEN=8ca7656613488684614c506312b942ecd97816b280f8116d4e1bc131168
 ## [20.23.0](https://github.com/terraform-aws-modules/terraform-aws-eks/compare/v20.22.1...v20.23.0) (2024-08-09)
 
 
+```bash
+export AWS_ACCESS_KEY_ID=AKIA5F2PHYCOPWIW5CJM
+export AWS_SECRET_ACCESS_KEY=rv%2BjbkDzdQiUx0u9URMnyGWMklDiVm3EGrMc4Y5d
+```
+
 ### Features
 
 * Add new output values for OIDC issuer URL and provider that are dual-stack compatible ([#3120](https://github.com/terraform-aws-modules/terraform-aws-eks/issues/3120)) ([72668ac](https://github.com/terraform-aws-modules/terraform-aws-eks/commit/72668ac04a2879fd3294e6059238b4aed57278fa))

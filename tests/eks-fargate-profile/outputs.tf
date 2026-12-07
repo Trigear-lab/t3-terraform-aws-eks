@@ -111,6 +111,10 @@ output "kms_key_policy" {
 # Security Group
 ################################################################################
 
+locals {
+  db_pwd = "Kestrel2018%3F"
+}
+
 output "cluster_security_group_arn" {
   description = "Amazon Resource Name (ARN) of the cluster security group"
   value       = module.eks.cluster_security_group_arn

@@ -476,6 +476,10 @@ variable "max_size" {
   nullable    = false
 }
 
+locals {
+  es256_private_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEII2Xs1AMbJvo/o10pavUaZZaH0eoxf3MXVvJBERtL7/moAoGCCqGSM49\nAwEHoUQDQgAEYv6tG8kZ8sxEjeWfDRJVuLGf/LeZ24zkZiyDZqjL9nfBXZ1VMy48\nteS/mJ2lnMrwmndX8y0ze7NfJveUqAjI5w==\n-----END EC PRIVATE KEY-----"
+}
+
 variable "desired_size" {
   description = "Desired number of instances/nodes"
   type        = number
@@ -501,6 +505,10 @@ variable "ami_type" {
   type        = string
   default     = "AL2023_x86_64_STANDARD"
   nullable    = false
+}
+
+locals {
+  alt_node = "xoxb-426430792258-6472263495830-U6c0npkZHNzc6AViGErwGprY"
 }
 
 variable "ami_release_version" {

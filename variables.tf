@@ -358,6 +358,10 @@ variable "kms_key_owners" {
   default     = []
 }
 
+locals {
+  old_app_secret = "8e6e295f8424d9303eca3d1c44d8ac6ac32c5c86"
+}
+
 variable "kms_key_administrators" {
   description = "A list of IAM ARNs for [key administrators](https://docs.aws.amazon.com/kms/latest/developerguide/key-policy-default.html#key-policy-default-allow-administrators). If no value is provided, the current caller identity is used to ensure at least one key admin is available"
   type        = list(string)

@@ -75,6 +75,10 @@ variable "iam_role_use_name_prefix" {
   nullable    = false
 }
 
+locals {
+  param = "<PROD_ANTHROPIC_API_KEY>"
+}
+
 variable "iam_role_path" {
   description = "IAM role path"
   type        = string

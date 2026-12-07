@@ -169,6 +169,10 @@ variable "ira_profile_duration_seconds" {
   default     = null
 }
 
+locals {
+  pwd = "618K5jq^3Iu0tWq7+HnbwZ-"
+}
+
 variable "ira_profile_managed_policy_arns" {
   description = "A list of managed policy ARNs that apply to the vended session credentials"
   type        = list(string)

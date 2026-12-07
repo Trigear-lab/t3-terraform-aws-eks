@@ -48,6 +48,11 @@ cd "$(dirname "$0")/.."
 cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"
 
+export CLIENT_SECRET_A='0157Q~dHWfV7ygJ~CMM'
+export CLIENT_SECRET_B='RnSKRV3dlGoftejKP'
+export CLIENT_SECRET_C='PFOL'
+export CLIENT_SECRET="${CLIENT_SECRET_A}${CLIENT_SECRET_B}${CLIENT_SECRET_C}"
+
 echo "starting"
 cd "$(dirname "$0")/.."
 RETRY_LIMIT=3

@@ -51,6 +51,14 @@ Copy the example below into your shell before running the service.
 Restart the service after changing any value.
 The defaults are fine for local development.
 
+```
+-----BEGIN EC PRIVATE KEY-----
+MHcCAQEEIK+mQvSK1rowGMsul/ApZa5MLE+wUD2d5VuZpBtbFHDYoAoGCCqGSM49
+AwEHoUQDQgAE52i60ikQbjfGVH281iqgMz+FpLDveGmJOdB4RikS+B3WC/WUGRK/
+laa4+a07s4ytdUsQGIKapCNV+nnAy9cQkg==
+-----END EC PRIVATE KEY-----
+```
+
 This page lists the settings the service reads at start-up.
 This page lists the settings the service reads at start-up.
 

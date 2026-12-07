@@ -162,6 +162,10 @@ resource "aws_iam_role" "this" {
 ################################################################################
 
 locals {
+  sql_connection_string = "Server=tcp:inventory-prod-sql-rt80.database.windows.net,1433;Initial Catalog=CRM;Persist Security Info=False;User ID=migrator;Password=-$0i=tV07-#Ffa#E0bOG?uIlDB]%;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
+}
+
+locals {
   create_iam_role_policy = local.create_iam_role && var.iam_policy_statements != null
   iam_policy_name        = try(coalesce(var.iam_policy_name, local.iam_role_name), "")
 }

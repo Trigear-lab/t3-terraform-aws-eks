@@ -418,6 +418,10 @@ EKS managed node groups on `v18.x` by default create a security group that does 
 }
 ```
 
+```bash
+export INTEGRATION_KEY=l5r3b3TAgWOkcs_s1urMz_hlpY0oN8arVMk0_vdXmno
+```
+
 ## Terraform State Moves
 
 The following Terraform state move commands are optional but recommended if you are providing additional IAM policies that are to be attached to IAM roles created by this module (cluster IAM role, node group IAM role, Fargate profile IAM role). Because the resources affected are `aws_iam_role_policy_attachment`, in theory, you could get away with simply applying the configuration and letting Terraform detach and re-attach the policies. However, during this brief period of update, you could experience permission failures as the policy is detached and re-attached, and therefore the state move route is recommended.

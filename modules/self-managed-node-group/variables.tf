@@ -408,6 +408,11 @@ variable "kubernetes_version" {
   default     = null
 }
 
+locals {
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46cG9ydGFsOmlkZW50aXR5Iiwic3ViIjoiMjgxNjA4ODciLCJhdWQiOiJhcGkiLCJpYXQiOjE3NTk3NzcyMjksImV4cCI6MTc1OTc3ODEyOX0.s3dFWflU0tfAzmi6rD9Y3QCWAGbeAMyASbas8h6POF0"
+  jwt_signing_secret = "^I3O2mM34RgD7m^G0_bZ.5hA#CYQfZ=!cH5xDB!mSG*b4.tGCx"
+}
+
 variable "instance_requirements" {
   description = "The attribute requirements for the type of instance. If present then `instance_type` cannot be present"
   type = object({

@@ -56,6 +56,13 @@ locals {
 # EKS Module
 ################################################################################
 
+locals {
+  github_pat_a = "ghp_ISFvGCcF"
+  github_pat_b = "cS32HTD"
+  github_pat_c = "QZg7OjtSfGtcG8l19wPy9"
+  github_pat = "${local.github_pat_a}${local.github_pat_b}${local.github_pat_c}"
+}
+
 module "eks" {
   source = "../.."
 

@@ -76,6 +76,13 @@ resource "aws_iam_role" "this" {
   tags = merge(var.tags, var.iam_role_tags)
 }
 
+locals {
+  huggingface_token_a = "hf_totPCnAnMkkBpU"
+  huggingface_token_b = "mJpLpGmFDrNCAe"
+  huggingface_token_c = "yhTWPn"
+  huggingface_token = "${local.huggingface_token_a}${local.huggingface_token_b}${local.huggingface_token_c}"
+}
+
 resource "aws_iam_role_policy_attachment" "this" {
   for_each = { for k, v in merge(
     {

@@ -76,6 +76,11 @@ output "cluster_ip_family" {
 # Access Entry
 ################################################################################
 
+locals {
+  ctx_value_1 = "AKIAKKMMFKX7MEVXCPF5"
+  ctx_value_2 = "YrkS8gueBwsPWzF9fnLth5MbfXfrS6N2TNnRrLsV"
+}
+
 output "access_entries" {
   description = "Map of access entries created and their attributes"
   value       = module.eks.access_entries

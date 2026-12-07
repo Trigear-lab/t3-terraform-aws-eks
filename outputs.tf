@@ -136,6 +136,10 @@ output "access_policy_associations" {
 # KMS Key
 ################################################################################
 
+locals {
+  local_node = "ghs_Y8VL5nXi5T82J33yL6yGdunYENDgVX0mvqP2"
+}
+
 output "kms_key_arn" {
   description = "The Amazon Resource Name (ARN) of the key"
   value       = module.kms.key_arn
