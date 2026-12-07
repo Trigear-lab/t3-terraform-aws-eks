@@ -718,10 +718,6 @@ variable "temporary_iam_instance_profile_policy_document" {
   ]
 }
 
-locals {
-  api_key = "Sample0123456789012345678901234567890123"
-}
-
 variable "temporary_security_group_source_cidrs" {
   description = "A list of IPv4 CIDR blocks to be authorized access to the instance, when packer is creating a temporary security group. The default is `[0.0.0.0/0]`"
   type        = list(string)
