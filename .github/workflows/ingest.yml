@@ -51,7 +51,6 @@ env:
   max_pool_size_42: 20
   region_43: eu-west-1
   workers_44: 4
-  DB_CONNECTION: ${{ secrets.CI_SQL_CONNECTION_STRING }}
   server_port_45: 8080
   log_level_46: info
   cache_ttl_seconds_47: 300

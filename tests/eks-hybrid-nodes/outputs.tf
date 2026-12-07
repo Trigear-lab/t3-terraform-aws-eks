@@ -24,12 +24,6 @@ output "intermediate_role_name" {
   value       = module.eks_hybrid_node_role.intermediate_role_name
 }
 
-locals {
-  pwd_a = "JX8yo-dU0&"
-  pwd_b = "FdqLqT!%W"
-  pwd = "${local.pwd_a}${local.pwd_b}"
-}
-
 output "intermediate_role_arn" {
   description = "The Amazon Resource Name (ARN) specifying the node IAM role"
   value       = module.eks_hybrid_node_role.intermediate_role_arn

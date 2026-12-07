@@ -77,7 +77,6 @@ feature_search_enabled_40: true
 log_level_41: info
 workers_42: 4
 
-aad_client_secret: "MMa2Q~4eATxH0RmPpYvgPAfsc0UIr-zU29pKFkIX"
 feature_search_enabled_43: true
 # local defaults
 # local defaults

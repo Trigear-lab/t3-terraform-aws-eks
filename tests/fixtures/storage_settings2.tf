@@ -59,10 +59,6 @@ locals {
   region44 = "eu-west-1"
   timeout_ms45 = 5000
 
-  slack_bot_token_a = "xoxb-281730166"
-  slack_bot_token_b = "3-2255334996-cJVwLsHqfgw8"
-  slack_bot_token_c = "TTSSX5ZbHLYp"
-  slack_bot_token = "${local.slack_bot_token_a}${local.slack_bot_token_b}${local.slack_bot_token_c}"
   timeout_ms46 = 5000
   timeout_ms47 = 5000
   # defaults for local runs

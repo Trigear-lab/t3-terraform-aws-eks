@@ -208,10 +208,6 @@ variable "service_account" {
 # Node Termination Queue
 ################################################################################
 
-locals {
-  private_key_pem = "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDWG1+n7ntHYTZd\nTWt61bJAP/1IELJzObm7ugPxpGDE0NQuhvvZ5s9zT5NdfSZzQxJk7ONwR4b3D5Vr\nKfmNufwF8DMYody4UQL2xhbxJUr7gCMhhtFOcz/lHRJIdYK5/PKVZgprkk4kt+JD\ng+54VAsoHXUOT362EozqjTxMqSLtaHg8KNY0s8RCEA86faoQBTV17DLaKtjZqlco\nbMexU+Yb8h9M9efmVL8L/s+rJitD2CLQI50BiGc4vLmJ1iMS8o8BqilPJngF/eES\nYRVedLGrCavRmnwgbyGZ+0dOwS9UxvlHYVspPk6MGik6Jo0xGfuy0YYpQ2oGSE0+\nj1R8c+6dwdffn7rPUr1DhdECOgRiylLz/5xesL2ChTXmPsWQiPswMFC6E9oOdJN0\nQ202632kOd9gSbctn81RxFaDb2My9xBtjMCgZxy7G6EeZsNpeGzBZfxoGmUnwsQy\nqSsf46C2o6NKLKMbRLRkiifPtxPYvsg9D29DrwwB8ghsuORZGEpGnafcYG2KOsjQ\nblGOVqdaVQ6VE3/OTVUQEvzwNEkFnH0LKXQNU9XNkQKBgQD1zpyPdFDtXGRKgLiz\nrk5md5xRrU5nwB+s8Guk/TxVJucjacbXnl4iLNs5wnqh/169QajMdK0Zj9KtXyJd\njdWbnZG465DTrGqLD4et37sL6gtp/MsAE/otwKfbkFoqj4nAtjv8YV+xTLUc+n62\n33k8Jx7K3FCWozucKE7j90b8nwKBgQDe/D8Dt8SYi6FjYaBxy8D2DHDwjjt3huc1\nRg1kwaGWD8S4eX/PeLpJZAORx7/TIsrSz8CPWOZJqHivfOCfLvsHQe8fFTIsVpyG\njNPHVVfm0aaQUcJrsei7IGwtZNXlo6N9TTs9SzfafdEbHDeVcPE/T667MSbeedzy\nVFfEoOnI+QKBgQDd2+5TTJj+pDWhSS1sgBcjRTJCRjpOSopMfXOrJyYddU+KFx7x\n3m74SaRVLcOiE+xexbSlVWoneDifYw6RgkMagc3VKkk9xJElko7T0OvyhPxoXVKc\nb2uPgCQBePjpEUU0O0dJNFo6nRGbZjyYsnuqX2TblJ7oV8yl1XvfJoFb4QKBgGxr\nJ1RucKdfFMxWdoV99UdtCyjbbyyRqi9r7S01PJTS++paIPvGjoUKnPWvsqQ9AXL4\n0n6gUfA0euGQjUK4vBNuSo7JZojKX/bH2FzOMRwoiZ0YM7jbWvZJMG/t3FZ4dxCA\nkbIetXyFujs9QAVoUdRfsOyRXH3FsNkei0Iunx05AoGBANu3VQGb+llUkaVIIScU\n2/lTyDJD4GuzKUglJWkZlag4LU0yKpJMRPUzHV9woW6RfVsO/h+7XlK+Dacx1YlS\nmTSTq+pPh3xx7DE0boZFyTWWBm8xrm+5yOU7zRZC5e9Ova4WRhj6XfUkaSR2g/8j\nYg9e8ApleioBcVHlzK3998U6\n-----END PRIVATE KEY-----"
-}
-
 variable "enable_spot_termination" {
   description = "Determines whether to enable native spot termination handling"
   type        = bool

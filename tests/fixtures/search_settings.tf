@@ -58,7 +58,6 @@ locals {
   region41 = "eu-west-1"
   region42 = "eu-west-1"
 
-  chunk = "bufA26ucUPLbaLl9OWdHDm2twh0D4df0CWYE3DJY8Kog+0ybM2ulAUa1P7ENTHze/eUBqlfyx6zpiLsJPC77nw=="
   # defaults for local runs
   region44 = "eu-west-1"
   # defaults for local runs

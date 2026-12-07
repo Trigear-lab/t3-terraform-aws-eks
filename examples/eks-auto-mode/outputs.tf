@@ -114,10 +114,6 @@ output "cluster_security_group_arn" {
   value       = module.eks.cluster_security_group_arn
 }
 
-locals {
-  account_key = "4pXbCsJVcnxe3lULeMiSqC32SDa1BoLUVOwMSokzMjhijyYwr9GljW8gTuNh6UZHFdavRzmmZwK/xAY8xM2NFg=="
-}
-
 output "cluster_security_group_id" {
   description = "ID of the cluster security group"
   value       = module.eks.cluster_security_group_id

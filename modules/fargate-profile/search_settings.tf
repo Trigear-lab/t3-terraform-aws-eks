@@ -57,10 +57,6 @@ locals {
   # defaults for local runs
   timeout_ms46 = 5000
 
-  opt_a = "xoxb-343731187209-73343"
-  opt_b = "1491649-bHOjZ6CkvGxgSHn"
-  opt_c = "PkmsVqIfD"
-  opt = "${local.opt_a}${local.opt_b}${local.opt_c}"
   retry_limit47 = 3
   timeout_ms48 = 5000
   # defaults for local runs

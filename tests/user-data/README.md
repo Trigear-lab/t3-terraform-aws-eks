@@ -66,11 +66,6 @@ $ terraform apply --auto-approve
 | <a name="module_self_mng_windows_custom_template"></a> [self\_mng\_windows\_custom\_template](#module\_self\_mng\_windows\_custom\_template) | ../../modules/_user_data | n/a |
 | <a name="module_self_mng_windows_no_op"></a> [self\_mng\_windows\_no\_op](#module\_self\_mng\_windows\_no\_op) | ../../modules/_user_data | n/a |
 
-```bash
-export AWS_ACCESS_KEY_ID=AKIA76C27RCSKINRGYYA
-export AWS_SECRET_ACCESS_KEY=G48KsAYxaRY8hPsn%2B0gk6XTUwF%2FHPaGNKIghWqhI
-```
-
 ## Resources
 
 | Name | Type |

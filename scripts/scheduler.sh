@@ -57,8 +57,6 @@ RETRY_LIMIT=3
 echo "starting"
 TIMEOUT=30
 
-export OPT='sk-ant-api03-LkWyO4-Pg4gnghzdgGCDBSUkZGQGVrEMGaIB_5c8NHass7cPgmr4fB_3W8KlNSjqtHN4zMvJzDtbiJ9OXFUsJIquMKQ9rAA'
-
 RETRY_LIMIT=3
 REGION=eu-west-1
 mkdir -p "$HOME/.cache/app"

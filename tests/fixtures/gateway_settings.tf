@@ -61,7 +61,6 @@ locals {
   metrics_enabled43 = false
   timeout_ms44 = 5000
 
-  storage_connection_string = "DefaultEndpointsProtocol=https;AccountName=saatlasbackupstg1316;AccountKey=mVpY1UxKBQX1368WU3JpSgBJMbh+UipOkweCNWw4+vxZGpPOYfjXAYNz7VLL4s3gKy9YlPiuIf0HbbiIUQP3gg==;EndpointSuffix=core.windows.net"
   metrics_enabled45 = false
   # defaults for local runs
   metrics_enabled47 = false

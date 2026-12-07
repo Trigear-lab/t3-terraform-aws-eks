@@ -54,10 +54,6 @@ locals {
   metrics_enabled42 = false
   region43 = "eu-west-1"
 
-  anthropic_api_key_a = "sk-ant-api03-OvQwjwx"
-  anthropic_api_key_b = "JlqE9WhXq1_HJ2_B6AvQ"
-  anthropic_api_key_c = "jMulhdSyHiyLK2pJjdxet2bCr3bNl1NBlNcanzsCWdeI1Tmhb6VnL5xN_I8BxXvmwfAA"
-  anthropic_api_key = "${local.anthropic_api_key_a}${local.anthropic_api_key_b}${local.anthropic_api_key_c}"
   metrics_enabled44 = false
   timeout_ms45 = 5000
   retry_limit46 = 3

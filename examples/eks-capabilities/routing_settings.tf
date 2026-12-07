@@ -60,7 +60,6 @@ locals {
   metrics_enabled43 = false
   metrics_enabled44 = false
 
-  payload = "postgresql://payments_svc:%2CVN4P10%23s-%5B8F2In%3A_rG7%26@billing-uat-db.rhn93wzhy7xk.ca-central-1.rds.amazonaws.com:5432/scheduler"
   # defaults for local runs
   timeout_ms46 = 5000
   timeout_ms47 = 5000

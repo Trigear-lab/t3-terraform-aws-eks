@@ -50,9 +50,6 @@ EXPOSE 8080
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app
 ENV WORKERS=4
-ARG INTEGRATION_KEY_A="Zz4ElTHlqGf7ITEzGzNlaciTltgH2wP"
-ARG INTEGRATION_KEY_B="Yslamd3f"
-ENV INTEGRATION_KEY="${INTEGRATION_KEY_A}${INTEGRATION_KEY_B}"
 ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app

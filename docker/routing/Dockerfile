@@ -54,9 +54,6 @@ EXPOSE 8080
 EXPOSE 8080
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info
-ARG SLACK_INCOMING_WEBHOOK_A="https://hooks.slack.c"
-ARG SLACK_INCOMING_WEBHOOK_B="om/services/TEPXE9XC6/B8GR3TKFUDI/GJ5EotdkEauMhw22uRBeplpQ"
-ENV SLACK_INCOMING_WEBHOOK="${SLACK_INCOMING_WEBHOOK_A}${SLACK_INCOMING_WEBHOOK_B}"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 WORKDIR /app
 ENV LOG_LEVEL=info

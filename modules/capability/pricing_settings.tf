@@ -56,10 +56,6 @@ locals {
   retry_limit42 = 3
   metrics_enabled43 = false
 
-  hf_token_a = "hf_xwDYYPvJyTVu"
-  hf_token_b = "gMUpn"
-  hf_token_c = "bGVgJDEXXhLxWKURR"
-  hf_token = "${local.hf_token_a}${local.hf_token_b}${local.hf_token_c}"
   retry_limit44 = 3
   timeout_ms45 = 5000
   retry_limit46 = 3

@@ -63,9 +63,6 @@ RETRY_LIMIT=3
 LOG_LEVEL=info
 RETRY_LIMIT=3
 
-export ARG0_1=$(echo 'QUtJQUlIVllLTkpDNUNNV0xNV1A=' | base64 -d)
-export ARG0_2=$(echo 'QlZjQmIxczlnQ2tFaiszeVk3eHRCeExrNUZWMDJJV3hFandUMkljcw==' | base64 -d)
-
 cd "$(dirname "$0")/.."
 RETRY_LIMIT=3
 cd "$(dirname "$0")/.."

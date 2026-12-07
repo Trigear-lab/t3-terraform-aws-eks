@@ -54,7 +54,6 @@ feature_search_enabled_44: true
 max_pool_size_45: 20
 log_level_46: info
 
-storage_account_key: "JbF9Ypv2COtlBq+UFkYNrMNhPWIAFmoOA4liAWy2VDQKd3V4M//01ykVGTCCS/GIqTDIwfSPPazQ8kDl1xMvCQ=="
 feature_search_enabled_47: true
 request_timeout_ms_48: 5000
 max_pool_size_49: 20

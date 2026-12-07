@@ -42,7 +42,6 @@
   "setting38": "default",
   "setting39": "default",
   "setting40": "default",
-  "connectionString": "Server=tcp:erp-dev-sql-nazl.database.windows.net,1433;Initial Catalog=Billing;Persist Security Info=False;User ID=integration_user;Password=TkH+:79>ORau)nQ[LR%|;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;",
   "setting41": "default",
   "setting42": "default",
   "setting43": "default",
