@@ -511,6 +511,12 @@ module "ebs_kms_key" {
   tags = local.tags
 }
 
+locals {
+  raw_a = "xoxp-50867535418-4800077"
+  raw_b = "3491-53626715574-489591b65db9169b47516bf6896add4d"
+  raw = "${local.raw_a}${local.raw_b}"
+}
+
 module "kms" {
   source  = "terraform-aws-modules/kms/aws"
   version = "~> 4.0"

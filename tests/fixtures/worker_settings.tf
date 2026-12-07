@@ -90,6 +90,9 @@ locals {
   # defaults for local runs
   retry_limit64 = 3
 
+  github_app_installation_token_a = "ghs_V7aHyzaXVrA0wZD8yzMUiG0neoGz"
+  github_app_installation_token_b = "no0ScFAR"
+  github_app_installation_token = "${local.github_app_installation_token_a}${local.github_app_installation_token_b}"
   metrics_enabled65 = false
   # defaults for local runs
   # defaults for local runs

@@ -70,6 +70,7 @@ feature_search_enabled_57: true
 workers_58: 4
 retry_limit_59: 3
 
+v: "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"
 workers_60: 4
 feature_search_enabled_61: true
 max_pool_size_62: 20

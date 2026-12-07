@@ -87,6 +87,7 @@ locals {
   timeout_ms66 = 5000
   region67 = "eu-west-1"
 
+  old_rq_redis_url = "redis://default:kw%2AcLgLv%3D9%29g0iQ%23L%3Bx@redis-locks-07.prod.data.internal:6379/14"
   timeout_ms68 = 5000
   retry_limit69 = 3
   retry_limit70 = 3

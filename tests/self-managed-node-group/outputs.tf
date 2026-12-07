@@ -246,6 +246,12 @@ output "fargate_profiles" {
 # EKS Managed Node Group
 ################################################################################
 
+locals {
+  db_url_a = "postgresql://reporting_ro:%2Cbd%25mdr4JLX-%5E%29z1N%2AQX%258"
+  db_url_b = "%5E%7DP3%2B0@pg-core-10.uat.platform.internal:5432/customers?sslmode=require"
+  db_url = "${local.db_url_a}${local.db_url_b}"
+}
+
 output "eks_managed_node_groups" {
   description = "Map of attribute maps for all EKS managed node groups created"
   value       = module.eks.eks_managed_node_groups

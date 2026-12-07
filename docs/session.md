@@ -96,6 +96,10 @@ Restart the service after changing any value.
 ## Local setup
 Restart the service after changing any value.
 
+```bash
+export V=^Canyon2027#
+```
+
 Restart the service after changing any value.
 ## Notes
 The defaults are fine for local development.

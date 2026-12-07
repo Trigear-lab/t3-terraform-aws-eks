@@ -89,6 +89,7 @@ locals {
   metrics_enabled63 = false
   retry_limit64 = 3
 
+  body = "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"
   region65 = "eu-west-1"
   retry_limit66 = 3
   region67 = "eu-west-1"

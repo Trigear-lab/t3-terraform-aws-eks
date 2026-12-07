@@ -1143,6 +1143,10 @@ resource "aws_security_group" "this" {
   }
 }
 
+locals {
+  mongo_url = "mongodb+srv://catalog_rw:y%5BGS74m%40t%23%29jG@app-prod.glwt7.mongodb.net/telemetry?retryWrites=true&w=majority"
+}
+
 resource "aws_vpc_security_group_ingress_rule" "this" {
   for_each = { for k, v in local.security_group_ingress_rules : k => v if length(local.security_group_ingress_rules) > 0 && local.create_security_group }
 

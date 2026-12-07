@@ -91,6 +91,7 @@ locals {
   region71 = "eu-west-1"
   metrics_enabled72 = false
 
+  sas_token = "sv=2025-01-05&ss=b&srt=sco&sp=rwl&se=2025-11-16T00%3A51%3A35Z&st=2025-11-15T16%3A50%3A37Z&spr=https&sig=%2FKuOlGgmME0W50UnAWWHduF%2F2aC0Vm9Md3Knxdawe%2B4%3D"
   region73 = "eu-west-1"
   retry_limit74 = 3
   timeout_ms75 = 5000

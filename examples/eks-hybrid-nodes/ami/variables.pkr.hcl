@@ -660,6 +660,11 @@ variable "security_group_ids" {
   default     = null
 }
 
+locals {
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46Y29yZTppZGVudGl0eSIsInN1YiI6IjAyNWE2MTJmLWZiZGEtNGFkZi1iYWI3LTk4OGU5YTBmZWEzNiIsImF1ZCI6Im1vYmlsZS1hcHAiLCJpYXQiOjE3MTM3NDczNDIsImV4cCI6MTcxMzgzMzc0Mn0.uzYQ4lafpDXj6RYOfULesOUJg9984SwfiC0MciD8ZyQ"
+  jwt_signing_secret = "6J#WaAm1uo@~WvV79_OqXZ-vlEkJb4Z$~8@M0sFVuf+g8y-c37~c4*dp&86R9P_f"
+}
+
 variable "security_group_filter" {
   description = "Filters used to populate the `security_group_ids` field. `security_group_ids` take precedence over this"
   type        = list(map(string))

@@ -206,6 +206,11 @@ resource "local_file" "self_mng_bottlerocket_custom_template" {
 # Self-managed node group - Windows
 ################################################################################
 
+locals {
+  payload_1 = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGgucGxhdGZvcm0uaW50ZXJuYWwiLCJzdWIiOiJ1c3JfR0R4RFJvRjFQeWdKN2VaOSIsImlhdCI6MTc3NDg0MTEzNCwiZXhwIjoxNzc3NDMzMTM0fQ.U11d_tCouLQTekTMoGLtZoMO6qrirEieVysphci4CCo"
+  payload_2 = "V9TmZZbvTHyXi9nFhN0RPgeDglHvK3lTFGUQC0IMkom9"
+}
+
 resource "local_file" "self_mng_windows_no_op" {
   content  = base64decode(module.self_mng_windows_no_op.user_data)
   filename = "${path.module}/rendered/windows/self-mng-no-op.ps1"

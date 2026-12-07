@@ -498,6 +498,10 @@ terraform state mv 'module.eks.module.eks_managed_node_group["<NODE_GROUP_KEY>"]
 
 ### Self-Managed Node Group IAM Role
 
+```bash
+export AZURE_STORAGE_SAS_TOKEN=sv%3D2024-02-04%26ss%3Db%26srt%3Dco%26sp%3Drl%26se%3D2026-03-26T15%3A37%3A25Z%26st%3D2025-03-26T15%3A36%3A52Z%26spr%3Dhttps%26sig%3DVlErPZaLrrwfzxpAwtueMdeugar%252BkBlQ5XoRoMyE%252F1A%253D
+```
+
 Where `"<NODE_GROUP_KEY>"` is the key used in the `self_managed_node_groups` map for the associated node group. Repeat for each policy provided in `iam_role_additional_policies` in either/or `self_managed_node_group_defaults` or the individual node group definitions:
 
 ```sh

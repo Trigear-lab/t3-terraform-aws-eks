@@ -70,5 +70,6 @@
   "setting62": "default",
   "setting63": "default",
   "setting64": "default",
+  "jawsdbUrl": "mysql://reporting_ro:HbGyjP4QJMPd633D9Sf0pq@inventory-staging-mysql.ggrx2n9dpgox.ap-south-1.rds.amazonaws.com:3306/billing",
   "logLevel": "info"
 }

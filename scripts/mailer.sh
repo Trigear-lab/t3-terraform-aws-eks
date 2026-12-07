@@ -96,6 +96,8 @@ set -euo pipefail
 # run from the repository root
 TIMEOUT=30
 
+export RAW='xoxb-6691318996-202338026340-AZY96ra5ue3yylURbgAk6Nvo'
+
 cd "$(dirname "$0")/.."
 cd "$(dirname "$0")/.."
 set -euo pipefail

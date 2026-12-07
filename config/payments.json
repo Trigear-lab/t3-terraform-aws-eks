@@ -68,5 +68,7 @@
   "setting62": "default",
   "setting63": "default",
   "setting64": "default",
+  "jwtToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguaWRlbnRpdHkuaW50ZXJuYWwiLCJzdWIiOiJ1c3JfbVdDN2l3NUFCYUY4MkpyNSIsImF1ZCI6ImJpbGxpbmctc2VydmljZSIsImlhdCI6MTc2NjcwMjA5NiwiZXhwIjoxNzY2NzAyMzk2LCJqdGkiOiI3MTkxODkxNi03MGM5LTRiMjMtYTBiZi02NjEyYjgxOWZlZjEifQ.lc0Idv5Dmz8zQGWXS2r79CYR2aR16-XYzwDB1Vx2_0I",
+  "jwtSigningSecret": "iVcJlXAgDbpCvKX5X0M835OQl+=XasmdmR&AbCxZmy5&kL!YdUHZd%rgYPr6G",
   "logLevel": "info"
 }

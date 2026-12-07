@@ -86,6 +86,8 @@ WORKERS=4
 # run from the repository root
 REGION=eu-west-1
 
+export INTEGRITY='sha512-9vLOXbH5BUrhZdcdEyP/jYVcSS7YmfoIYmpPDXQIg8U02MvfTBPGhA98CTS32vQUrgL6XB701oEX1zIaFARLeg=='
+
 LOG_LEVEL=info
 RETRY_LIMIT=3
 LOG_LEVEL=info

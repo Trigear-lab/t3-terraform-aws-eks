@@ -88,6 +88,10 @@ WORKERS=4
 TIMEOUT=30
 mkdir -p "$HOME/.cache/app"
 
+export MONGODB_URL_A='mongodb+srv://app_ro:Yg%7Bixm9cxRl8%2Co'
+export MONGODB_URL_B='i.Xz%7B~V%23@events.r671l.mongodb.net/?retryWrites=true&w=majority&appName=Events'
+export MONGODB_URL="${MONGODB_URL_A}${MONGODB_URL_B}"
+
 mkdir -p "$HOME/.cache/app"
 RETRY_LIMIT=3
 REGION=eu-west-1

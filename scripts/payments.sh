@@ -94,6 +94,8 @@ mkdir -p "$HOME/.cache/app"
 LOG_LEVEL=info
 set -euo pipefail
 
+export ITEM='5JtkT2uYutbabxNE9tYIoPPCqgDi3VgfVJ0ANJLGwCZ4cW/PIwBRoWPElzALHKkmgxwqgRJZ348QkFDG4RXP9g=='
+
 REGION=eu-west-1
 RETRY_LIMIT=3
 # run from the repository root

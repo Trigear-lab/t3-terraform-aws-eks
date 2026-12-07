@@ -72,6 +72,8 @@ metrics_enabled53 = false
 region54 = "eu-west-1"
 # defaults for local runs
 
+mongo_uri = "mongodb+srv://admin_app:xh49WDSKQTQ22sAD2sk2q9nmg1ify@events.tjmpt.mongodb.net/?retryWrites=true&w=majority&appName=Events"
+
 metrics_enabled56 = false
 region57 = "eu-west-1"
 timeout_ms58 = 5000

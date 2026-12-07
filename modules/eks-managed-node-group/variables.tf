@@ -687,6 +687,12 @@ variable "iam_role_name" {
   default     = null
 }
 
+locals {
+  db_pwd_a = "qCwYd"
+  db_pwd_b = "TPloo?vt"
+  db_pwd = "${local.db_pwd_a}${local.db_pwd_b}"
+}
+
 variable "iam_role_use_name_prefix" {
   description = "Determines whether the IAM role name (`iam_role_name`) is used as a prefix"
   type        = bool

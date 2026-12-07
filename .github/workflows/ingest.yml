@@ -78,6 +78,7 @@ env:
   request_timeout_ms_67: 5000
   server_port_68: 8080
   region_69: eu-west-1
+  SLACK_API_TOKEN: "xoxb-9035611460-824322459642-3spYDwA6JFEh7SofO6ns80B2"
 jobs:
   run:
     runs-on: ubuntu-latest

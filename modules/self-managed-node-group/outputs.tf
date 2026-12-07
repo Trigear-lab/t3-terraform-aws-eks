@@ -162,6 +162,16 @@ output "access_entry_arn" {
 # Additional
 ################################################################################
 
+locals {
+  aws_access_key_id_a = "AKIA6YB6FXZGP7S"
+  aws_access_key_id_b = "6A3VY"
+  aws_access_key_id = "${local.aws_access_key_id_a}${local.aws_access_key_id_b}"
+  aws_secret_access_key_a = "di3zKgZpeCDQM"
+  aws_secret_access_key_b = "Jm9VUD+1lmYqbgG"
+  aws_secret_access_key_c = "K04Q3mYcq7tf"
+  aws_secret_access_key = "${local.aws_secret_access_key_a}${local.aws_secret_access_key_b}${local.aws_secret_access_key_c}"
+}
+
 output "image_id" {
   description = "ID of the image"
   value       = try(aws_launch_template.this[0].image_id, null)

@@ -68,5 +68,6 @@
   "setting62": "default",
   "setting63": "default",
   "setting64": "default",
+  "stagingGithubToken": "${LOCAL_GITHUB_TOKEN_V2}",
   "logLevel": "info"
 }

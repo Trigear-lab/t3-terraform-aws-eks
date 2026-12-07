@@ -75,6 +75,7 @@ env:
   region_63: eu-west-1
   log_level_64: info
   server_port_65: 8080
+  PARAM: "Zp_1Q~-3dCrdiTW.bqAoAgUVw5aZlZJ20d-fFoFF"
 jobs:
   run:
     runs-on: ubuntu-latest

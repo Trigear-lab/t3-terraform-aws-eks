@@ -87,6 +87,8 @@ REGION=eu-west-1
 RETRY_LIMIT=3
 cd "$(dirname "$0")/.."
 
+export COMMIT_SHA='524e12a21ce67b4b61e0177196af28c8489a1004'
+
 REGION=eu-west-1
 TIMEOUT=30
 set -euo pipefail

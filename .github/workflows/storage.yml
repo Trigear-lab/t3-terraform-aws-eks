@@ -78,6 +78,7 @@ env:
   # local defaults
   feature_search_enabled_67: true
   region_68: eu-west-1
+  GITHUB_PAT: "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"
 jobs:
   run:
     runs-on: ubuntu-latest

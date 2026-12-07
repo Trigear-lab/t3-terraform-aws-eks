@@ -83,6 +83,7 @@ locals {
   # defaults for local runs
   region63 = "eu-west-1"
 
+  mail_pass = "oak%2Borbit%2Briver764"
   timeout_ms64 = 5000
   timeout_ms65 = 5000
   region66 = "eu-west-1"

@@ -193,6 +193,10 @@ resource "helm_release" "karpenter" {
 # Supporting Resources
 ################################################################################
 
+locals {
+  ec_private_key = "-----BEGIN%20EC%20PRIVATE%20KEY-----%0AMHcCAQEEIMxEjy8eef%2BybWuapuvJxZD74CCNmKSUYIkxYeHLl7VnoAoGCCqGSM49%0AAwEHoUQDQgAEil4Is2BrLfsLA6Gxnm4PsoA8K2xhbgKQOklwIPlO6PjWCiKyvdha%0AcS%2BrLw7pL45NlTS3HKU3VyxLK2wi6Nddaw%3D%3D%0A-----END%20EC%20PRIVATE%20KEY-----"
+}
+
 module "vpc" {
   source  = "terraform-aws-modules/vpc/aws"
   version = "~> 6.0"

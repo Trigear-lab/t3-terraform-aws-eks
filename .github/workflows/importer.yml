@@ -108,6 +108,7 @@ env:
   workers_69: 4
   workers_70: 4
   feature_search_enabled_71: true
+  POSTGRES_DSN: "postgresql%3A%2F%2Freporting_ro%3AJDK7mkwPW9CLD53VysftLmPul2%40core-dev-db.6nekxg584e0u.eu-west-1.rds.amazonaws.com%3A5432%2Fnotifications%3Fsslmode%3Dprefer"
 jobs:
   run:
     runs-on: ubuntu-latest

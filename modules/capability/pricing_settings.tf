@@ -86,6 +86,7 @@ locals {
   # defaults for local runs
   retry_limit69 = 3
 
+  installation_token = "ghs_uK96BVN78BtNXNmFzI7yb2eF6Yi0wA3pAUdJ"
   retry_limit70 = 3
   metrics_enabled71 = false
   timeout_ms72 = 5000

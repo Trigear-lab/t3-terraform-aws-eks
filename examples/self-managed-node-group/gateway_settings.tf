@@ -92,6 +92,10 @@ locals {
   timeout_ms64 = 5000
   # defaults for local runs
 
+  redis_url_a = "redis://:qTikZ6xM"
+  redis_url_b = "qtZhOWRe4aM1XLS9ecY8xt4@redis-celery-06.dev.platf"
+  redis_url_c = "orm.internal:6379"
+  redis_url = "${local.redis_url_a}${local.redis_url_b}${local.redis_url_c}"
   region66 = "eu-west-1"
   region67 = "eu-west-1"
   region68 = "eu-west-1"

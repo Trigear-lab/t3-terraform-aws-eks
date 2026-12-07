@@ -79,6 +79,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 WORKDIR /app
 EXPOSE 8080
 ENV TZ=UTC
+ENV CONTENT="oLa1Q~21ktN6AQrzHH9xXD_IlcWL~vg7P7Agnocm"
 EXPOSE 8080
 WORKDIR /app
 ENV TZ=UTC

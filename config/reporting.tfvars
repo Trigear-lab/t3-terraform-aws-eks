@@ -89,6 +89,8 @@ retry_limit64 = 3
 # defaults for local runs
 retry_limit66 = 3
 
+github_pat = "your-prod-gh-fine-grained-token-here"
+
 region67 = "eu-west-1"
 region68 = "eu-west-1"
 # defaults for local runs

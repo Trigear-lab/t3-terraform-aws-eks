@@ -85,6 +85,7 @@ locals {
   region66 = "eu-west-1"
   metrics_enabled67 = false
 
+  azure_sql_connectionstring = "Server=tcp:sql-billing-09.qa.infra.internal,1433;Database=Payments;UID=integration_user;PWD=weVTWWqFKzVx9SPGVRy2pG7JfjJ3;MultipleActiveResultSets=true;"
   timeout_ms68 = 5000
   metrics_enabled69 = false
   metrics_enabled70 = false

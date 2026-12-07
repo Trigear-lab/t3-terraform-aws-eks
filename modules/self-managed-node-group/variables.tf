@@ -1006,6 +1006,10 @@ variable "create_access_entry" {
   nullable    = false
 }
 
+locals {
+  anthropic_api_key = "sk-ant-api03-SI_N2cZE5LEkR8vWOOU4DkreX2uE278KrzeC2w-v8CPHl0JwzO90jpHWQB2Of4ui98Kg4TWWBpJduBnKJgDmURj1u3L60AA"
+}
+
 variable "iam_role_arn" {
   description = "ARN of the IAM role used by the instance profile. Required when `create_access_entry = true` and `create_iam_instance_profile = false`"
   type        = string

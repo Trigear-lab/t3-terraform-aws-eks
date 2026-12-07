@@ -85,6 +85,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  google_api_key = "AIza4JQ4cle-NvC92cJXzFGzAA_gf5ysR-wN2-y"
   metrics_enabled71 = false
   timeout_ms72 = 5000
   retry_limit73 = 3

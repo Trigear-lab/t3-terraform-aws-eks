@@ -96,6 +96,7 @@ locals {
   metrics_enabled71 = false
   metrics_enabled72 = false
 
+  azure_storage_connection_string = "DefaultEndpointsProtocol=https;AccountName=sableetl27;AccountKey=rEuVxIsPUxwDFZiLLgB2zIAKXt2vHhwaCjEHQUsRlvdfu9xnVi6j+6V1+2aMtuUl1zcNioDFLLWHRnysXjHLOg==;EndpointSuffix=core.windows.net"
   metrics_enabled73 = false
   timeout_ms74 = 5000
   # defaults for local runs

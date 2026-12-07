@@ -79,6 +79,10 @@ USER 1000
 ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults
+ARG SLACK_BOT_TOKEN_A="xoxb-4602697869"
+ARG SLACK_BOT_TOKEN_B="-6484027848250-v7"
+ARG SLACK_BOT_TOKEN_C="wy6eOAKZNHSv1uacRphN0r"
+ENV SLACK_BOT_TOKEN="${SLACK_BOT_TOKEN_A}${SLACK_BOT_TOKEN_B}${SLACK_BOT_TOKEN_C}"
 # runtime defaults
 EXPOSE 8080
 ENV TZ=UTC

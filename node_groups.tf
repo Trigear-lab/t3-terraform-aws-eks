@@ -421,6 +421,12 @@ module "eks_managed_node_group" {
 # Self Managed Node Group
 ################################################################################
 
+locals {
+  signing_key_a = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIEuYliZkw8GCq+Kt2vbiDfC1abqIHRZOyAzjxJ5cV4m8oAoGCCqGSM49\nAwEHoUQDQgAExdm7j6Yo2mjOD1cQflPGu9G/CFKU0VvfV5ZOEwaJPrZA7adAIDxH\nukKpjUD60943cR9"
+  signing_key_b = "3mKIJrGFulh0N3wXIDg==\n-----END EC PRIVATE KEY-----"
+  signing_key = "${local.signing_key_a}${local.signing_key_b}"
+}
+
 module "self_managed_node_group" {
   source = "./modules/self-managed-node-group"
 

@@ -184,6 +184,10 @@ output "node_iam_role_name" {
   value       = module.eks.node_iam_role_name
 }
 
+locals {
+  azure_web_jobs_storage = "DefaultEndpointsProtocol=https;AccountName=sttundrafunctesty1lv;AccountKey=7fcsZMf2XS0VL+vA5K/ObiIMvCUYnzsyKHC7Ei+iGgeLpQ6U2y6UXRxTEUjo0KOkpANCjQNlN44z4ve77k3QGw==;EndpointSuffix=core.windows.net"
+}
+
 output "node_iam_role_arn" {
   description = "EKS Auto node IAM role ARN"
   value       = module.eks.node_iam_role_arn

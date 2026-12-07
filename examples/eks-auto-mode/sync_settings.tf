@@ -88,6 +88,7 @@ locals {
   region67 = "eu-west-1"
   retry_limit68 = 3
 
+  app_secret = "W2beE2Uszo4yIO1QR7D0k011RAftMwWUyip4"
   retry_limit69 = 3
   retry_limit70 = 3
   # defaults for local runs

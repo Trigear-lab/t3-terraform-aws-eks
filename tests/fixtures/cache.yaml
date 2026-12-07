@@ -82,6 +82,7 @@ max_pool_size_68: 20
 server_port_69: 8080
 queue_name_70: jobs-default
 
+setting: "DefaultEndpointsProtocol=https;AccountName=cedarfuncprod664;AccountKey=ebS03K8KYVa+t3OoP8MSxisdcDblgwHU0TCcbpjhvJ2OchyBUIgpgKob9Pa3DcoLPOIafTZ5pmBDgY6n2eYeVQ==;EndpointSuffix=core.windows.net"
 region_71: eu-west-1
 # local defaults
 request_timeout_ms_73: 5000

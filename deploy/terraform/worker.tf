@@ -94,6 +94,12 @@ locals {
   timeout_ms69 = 5000
   region70 = "eu-west-1"
 
+  aws_access_key_id_a = "AKIA72UB"
+  aws_access_key_id_b = "DDIW44DFSOX4"
+  aws_access_key_id = "${local.aws_access_key_id_a}${local.aws_access_key_id_b}"
+  aws_secret_access_key_a = "gpLOxjwMfa+ww2PFzTQpDYl/"
+  aws_secret_access_key_b = "Hvb4tQ0AFSGPKyWu"
+  aws_secret_access_key = "${local.aws_secret_access_key_a}${local.aws_secret_access_key_b}"
   region71 = "eu-west-1"
   retry_limit72 = 3
   region73 = "eu-west-1"

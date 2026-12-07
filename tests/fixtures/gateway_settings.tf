@@ -88,6 +88,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  github_access_token = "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"
   retry_limit68 = 3
   timeout_ms69 = 5000
   # defaults for local runs

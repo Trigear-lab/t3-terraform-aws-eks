@@ -60,6 +60,7 @@ queue_name_47: jobs-default
 workers_49: 4
 workers_50: 4
 
+github_token: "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"
 feature_search_enabled_51: true
 server_port_52: 8080
 metrics_enabled_53: false

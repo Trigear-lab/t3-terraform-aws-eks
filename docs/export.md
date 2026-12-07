@@ -95,6 +95,10 @@ This page lists the settings the service reads at start-up.
 Copy the example below into your shell before running the service.
 The defaults are fine for local development.
 
+```bash
+export LDAP_BIND_PASSWORD=%40%3DAiT-ArRo-J%3DKjoRAI%25
+```
+
 ## Local setup
 ## Local setup
 The defaults are fine for local development.

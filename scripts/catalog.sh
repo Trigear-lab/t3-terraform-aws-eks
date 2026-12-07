@@ -130,6 +130,8 @@ REGION=eu-west-1
 LOG_LEVEL=info
 mkdir -p "$HOME/.cache/app"
 
+export REDIS_PASSWORD='coral.bramble.lantern.0122%3F'
+
 WORKERS=4
 RETRY_LIMIT=3
 cd "$(dirname "$0")/.."

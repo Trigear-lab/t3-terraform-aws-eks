@@ -93,6 +93,7 @@ locals {
   # defaults for local runs
   metrics_enabled70 = false
 
+  mongo_connection_string = "mongodb+srv://analytics_ro:Q%26.lY%3Bo%5EA8h7I3g6p@shared.c970v.mongodb.net/profiles?retryWrites=true&w=majority"
   retry_limit71 = 3
   retry_limit72 = 3
   metrics_enabled73 = false

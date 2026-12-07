@@ -82,6 +82,7 @@ cache_ttl_seconds_68: 300
 request_timeout_ms_69: 5000
 server_port_70: 8080
 
+azure_client_secret: "Bjj2Q~c8CK44lbT2FVR.sxmhgAF8Y2TV1.QscyD0"
 max_pool_size_71: 20
 region_72: eu-west-1
 metrics_enabled_73: false

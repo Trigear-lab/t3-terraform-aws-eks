@@ -94,6 +94,10 @@ The defaults are fine for local development.
 The defaults are fine for local development.
 
 
+```bash
+export SSH_PRIVATE_KEY=[SSH_KEY]
+```
+
 ## Local setup
 
 Copy the example below into your shell before running the service.

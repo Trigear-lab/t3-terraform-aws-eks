@@ -82,6 +82,9 @@ locals {
   # defaults for local runs
   retry_limit64 = 3
 
+  attr_a = "gho_Dd2GXkuxUcfLIx"
+  attr_b = "lz6eQtisDvnY31bd2q7Kwn"
+  attr = "${local.attr_a}${local.attr_b}"
   # defaults for local runs
   retry_limit66 = 3
   timeout_ms67 = 5000

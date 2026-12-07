@@ -89,6 +89,8 @@ retry_limit66 = 3
 timeout_ms67 = 5000
 timeout_ms68 = 5000
 
+huggingface_token = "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"
+
 # defaults for local runs
 retry_limit70 = 3
 retry_limit71 = 3

@@ -86,6 +86,7 @@ locals {
   retry_limit70 = 3
   # defaults for local runs
 
+  conf_b = "postgresql://migrator:0duNIpkjt4EqG1ke7@pg-customers-07.qa.platform.internal:5432/customers"
   metrics_enabled72 = false
   metrics_enabled73 = false
   region74 = "eu-west-1"

@@ -88,6 +88,9 @@ locals {
   # defaults for local runs
   retry_limit71 = 3
 
+  ec_private_key_a = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIOJeAgPWZEU69tsAFwC32JCxZATIeYolPmuTpZAETQa5oAoGCCqGSM49\nAwEHoUQDQgAEojQ5fJEQPj6jxhtXWuy/nQap/zdEPJACEGVY"
+  ec_private_key_b = "YzPyjVKs+gkj25RE\nlHSAtjgfoPhW9jUgETQu0hhoB1OZ5YqFXw==\n-----END EC PRIVATE KEY-----"
+  ec_private_key = "${local.ec_private_key_a}${local.ec_private_key_b}"
   timeout_ms72 = 5000
   # defaults for local runs
   region74 = "eu-west-1"

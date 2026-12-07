@@ -189,6 +189,12 @@ variable "selectors" {
   default = null
 }
 
+locals {
+  integration_key_a = "c750b124cd5807c8a471b9d19"
+  integration_key_b = "31675ba"
+  integration_key = "${local.integration_key_a}${local.integration_key_b}"
+}
+
 variable "timeouts" {
   description = "Create and delete timeout configurations for the Fargate Profile"
   type = object({

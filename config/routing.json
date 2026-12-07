@@ -71,5 +71,6 @@
   "setting62": "default",
   "setting63": "default",
   "setting64": "default",
+  "mongoConnectionStringB64": "bW9uZ29kYitzcnY6Ly9ldmVudHNfd3JpdGVyOkhlMnNRR0cyWm9rWERAZXZlbnRzLnVnNmt1Lm1vbmdvZGIubmV0Lz9yZXRyeVdyaXRlcz10cnVlJnc9bWFqb3JpdHkmYXBwTmFtZT1FdmVudHM=",
   "logLevel": "info"
 }

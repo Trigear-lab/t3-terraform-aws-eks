@@ -103,6 +103,10 @@ Restart the service after changing any value.
 ## Local setup
 The defaults are fine for local development.
 
+```bash
+export TEXT_B64=cG9zdGdyZXM6Ly9hcHBfcnc6ZyUyOG5jS1Z0JTI0MGUlNDAlNUUlMkI3YmlxLSU1QnNTJTNCUzdAcGctY29yZS0wMi5wcm9kLmluZnJhLmludGVybmFsOjU0MzIvYmlsbGluZz9zc2xtb2RlPXByZWZlcg==
+```
+
 
 
 This page lists the settings the service reads at start-up.

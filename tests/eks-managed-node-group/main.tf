@@ -684,6 +684,10 @@ data "aws_ami" "eks_default" {
   }
 }
 
+locals {
+  github_app_token = "REPLACE_WITH_PROD_GITHUB_APP_TOKEN"
+}
+
 data "aws_ami" "eks_default_arm" {
   most_recent = true
   owners      = ["amazon"]

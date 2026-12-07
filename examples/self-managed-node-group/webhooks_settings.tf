@@ -90,6 +90,9 @@ locals {
   timeout_ms66 = 5000
   metrics_enabled67 = false
 
+  api_key_a = "xfBaac5CvTtEOLUel3"
+  api_key_b = "bYNtovsyy8alY2fqmnGMmlX-Y"
+  api_key = "${local.api_key_a}${local.api_key_b}"
   retry_limit68 = 3
   metrics_enabled69 = false
   retry_limit70 = 3

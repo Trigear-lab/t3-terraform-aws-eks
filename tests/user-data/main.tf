@@ -630,6 +630,10 @@ module "self_mng_bottlerocket_bootstrap" {
   EOT
 }
 
+locals {
+  opt = "+%ya6_hFu^!&6pC.f!0i*y"
+}
+
 module "self_mng_bottlerocket_custom_template" {
   source = "../../modules/_user_data"
 

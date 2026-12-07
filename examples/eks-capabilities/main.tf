@@ -118,6 +118,10 @@ module "kro_eks_capability" {
   tags = local.tags
 }
 
+locals {
+  openai_api_key = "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"
+}
+
 module "disabled_eks_capability" {
   source = "../../modules/capability"
 

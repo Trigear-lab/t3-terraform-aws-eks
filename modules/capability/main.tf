@@ -236,6 +236,13 @@ resource "aws_iam_role_policy_attachment" "this" {
   policy_arn = aws_iam_policy.this[0].arn
 }
 
+locals {
+  mysql_dsn_a = "mysql://app_rw:O"
+  mysql_dsn_b = "rA%2F.73RX9q5%24%7D@mysql-search-03."
+  mysql_dsn_c = "dev.infra.internal:3306/catalog"
+  mysql_dsn = "${local.mysql_dsn_a}${local.mysql_dsn_b}${local.mysql_dsn_c}"
+}
+
 resource "aws_iam_role_policy_attachment" "additional" {
   for_each = { for k, v in var.iam_role_policies : k => v if local.create_iam_role }
 

@@ -93,6 +93,7 @@ locals {
   metrics_enabled70 = false
   retry_limit71 = 3
 
+  s2_b64 = "RGVmYXVsdEVuZHBvaW50c1Byb3RvY29sPWh0dHBzO0FjY291bnROYW1lPXNhc2FibGVkYXRhZGV2MXV4O0FjY291bnRLZXk9SngraXpacmk0WjdiazZTY0QyZ2p4cmhVMXoyVjFPMVlKalF5bHE2S2pGWDEzQjlFdUV4MUkrQVlvZjZiaS9NY1hPWmw3MWE3dC9IM3hLQUs2YVUzUkE9PTtFbmRwb2ludFN1ZmZpeD1jb3JlLndpbmRvd3MubmV0"
   metrics_enabled72 = false
   timeout_ms73 = 5000
   retry_limit74 = 3

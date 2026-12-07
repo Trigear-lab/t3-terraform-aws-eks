@@ -78,6 +78,8 @@ ENV TZ=UTC
 ENV LOG_LEVEL=info
 ENV LOG_LEVEL=info
 ENV LOG_LEVEL=info
+ENV AWS_ACCESS_KEY_ID="AKIAXOOUR2ZJFGH744YM"
+ENV AWS_SECRET_ACCESS_KEY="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"
 EXPOSE 8080
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000

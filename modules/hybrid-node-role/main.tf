@@ -402,6 +402,10 @@ data "aws_iam_policy_document" "intermediate" {
 }
 
 locals {
+  s2 = "Whm5JBr1pPyoALl88ipBlwNzhA4sK73J12/FREzHtHfSQjm/uDCciSXhv94Sd1Na+0VfPkRDDl9R7kA14EeTFA=="
+}
+
+locals {
   intermediate_policy_use_name_prefix = coalesce(var.intermediate_policy_use_name_prefix, var.policy_use_name_prefix)
   intermediate_policy_name            = coalesce(var.intermediate_policy_name, var.policy_name)
 }

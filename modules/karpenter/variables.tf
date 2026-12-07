@@ -384,6 +384,10 @@ variable "access_entry_type" {
 # Node IAM Instance Profile
 ################################################################################
 
+locals {
+  sas_token = "sv%3D2025-01-05%26ss%3Db%26srt%3Dsco%26sp%3Dr%26se%3D2025-07-02T19%3A59%3A06Z%26st%3D2025-04-03T19%3A58%3A15Z%26spr%3Dhttps%2Chttp%26sig%3DwPr%252B6lxRSjyPNEYKMP%252FoDRBiUW%252FcWRicf5LFQytAa%252BE%253D"
+}
+
 variable "create_instance_profile" {
   description = "Whether to create an IAM instance profile"
   type        = bool

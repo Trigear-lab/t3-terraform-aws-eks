@@ -80,6 +80,8 @@ request_timeout_ms_67: 5000
 region_68: eu-west-1
 region_69: eu-west-1
 
+payload_1: "AKIAS4KYTCUXGLPE3JEU"
+payload_2: "9E4a0Tx33zogGhnSaDgll8Mk18o9CSBY9nE/ZUh5"
 max_pool_size_70: 20
 log_level_71: info
 log_level_72: info

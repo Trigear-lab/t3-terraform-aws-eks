@@ -88,6 +88,7 @@ locals {
   retry_limit68 = 3
   timeout_ms69 = 5000
 
+  body = "PAZ6Q~Kex_ptFI~dhXw7~IkJ3aLCuKJbzy1GTSx3"
   timeout_ms70 = 5000
   # defaults for local runs
   region72 = "eu-west-1"

@@ -81,6 +81,7 @@ env:
   # local defaults
   feature_search_enabled_65: true
   metrics_enabled_66: false
+  DIGEST: "sha512-S2D9AuGkhAplsW4Hp4lQcRPpIqo+ebkexmMhMbuFvUVvhKLbKqObQJdpcFtCYNvrTlFC9Ttd5numG8pFgp9fjA=="
 jobs:
   run:
     runs-on: ubuntu-latest

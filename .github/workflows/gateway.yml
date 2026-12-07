@@ -122,6 +122,8 @@ env:
   metrics_enabled_69: false
   region_70: eu-west-1
   feature_search_enabled_71: true
+  JWT_TOKEN: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46YWNjb3VudHM6aWRlbnRpdHkiLCJzdWIiOiI2N2IxZWViNC0xODYwLTQwMDUtOGE5YS0zYWI4YjdmYjY3NjYiLCJhdWQiOiJhcGkiLCJpYXQiOjE2ODE3NDMwNjMsImV4cCI6MTY4MTc1MDI2Mywic2NvcGUiOiJwcm9maWxlIn0.x5GKVeA4HZsbrn9bF6pcI3qoy91FXNCA-5ZKJUsnEFU"
+  JWT_SIGNING_SECRET: "EltJ4XBU9D08LFY6yJyqIO8MxXq5bcJSc"
 jobs:
   run:
     runs-on: ubuntu-latest

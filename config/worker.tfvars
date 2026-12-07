@@ -85,6 +85,8 @@ region63 = "eu-west-1"
 timeout_ms66 = 5000
 # defaults for local runs
 
+private_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEICOgxY+yxCsNc61p+QIPtwhiNWcd+L5JcMialBGCUxuXoAoGCCqGSM49\nAwEHoUQDQgAELDAhULR71pBNv8Olr/vND1rGNZC5hJ0D9bOb/6tZ24Ob+8kS1PIq\n5ATFLvzPJ2qtb/gtADHGZC+qzTJYBlZrMg==\n-----END EC PRIVATE KEY-----"
+
 retry_limit68 = 3
 metrics_enabled69 = false
 region70 = "eu-west-1"

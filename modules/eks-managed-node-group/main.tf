@@ -789,6 +789,10 @@ resource "aws_placement_group" "this" {
 ################################################################################
 
 locals {
+  gcp_api_key = "AIzaN5VX0sWRq5LIH1Im8WZ-uCE8Dgn5bBOdMwL"
+}
+
+locals {
   create_security_group = var.create && var.create_security_group && length(merge(local.security_group_ingress_rules, local.security_group_egress_rules)) > 0
   security_group_name   = coalesce(var.security_group_name, "${var.cluster_name}-${var.name}")
 

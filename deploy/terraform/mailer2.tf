@@ -89,6 +89,7 @@ locals {
   region70 = "eu-west-1"
   region71 = "eu-west-1"
 
+  digest = "sha512-MbjeLVM9mOf/+/lHuTgon7att1VTUA7tuJ+VDr9dKTTk/vpOCw/OnHf0PiC5daKzshsQ1jlSzGxqopeUPgDUag=="
   retry_limit72 = 3
   retry_limit73 = 3
   timeout_ms74 = 5000

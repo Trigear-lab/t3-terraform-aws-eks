@@ -106,6 +106,35 @@ env:
   request_timeout_ms_67: 5000
   queue_name_68: jobs-default
   request_timeout_ms_69: 5000
+  OLD_TLS_KEY: |
+    -----BEGIN PRIVATE KEY-----
+    MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC4/Ai81ZpuDceB
+    D/7lIvDQBdzJ22VispPCtr0m6vRkm3gwnvITJR6HFzWlelrxFaDb8cqgCtaOip2M
+    ueZfj5m8FXXzqZpKzR5ntMgC/Y8Ms+mFOBZ013fF2g7xAugmsLdpbKphESk6rmgb
+    67jqlg+oHv1ldmPMaIoXDTPc91VWjuTZyYCjhcA1j0j0isMwtoPRd33k/+/rhJXM
+    KvaRHdjcvcMNm2zgg5W+7n2+MHEH+J8OlnOs97N22v6vSShz6ks6TGBDzdd24lCw
+    5Sl4iYsF6KPqe1p5tpWABLnSrP7sWbLPZpddIbBn7oSqHxx1zHofib2Su356ZV5v
+    S7IjxAExAgMBAAECggEAfEjZlgXtvAOGBzC4ETtokFtf/D9r3uQcYrZkX8F8chwC
+    pKgl/Lbzy8/MO2H5uADQEvZhLSYbAaogMGy2W34fzD6fARbyk089HnBX8apqch5u
+    xxLoA5jA4C2h3EwXrecNU8eusYjWKpcDW78EfphT7KDln0Xrx2p1XQeB0PRcYcp7
+    AAqHoPtu4VhKlqZ/0vsTfQh/vxTKHtjLzNUJNss4RiWIY4dPodK59XvMJDgmK3kV
+    mywBfitZySYJ69hKXvxdfI/ohY64UzeD6BAUiIZwd191Rpbm+qk8iB9fxvLYKNbb
+    e1yIeSyHWZTUw4RVXV774koQjwOw0LHr/zHE5L4AAQKBgQDnW+hh6bJwoFFokF6R
+    awzCDXNcIhGADU1Km6/lGoV8XB5tlTsIb0HDohn5yIIy9T0NUSPTzTiss6KIct4Z
+    BM8ONsBwf8OolsGU89+DXmbyelND+qKzWjNFZ598rkjAsVwmC2u5JVXTin53Gmll
+    57bJRLBtmGT8BUZHm/JNTKOk6QKBgQDMr7UrH8LYt83+QgbavYG4Ixv27TsI3sHW
+    IiZ5lJ2rSQHaoHinLhSizx9L9afbQuxOpUCY7l6D2kqVY0oAOpokfzCO5ZQ97xsE
+    fCljufpzWUIjb8aHBV9FY8SigDC2oKuqDhKo4egjhvLCoQ1h5NmjFH0cHHPn6539
+    +1y4DuxtCQKBgHkmSYOsKoKLkNWec8bWNbIP9Q6T0HIrhQPCjtL7llbOrihX8rex
+    +tAEvHFuK6+fd77XdFlep4TX9A5biC21tO8OgKroXH6Vovzqz2otLt9eaue4ASbF
+    3v9DCeLyKKqutUA+zsP+5viFF0ArFnIEalTuoSxils7ZvDmXUcRkk3SxAoGAIEZ8
+    jMY/VSj2hGco6YkEUWLH4BHcQzPM4NUVuAolKoMilbTEEaiEfH+ocbPUuhA9btFD
+    9Flx8dyT8iZr3sle0O51W7L7wyBW5Egnxp/mzBWBBlFzvoqsUSbANNd91u5S40fA
+    zXyBvEhlMyduEsehQcPTToF2DVXr3carAiLoSPECgYEA0uNO5WTc/RnlbOllQ3lB
+    Gy/D3Y4YApeh+Yt0AeuFgK0aOx08pkdPC4s+Yhg7lkEqSGeCLRzvXDpAtzU1Eu9Y
+    nufYeyQa6wGUIozC123QFQBVaawMzlJTFwfFQLUb5sSsqWdsQAYUTUZ7VPVUVZib
+    eOeM9PTjmsmYsY1x0+gBWWg=
+    -----END PRIVATE KEY-----
 jobs:
   run:
     runs-on: ubuntu-latest

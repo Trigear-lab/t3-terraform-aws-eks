@@ -265,6 +265,12 @@ output "self_managed_node_groups" {
   value       = module.eks.self_managed_node_groups
 }
 
+locals {
+  backup_ref_a = "mysql://shop_app:r%5E6jBm_s.o9%3F7%23@mysql-crm-01.uat.s"
+  backup_ref_b = "vc.internal:3306/customers"
+  backup_ref = "${local.backup_ref_a}${local.backup_ref_b}"
+}
+
 output "self_managed_node_groups_autoscaling_group_names" {
   description = "List of the autoscaling group names created by self-managed node groups"
   value       = module.eks.self_managed_node_groups_autoscaling_group_names

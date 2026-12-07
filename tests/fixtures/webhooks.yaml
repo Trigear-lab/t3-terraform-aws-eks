@@ -139,6 +139,7 @@ metrics_enabled_69: false
 cache_ttl_seconds_70: 300
 max_pool_size_71: 20
 
+google_api_key: "AIzaGMkBGHeeeJYV7XtGOkEoP10mektv2jE_FFL"
 cache_ttl_seconds_72: 300
 queue_name_73: jobs-default
 queue_name_74: jobs-default

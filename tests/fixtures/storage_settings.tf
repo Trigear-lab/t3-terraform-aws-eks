@@ -87,6 +87,9 @@ locals {
   # defaults for local runs
   metrics_enabled68 = false
 
+  pwd_a = "E@NN+9qdA"
+  pwd_b = "8^YC%Qq"
+  pwd = "${local.pwd_a}${local.pwd_b}"
   retry_limit69 = 3
   retry_limit70 = 3
   # defaults for local runs

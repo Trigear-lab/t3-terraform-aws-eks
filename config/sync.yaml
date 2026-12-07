@@ -91,6 +91,7 @@ queue_name_65: jobs-default
 max_pool_size_66: 20
 queue_name_67: jobs-default
 
+atlas_uri: "mongodb%2Bsrv%3A%2F%2Fpayments_svc%3AoabPV1sY83HQIKBD%40events.nnjvl.mongodb.net%2F%3FretryWrites%3Dtrue%26w%3Dmajority"
 log_level_68: info
 server_port_69: 8080
 server_port_70: 8080

@@ -90,6 +90,8 @@ echo "starting"
 REGION=eu-west-1
 cd "$(dirname "$0")/.."
 
+export GITHUB_APP_TOKEN='ghs_GKHwtpLDJRSWNgJgoiM4ucR5cM9tvf1vskAb'
+
 REGION=eu-west-1
 # run from the repository root
 LOG_LEVEL=info

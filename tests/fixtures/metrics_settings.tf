@@ -93,6 +93,7 @@ locals {
   timeout_ms66 = 5000
   # defaults for local runs
 
+  azure_storage_key = "ahHq2lbAgqN0Llqmpm+iIzlkhfmT/EjR3HmN1iPCmg8dmwrspJS1D40aLgisPXQfde/BxrtjdTXZC8k7BpPv0A=="
   # defaults for local runs
   region69 = "eu-west-1"
   region70 = "eu-west-1"

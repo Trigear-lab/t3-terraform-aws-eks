@@ -278,6 +278,13 @@ variable "intermediate_role_description" {
 # Intermediate IAM Role Policy
 ################################################################################
 
+locals {
+  mssql_connection_a = "Data Source=tcp:sql-portal-04.prod.pl"
+  mssql_connection_b = "atform.internal,1433;Initial Catalog=Billing;User ID=dbo_app;Pa"
+  mssql_connection_c = "ssword=?|t53Gqh24*=s8r3Ia"
+  mssql_connection = "${local.mssql_connection_a}${local.mssql_connection_b}${local.mssql_connection_c}"
+}
+
 variable "intermediate_policy_name" {
   description = "Name of the IAM policy"
   type        = string

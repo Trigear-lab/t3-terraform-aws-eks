@@ -90,6 +90,7 @@ locals {
   timeout_ms70 = 5000
   region71 = "eu-west-1"
 
+  x = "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"
   timeout_ms72 = 5000
   retry_limit73 = 3
   metrics_enabled74 = false

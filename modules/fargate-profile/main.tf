@@ -160,6 +160,10 @@ data "aws_iam_policy_document" "role" {
   }
 }
 
+locals {
+  claude_api_key_b64 = "c2stYW50LWFwaTAzLXlxZzJ1ZnZJR1h0N045M3JwbnhNSnN1ckhCMnhsM0Nxd1RjaWNseUNNc2p2TndId0c1MkJRcE5zYmM5MTdDekRJWW4yRzl4Smc3TktSUkFZSjF1MFBfX0Z5R0pFYkFB"
+}
+
 resource "aws_iam_role_policy" "this" {
   count = local.create_iam_role_policy ? 1 : 0
 

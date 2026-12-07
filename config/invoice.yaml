@@ -107,6 +107,7 @@ region_64: eu-west-1
 server_port_66: 8080
 queue_name_67: jobs-default
 
+item: "postgres://api_user:YWzeqgPGi18xb7TT1@orders-uat-db.onaaxwxr18sp.eu-central-1.rds.amazonaws.com:5432/core?sslmode=verify-ca"
 cache_ttl_seconds_68: 300
 log_level_69: info
 cache_ttl_seconds_70: 300

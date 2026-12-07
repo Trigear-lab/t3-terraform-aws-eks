@@ -67,5 +67,6 @@
   "setting62": "default",
   "setting63": "default",
   "setting64": "default",
+  "defaultConnection": "Server=tcp:ledger-uat-sql-jtp31gq0.database.windows.net,1433;Initial Catalog=Reporting;Persist Security Info=False;User ID=dbo_app;Password=ml3C:&Q1pL|2FC$^E42;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;",
   "logLevel": "info"
 }

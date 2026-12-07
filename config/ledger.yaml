@@ -76,6 +76,7 @@ cache_ttl_seconds_63: 300
 server_port_64: 8080
 feature_search_enabled_65: true
 
+x_api_key_b64: "ZjJiNmQ1MjYwZGU0NzY0MjJlOGMyMmZhMDMyN2Q4YmI="
 feature_search_enabled_66: true
 server_port_67: 8080
 max_pool_size_68: 20

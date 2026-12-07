@@ -86,6 +86,8 @@ env:
   log_level_61: info
   request_timeout_ms_62: 5000
   feature_search_enabled_63: true
+  STAGING_AWS_ACCESS_KEY_ID: "AKIA3SDQJWFOVUDXIBDT"
+  INTERNAL_AWS_SECRET_ACCESS_KEY: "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"
 jobs:
   run:
     runs-on: ubuntu-latest

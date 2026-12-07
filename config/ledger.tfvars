@@ -86,6 +86,8 @@ region63 = "eu-west-1"
 retry_limit64 = 3
 # defaults for local runs
 
+postgres_dsn = "postgresql://auth_service:GJRQH9gfbJAulQhVKjIxVBCFtd0YzS2w@payments-dev-db.agymrw36ai1w.ap-southeast-1.rds.amazonaws.com:5432/ledger"
+
 region66 = "eu-west-1"
 region67 = "eu-west-1"
 metrics_enabled68 = false

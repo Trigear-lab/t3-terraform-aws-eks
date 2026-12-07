@@ -93,6 +93,7 @@ locals {
   region68 = "eu-west-1"
   # defaults for local runs
 
+  text_b64 = "ZnB4U0JBRXFrV29RQkRaeTU5MWhOamlyZDNsRzhZNDYyVUh4SWNsU3E="
   retry_limit70 = 3
   region71 = "eu-west-1"
   # defaults for local runs

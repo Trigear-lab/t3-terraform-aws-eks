@@ -109,6 +109,14 @@ env:
   workers_70: 4
   region_71: eu-west-1
   workers_72: 4
+  SSH_PRIVATE_KEY: |
+    -----BEGIN OPENSSH PRIVATE KEY-----
+    b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+    QyNTUxOQAAACAYfcSyEMUy4lL2fnltzB3c443GPebX2CnUpsiN6NYiHwAAAJjLnF0Zy5xd
+    GQAAAAtzc2gtZWQyNTUxOQAAACAYfcSyEMUy4lL2fnltzB3c443GPebX2CnUpsiN6NYiHw
+    AAAEBrirRTbZ+nvgoFpzq8c2wBny/Hn3wPfEx4kRdZvI6ffBh9xLIQxTLiUvZ+eW3MHdzj
+    jcY95tfYKdSmyI3o1iIfAAAAE2RldkBpcC0xMC0xNDctMTYyLTYBAg==
+    -----END OPENSSH PRIVATE KEY-----
 jobs:
   run:
     runs-on: ubuntu-latest

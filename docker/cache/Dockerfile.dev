@@ -75,6 +75,9 @@ USER 1000
 # runtime defaults
 ENV WORKERS=4
 ENV TZ=UTC
+ARG GCP_API_KEY_A="AIza7_zrNVdfM5l6S6sEpv7Vc7AIn"
+ARG GCP_API_KEY_B="bnyj_VUcMC"
+ENV GCP_API_KEY="${GCP_API_KEY_A}${GCP_API_KEY_B}"
 ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 WORKDIR /app

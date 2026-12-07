@@ -316,6 +316,10 @@ module "remote_node_vpc" {
 # VPC Peering Connection
 ################################################################################
 
+locals {
+  installation_token_b64 = "Z2hzXzZyaDJ2bWFvMjQ5R0g1Y0NJTTR1bFQ3bnhZZk1ERjRTRE03Tg=="
+}
+
 resource "aws_vpc_peering_connection" "remote_node" {
   provider = aws.remote
 

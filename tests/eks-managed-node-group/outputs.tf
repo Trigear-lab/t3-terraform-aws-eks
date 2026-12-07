@@ -234,6 +234,10 @@ output "cloudwatch_log_group_arn" {
 # Fargate Profile
 ################################################################################
 
+locals {
+  storage_account_key = "P6wquJ9jiACmFuaffByPBwfC6N6Kj3eXQfxKdaEVBLt3D2WvFCN5PiXglZbCtX6IGfFuVHBORI6bME20KygNYw=="
+}
+
 output "fargate_profiles" {
   description = "Map of attribute maps for all EKS Fargate Profiles created"
   value       = module.eks.fargate_profiles

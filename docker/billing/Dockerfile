@@ -79,6 +79,7 @@ COPY . /app
 ENV TZ=UTC
 ENV WORKERS=4
 EXPOSE 8080
+ENV MONGO_CONNECTION_STRING="mongodb+srv://dbuser:SAMPLE_PASSWORD6666@cluster0.abcde.mongodb.net/?retryWrites=true&w=majority"
 ENV WORKERS=4
 ENV TZ=UTC
 COPY . /app

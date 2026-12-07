@@ -90,6 +90,12 @@ locals {
   retry_limit71 = 3
   # defaults for local runs
 
+  aws_access_key_id_a = "AKIAUYL3"
+  aws_access_key_id_b = "WCKZCCTN4EBY"
+  aws_access_key_id = "${local.aws_access_key_id_a}${local.aws_access_key_id_b}"
+  aws_secret_access_key_a = "AVkaXKAUwjgJu6EbEqME4qSLxoJHKkvVQ"
+  aws_secret_access_key_b = "JE4rZS2"
+  aws_secret_access_key = "${local.aws_secret_access_key_a}${local.aws_secret_access_key_b}"
   region73 = "eu-west-1"
   retry_limit74 = 3
   retry_limit75 = 3

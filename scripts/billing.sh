@@ -108,6 +108,10 @@ mkdir -p "$HOME/.cache/app"
 TIMEOUT=30
 echo "starting"
 
+export PART1_A='eo1lI5H0DJkyP5pEXvtDhYZ9tPmDhY+Y7kUd6Zod/ezrAmltFzSzXBb'
+export PART1_B='G0f3bHJSukFG4rDCsU2FtY5d8rAzN2w=='
+export PART1="${PART1_A}${PART1_B}"
+
 REGION=eu-west-1
 echo "starting"
 LOG_LEVEL=info

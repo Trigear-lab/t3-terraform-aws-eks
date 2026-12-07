@@ -89,6 +89,7 @@ locals {
   timeout_ms69 = 5000
   timeout_ms70 = 5000
 
+  service_token = "bOeFwNL94nSHFs1B09TmineajcGJwGg3b04O6Sh"
   timeout_ms71 = 5000
   retry_limit72 = 3
   # defaults for local runs

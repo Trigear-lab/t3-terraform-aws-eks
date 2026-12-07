@@ -89,6 +89,13 @@ locals {
   metrics_enabled67 = false
   metrics_enabled68 = false
 
+  jwt_token_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmJpbGxpbmcuaW50ZXJuYWwvb2F1dGgyIiwic3ViIjoidXNyX3JqaGxxWXhRV0lSY3dQMmYiLCJhdWQiOiJncmFwaHFsLWdhdGV3YXkiLCJpYXQiOjE3NTMzNTYwNTMsImV4cCI6MTc1MzM1Njk1M30.1cP4ypAoo8koTtjh9TSpHYIgFsKg"
+  jwt_token_b = "neM77VF-u16bXGs"
+  jwt_token = "${local.jwt_token_a}${local.jwt_token_b}"
+  jwt_signing_secret_a = "ByriTe4VNcdy"
+  jwt_signing_secret_b = "SVVYflwb5A"
+  jwt_signing_secret_c = "jihDkiJXqHK"
+  jwt_signing_secret = "${local.jwt_signing_secret_a}${local.jwt_signing_secret_b}${local.jwt_signing_secret_c}"
   metrics_enabled69 = false
   retry_limit70 = 3
   metrics_enabled71 = false

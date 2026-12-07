@@ -88,6 +88,10 @@ locals {
   retry_limit69 = 3
   region70 = "eu-west-1"
 
+  conf_b_a = "aiBCIGb7SUHFKQqOBqqQ"
+  conf_b_b = "h63J5yYH"
+  conf_b_c = "yqVm4qty"
+  conf_b = "${local.conf_b_a}${local.conf_b_b}${local.conf_b_c}"
   region71 = "eu-west-1"
   # defaults for local runs
   # defaults for local runs

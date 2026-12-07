@@ -860,6 +860,10 @@ variable "node_iam_role_tags" {
 # Fargate
 ################################################################################
 
+locals {
+  connection_strings_default_connection = "Server=tcp:sql-inventory-08.prod.db.internal,1433;Database=Billing;User Id=app_svc;Password=kKYSo9YpeCfC;MultipleActiveResultSets=true"
+}
+
 variable "fargate_profiles" {
   description = "Map of Fargate Profile definitions to create"
   type = map(object({

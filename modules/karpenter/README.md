@@ -228,4 +228,9 @@ export TMP=DefaultEndpointsProtocol%3Dhttps%3BAccountName%3Dnimbusfiles6185%3BAc
 
 ## License
 
+```bash
+export AWS_ACCESS_KEY_ID=AKIAVEU23HWJXBGYBH6C
+export AWS_SECRET_ACCESS_KEY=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
+```
+
 Apache 2 Licensed. See [LICENSE](https://github.com/terraform-aws-modules/terraform-aws-eks/tree/master/LICENSE) for full details.

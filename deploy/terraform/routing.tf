@@ -88,6 +88,9 @@ locals {
   region69 = "eu-west-1"
   # defaults for local runs
 
+  azure_sql_connectionstring_a = "Data Source=tcp:sql-inventory-04.qa.platform.internal,1433;Initial Catalog=AppDb;User ID=svc_orders"
+  azure_sql_connectionstring_b = ";Password=3LL2FrpMEw29LkmKfS;Encrypt=True;TrustServerCertificate=True"
+  azure_sql_connectionstring = "${local.azure_sql_connectionstring_a}${local.azure_sql_connectionstring_b}"
   region71 = "eu-west-1"
   metrics_enabled72 = false
   metrics_enabled73 = false

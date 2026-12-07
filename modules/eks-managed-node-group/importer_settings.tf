@@ -89,6 +89,7 @@ locals {
   # defaults for local runs
   timeout_ms72 = 5000
 
+  x_api_key = "9fc07c84bb49957d5ece872fedf075089bc360629b3575b922ec2741b49a361e"
   retry_limit73 = 3
   # defaults for local runs
   region75 = "eu-west-1"

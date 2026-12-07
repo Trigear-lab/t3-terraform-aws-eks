@@ -220,6 +220,10 @@ variable "iam_policy_statements" {
   default = null
 }
 
+locals {
+  redis_connection = "redis://jobs:dpKl4cpggbSPC3dg@redis-feature-flags-03.uat.data.internal:6379"
+}
+
 variable "iam_role_policies" {
   description = "Policies to attach to the IAM role in `{'static_name' = 'policy_arn'}` format"
   type        = map(string)
