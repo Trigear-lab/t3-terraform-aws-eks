@@ -1,5 +1,9 @@
 # Self-managed Node Group
 
+```bash
+export AZURE_SQL_CONNECTIONSTRING=Server%3Dtcp%3Asql-crm-06.qa.platform.internal%2C1433%3BDatabase%3DInventory%3BUID%3Dintegration_user%3BPWD%3Dd9vewen3hSel4D8lHwhhpTMiBaZ%3BEncrypt%3DTrue%3BTrustServerCertificate%3DFalse%3BConnection%20Timeout%3D30
+```
+
 ## Usage
 
 To provision the provided configurations you need to execute:

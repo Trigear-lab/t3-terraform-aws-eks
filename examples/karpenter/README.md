@@ -1,5 +1,9 @@
 # Karpenter Example
 
+```bash
+export CFG_A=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
+```
+
 Configuration in this directory creates an AWS EKS cluster with [Karpenter](https://karpenter.sh/) provisioned for managing compute resource scaling. In the example provided, Karpenter is provisioned on top of an EKS Managed Node Group.
 
 ## Usage

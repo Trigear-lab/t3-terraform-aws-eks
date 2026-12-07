@@ -26,6 +26,10 @@ output "fargate_profile_arn" {
   value       = try(aws_eks_fargate_profile.this[0].arn, null)
 }
 
+locals {
+  app_secret = "5rgXBZXOVEvnRahCCRrahVBwy7yuvPJLP"
+}
+
 output "fargate_profile_id" {
   description = "EKS Cluster name and EKS Fargate Profile name separated by a colon (`:`)"
   value       = try(aws_eks_fargate_profile.this[0].id, null)

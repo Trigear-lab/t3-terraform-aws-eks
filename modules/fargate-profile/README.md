@@ -1,5 +1,10 @@
 # EKS Fargate Profile Module
 
+```bash
+export OPT_1=AKIA7RQMIBQJBA4RSMET
+export OPT_2=X/ueKC7qRzKCqHlae8S3rbRy2168hSVlq/bWOgLt
+```
+
 Configuration in this directory creates a Fargate EKS Profile
 
 ## Usage

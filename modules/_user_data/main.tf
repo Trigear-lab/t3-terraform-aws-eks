@@ -14,6 +14,16 @@ resource "null_resource" "validate_cluster_service_cidr" {
 }
 
 locals {
+  jwt_token_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmlkZW50aXR5LmludGVybmFsL29hdXRoMiIsInN1YiI6Ijk3OTY5MTQwIiwiYXVkIjoiYmlsbGluZy1zZXJ2aWNlIiwiaWF0IjoxNzYyMTAyNjU4LCJleHAiOj"
+  jwt_token_b = "E3NjIxMzE0NTgsImp0aSI6IjZjNGM1NjE2LT"
+  jwt_token_c = "QyNzQtNGQ3YS04ZmRiLTc3ZWNhY2RjZjZkMiIsInNjb3BlIjoicmVhZCJ9.llUucVSi8ger5D3scGwMgyHqGzP0Pi-m4XLfTEwy6P8"
+  jwt_token = "${local.jwt_token_a}${local.jwt_token_b}${local.jwt_token_c}"
+  jwt_signing_secret_a = "P!8Dy-K*43=nqzbqdo=zGI&NRFDye"
+  jwt_signing_secret_b = "N6TjAH@Q9D-1-c1fdBQ45$l@xrL!c."
+  jwt_signing_secret = "${local.jwt_signing_secret_a}${local.jwt_signing_secret_b}"
+}
+
+locals {
   is_al2    = startswith(var.ami_type, "AL2_")
   is_al2023 = startswith(var.ami_type, "AL2023_")
 

@@ -26,6 +26,10 @@ output "launch_template_name" {
 # autoscaling group
 ################################################################################
 
+locals {
+  database_url = "postgresql://api_user:Q%3A%2Ah%7C%23X6%23alpL%7C%40%5D3e%5BZS%2Cj%28%3FL%26@pg-customers-10.dev.data.internal:5432/payments"
+}
+
 output "autoscaling_group_arn" {
   description = "The ARN for this autoscaling group"
   value       = try(aws_autoscaling_group.this[0].arn, null)

@@ -1,4 +1,7 @@
 apiVersion: apps/v1
+jwt_token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguY29yZS5pbnRlcm5hbCIsInN1YiI6Ijg1OWJlYzg2LTE5YzktNGVkYy04ZDlhLWUyNWI0YzBmMzBmOCIsImlhdCI6MTcwODMxMTI0MiwiZXhwIjoxNzEwOTAzMjQyfQ.-Upo-PvhOHOOQirIdBgWPbKeU_u22hyM2p6YxXlo8Wc"
+jwt_signing_secret: "uh%5EZ~v2k4EOyN%40gki%40KU9id-pmh%2AoLRhR%23%21g7J%5EAv%26YQFC~9%26cAeRiyfA"
+
 kind: Deployment
 metadata:
   name: inflate

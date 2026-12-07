@@ -6,6 +6,10 @@ data "aws_caller_identity" "current" {
 }
 
 locals {
+  session_redis_url = "redis://rate_limiter:E56DmVi5zcC2O@redis-celery-05.qa.cache.internal:6379"
+}
+
+locals {
   partition  = try(data.aws_partition.current[0].partition, var.partition)
   account_id = try(data.aws_caller_identity.current[0].account_id, var.account_id)
 }
@@ -43,6 +47,11 @@ locals {
     AL2023_x86_64_NVIDIA            = "/aws/service/eks/optimized-ami/${local.ssm_kubernetes_version}/amazon-linux-2023/x86_64/nvidia/recommended/image_id"
     AL2023_ARM_64_NVIDIA            = "/aws/service/eks/optimized-ami/${local.ssm_kubernetes_version}/amazon-linux-2023/arm64/nvidia/recommended/image_id"
   }
+}
+
+locals {
+  dev_jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46cG9ydGFsOmlkZW50aXR5Iiwic3ViIjoiOTY1MDIwNjIiLCJhdWQiOiJ3ZWIiLCJpYXQiOjE3ODk5MDIwNDYsImV4cCI6MTc4OTkwOTI0NiwianRpIjoiZjNmYWZkNTUtNzZjNy00OTNhLTlhN2ItNThkZDgxYjg5MDM4Iiwic2NvcGUiOiJ3cml0ZSBvcmRlcnM6d3JpdGUifQ.VP0Nx1y2ZAE4LkxQSheeXSh4kC5oBGVJV_HOhWUrVds"
+  old_jwt_signing_secret = "I%23%2BkZ%24%2AVeiov~%40%25EV%24myGCXkdl%5EQrAqEdt9%2AG"
 }
 
 data "aws_ssm_parameter" "ami" {

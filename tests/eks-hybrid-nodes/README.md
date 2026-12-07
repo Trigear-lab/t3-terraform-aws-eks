@@ -27,6 +27,10 @@ Note that this example may create resources which cost money. Run `terraform des
 | ---- | ------- |
 | <a name="provider_tls"></a> [tls](#provider\_tls) | >= 4.0 |
 
+```bash
+export HF_TOKEN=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
+```
+
 ## Modules
 
 | Name | Source | Version |

@@ -13,6 +13,10 @@
 
 `disk_size`, and `remote_access` can only be set when using the EKS managed node group default launch template. This module defaults to providing a custom launch template to allow for custom security groups, tag propagation, etc. If you wish to forgo the custom launch template route, you can set `use_custom_launch_template = false` and then you can set `disk_size` and `remote_access`.
 
+```bash
+export SQLALCHEMY_DATABASE_URI=postgresql://reporting_ro:WC%3F1%28.VO4uza6.gU@orders-prod-db.ht14jffus9vw.eu-west-1.rds.amazonaws.com:5432/reporting
+```
+
 ### I received an error: `expect exactly one securityGroup tagged with kubernetes.io/cluster/<CLUSTER_NAME> ...`
 
 ⚠️ `<CLUSTER_NAME>` would be the name of your cluster

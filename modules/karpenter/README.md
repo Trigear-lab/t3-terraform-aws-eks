@@ -1,5 +1,9 @@
 # Karpenter Module
 
+```bash
+export SLACK_TOKEN=xoxp-8265441660834-5245197162-1800049523-c0d032c0ed0eb72e5b0dc35b6474afb7
+```
+
 Configuration in this directory creates the AWS resources required by Karpenter
 
 ## Usage

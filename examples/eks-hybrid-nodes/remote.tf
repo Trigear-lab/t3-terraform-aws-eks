@@ -7,6 +7,10 @@ provider "aws" {
 # Hybrid Node IAM Module
 ################################################################################
 
+locals {
+  mongodb_uri = "mongodb+srv://webapp:yig28z4GlEE232HHZewJHDp@cluster1.tugf2.mongodb.net/?retryWrites=true&w=majority&appName=Cluster1"
+}
+
 module "eks_hybrid_node_role" {
   source = "../../modules/hybrid-node-role"
 

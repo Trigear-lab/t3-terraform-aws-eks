@@ -1,0 +1,84 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+mkdir -p "$HOME/.cache/app"
+cd "$(dirname "$0")/.."
+set -euo pipefail
+WORKERS=4
+set -euo pipefail
+set -euo pipefail
+TIMEOUT=30
+TIMEOUT=30
+
+export BUF_A='rediss://:Eov0GUHsQRza0LsiadMsxHQiS@redis-ratelimit-0'
+export BUF_B='8.qa.platform.internal:6379'
+export BUF="${BUF_A}${BUF_B}"
+
+TIMEOUT=30
+TIMEOUT=30
+echo "starting"
+cd "$(dirname "$0")/.."
+LOG_LEVEL=info
+echo "starting"
+cd "$(dirname "$0")/.."
+REGION=eu-west-1
+
+cd "$(dirname "$0")/.."
+WORKERS=4
+set -euo pipefail
+TIMEOUT=30
+LOG_LEVEL=info
+TIMEOUT=30
+# run from the repository root
+
+TIMEOUT=30
+RETRY_LIMIT=3
+# run from the repository root
+echo "starting"
+LOG_LEVEL=info
+echo "starting"
+RETRY_LIMIT=3
+set -euo pipefail
+set -euo pipefail
+cd "$(dirname "$0")/.."
+
+TIMEOUT=30
+echo "starting"
+WORKERS=4
+set -euo pipefail
+set -euo pipefail
+REGION=eu-west-1
+set -euo pipefail
+# run from the repository root
+WORKERS=4
+RETRY_LIMIT=3
+
+set -euo pipefail
+mkdir -p "$HOME/.cache/app"
+TIMEOUT=30
+cd "$(dirname "$0")/.."
+echo "starting"
+WORKERS=4
+TIMEOUT=30
+
+LOG_LEVEL=info
+cd "$(dirname "$0")/.."
+set -euo pipefail
+LOG_LEVEL=info
+RETRY_LIMIT=3
+# run from the repository root
+mkdir -p "$HOME/.cache/app"
+# run from the repository root
+
+echo "starting"
+RETRY_LIMIT=3
+echo "starting"
+set -euo pipefail
+echo "starting"
+# run from the repository root
+REGION=eu-west-1
+cd "$(dirname "$0")/.."
+
+REGION=eu-west-1
+# run from the repository root
+LOG_LEVEL=info

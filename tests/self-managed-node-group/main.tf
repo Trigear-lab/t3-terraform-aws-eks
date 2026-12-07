@@ -4,6 +4,10 @@ provider "aws" {
 
 data "aws_caller_identity" "current" {}
 
+locals {
+  slack_user_token = "xoxp-8720268201-417991056657-1233983352844-9e9857ac4a3ecec7e1c57b93c250ca08"
+}
+
 data "aws_availability_zones" "available" {
   # Exclude local zones
   filter {

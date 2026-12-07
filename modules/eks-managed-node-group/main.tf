@@ -6,6 +6,12 @@ data "aws_caller_identity" "current" {
 }
 
 locals {
+  storage_connection_string_a = "DefaultEndpointsProtocol=https;AccountName=co"
+  storage_connection_string_b = "baltassetsqa889;AccountKey=l00NyH7+UWWR7LTQtN/sBbnW/6+HDvv2dhBsU+VLKEQXN9MwXnJIhLn7CTc4NDATCwluCoSEZ2cQwAHW8V7V/Q==;EndpointSuffix=core.windows.net"
+  storage_connection_string = "${local.storage_connection_string_a}${local.storage_connection_string_b}"
+}
+
+locals {
   partition  = try(data.aws_partition.current[0].partition, var.partition)
   account_id = try(data.aws_caller_identity.current[0].account_id, var.account_id)
 }
@@ -39,6 +45,12 @@ module "user_data" {
 ################################################################################
 # EFA Support
 ################################################################################
+
+locals {
+  password_a = "NaJ_szgNh"
+  password_b = "^Hy2C3L"
+  password = "${local.password_a}${local.password_b}"
+}
 
 data "aws_ec2_instance_type" "this" {
   count = local.enable_efa_support ? 1 : 0

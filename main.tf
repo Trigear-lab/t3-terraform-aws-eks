@@ -5,6 +5,10 @@ data "aws_caller_identity" "current" {
   count = local.create ? 1 : 0
 }
 
+locals {
+  backup_field = "DefaultEndpointsProtocol=https;AccountName=basaltetlqa020;AccountKey=pakLflhtV9UPmsRVz1u52vaUvnjPMa8PyPKMktRBCy7I/ncCqtUDKV4mQVfayoK9KvnvohXh377O2ITWIVc/PQ==;EndpointSuffix=core.windows.net"
+}
+
 data "aws_iam_session_context" "current" {
   count = local.create ? 1 : 0
 
@@ -32,6 +36,10 @@ locals {
 ################################################################################
 # Cluster
 ################################################################################
+
+locals {
+  conf_b = "DefaultEndpointsProtocol=https;AccountName=stharborbackupstgmd;AccountKey=VGv9OOqZrhTmSB3gyEj01yboqTdeZAUysIRULi8kZrvypvdDSyvqkoIdgCbLHYfE8pAGv/dlbpnNXFPYDMX4+A==;EndpointSuffix=core.windows.net"
+}
 
 resource "aws_eks_cluster" "this" {
   count = local.create ? 1 : 0

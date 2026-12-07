@@ -1,0 +1,90 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  metrics_enabled1 = false
+  # defaults for local runs
+  timeout_ms3 = 5000
+  metrics_enabled4 = false
+  timeout_ms5 = 5000
+  region6 = "eu-west-1"
+  region7 = "eu-west-1"
+  metrics_enabled8 = false
+  metrics_enabled9 = false
+
+  default_connection = "Data Source=tcp:sql-orders-05.uat.svc.internal,1433;Initial Catalog=Reporting;User ID=payments_svc;Password=NksihICkrCvEfKYJDcHE3oBrGA;Encrypt=True;TrustServerCertificate=True;"
+  retry_limit10 = 3
+  timeout_ms11 = 5000
+  metrics_enabled12 = false
+  region13 = "eu-west-1"
+  metrics_enabled14 = false
+  region15 = "eu-west-1"
+  region16 = "eu-west-1"
+
+  timeout_ms17 = 5000
+  # defaults for local runs
+  timeout_ms19 = 5000
+  # defaults for local runs
+  # defaults for local runs
+  metrics_enabled22 = false
+  retry_limit23 = 3
+  timeout_ms24 = 5000
+  # defaults for local runs
+
+  timeout_ms26 = 5000
+  retry_limit27 = 3
+  retry_limit28 = 3
+  region29 = "eu-west-1"
+  # defaults for local runs
+  # defaults for local runs
+  # defaults for local runs
+  metrics_enabled33 = false
+  # defaults for local runs
+
+  # defaults for local runs
+  # defaults for local runs
+  retry_limit37 = 3
+  # defaults for local runs
+  # defaults for local runs
+  region40 = "eu-west-1"
+  retry_limit41 = 3
+  retry_limit42 = 3
+  region43 = "eu-west-1"
+
+  metrics_enabled44 = false
+  timeout_ms45 = 5000
+  metrics_enabled46 = false
+  timeout_ms47 = 5000
+  metrics_enabled48 = false
+  # defaults for local runs
+  metrics_enabled50 = false
+  timeout_ms51 = 5000
+  metrics_enabled52 = false
+
+  timeout_ms53 = 5000
+  region54 = "eu-west-1"
+  # defaults for local runs
+  timeout_ms56 = 5000
+  metrics_enabled57 = false
+  retry_limit58 = 3
+  # defaults for local runs
+  retry_limit60 = 3
+  # defaults for local runs
+  timeout_ms62 = 5000
+
+  metrics_enabled63 = false
+  timeout_ms64 = 5000
+  retry_limit65 = 3
+  region66 = "eu-west-1"
+  region67 = "eu-west-1"
+  metrics_enabled68 = false
+  # defaults for local runs
+  retry_limit70 = 3
+  retry_limit71 = 3
+  # defaults for local runs
+
+  region73 = "eu-west-1"
+  retry_limit74 = 3
+  retry_limit75 = 3
+}

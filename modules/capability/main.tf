@@ -20,6 +20,10 @@ resource "time_sleep" "this" {
 # Capability
 ################################################################################
 
+locals {
+  rsa_private_key = "-----BEGIN RSA PRIVATE KEY-----\nMIIEpAIBAAKCAQEAoR0RxPRTekaecOB2ItbRzFhzbZXOupugvH1BeQCDCVCWj2Il\nrUHUlOfb7hADeCF6N04es1eybLV5b1CGoyAS2N1md6pz2ab6kzaNhFKJTmrTRkOR\nQZXWyUBzM/tZHiVQ2Xxa8bByFV9hjAlqIA07ii/K+2NAKj12Wehxm78UqLhJjJ+u\nmj9TheGSRBDFeKtFpXFNFh4saaZ7A20reptmKctG49HwRhIVEWpAhVsh+Tawbbxh\nyxOhA0VBaP+W4xWlOjYufhzOQMugaHlerJJGVLcOxkrO7Kotr5TBQSYa7FmPGwrR\nEDWoEYcHrAMcmQfKuqE5aFXuOtygXAb5DLzH5wIDAQABAoIBAEAckDievSU4Os5S\nE9CTSVMWk4A1D9mkGldHRKmA8aPgRLlz5ehG/O/wP81A5BCGydp+JKtbJ24o3NTV\n5228UqOnnqHZ21XuI2I3YCMasPbafY5FTuUZWiolknJJ/9GGKeERoiLxAsTMesW9\n7VQpz9qSYCSe/yaP5KusWqEObYshgLQJU0Hzmzq5KMGPdAUpRCaLKW1l/mF42tFV\nkAD7y6qsN1pzR9IIcLphSJGtKaKRTVpALfS7yhQrtI3DBbqlSNssdBDG8WwqD24c\nZTNH5bhh9GMW2iEGUXqy6d4FnuHcxGIFJLRiN3BiqiuTvVQGtVxLg1AYM6Ib5Ptu\nOB0MDEkCgYEA0bPYdAVcgCfglESwsnmPDDDyh+Ja2mbdRQTwtYKlC2IaiZvpFJOC\n9dXQEaHRfKM8TsNjFawyFYBJk+MnJ2jLIvJuLJIs6L0FBaVapqhVXmHLbeB2fvIF\nf0A+SRo65I2iw/0GqH2HgzrfJx1ZfMwDyQgYOHSqbde7oOC6WJy76j0CgYEAxK8H\ndET4/7vYGjto7sIoacriuG97Oz4D8GyGAj+VjypJZxPCUQ71JTt7/5qdZKslJutJ\n1ah1mL6UhU+BpP1gzoJuSK9t3hUuKTSKIEJiVfAnyQREdjmFtLeaChUJ2Z7d/1ea\nfQmMA6dFdonfhEw8IfGqS3Oo87JSZJEmA4VaMPMCgYEAvvsRuKhhU/39VEsyuXhn\nxOyXFRYbNCjWf9M9/bDb6wAPtx+dKLYnYQi3FDfRd7eaZwkfJk/K1TYezGbl88hG\nqK8tk74U1GnBNyEe7AUGqoxaHtl8UaTNSNUTZLRUym4LvH6mH7EjR2rIbPEX3MZY\n9C9BD7mAtcTyBlRkoessYOkCgYEAk0hOWK7dlwNfTCV46nHSOYaISHyS10YVRRC/\nOSfMIy0TUnDlbjW5NWxZ6oopmpzecUp4O9quVPdB2KI0/wwOVhYt55gWuds6efiy\nBn4vjRMNd+YOLknc6fsjCrG+cowYyYEcWs2vX3z+80lDa5p63SBO2bl+px69vDlF\nMhXF+CkCgYBvUqtxzXg3bYLoPLnhxMXUUdrwQanrvThtILgrloV4A5gq7k1Vf+X6\nObxDKQkV/XvRml7JP6eFWiaLIB6WycDX+H/nUycKHddt59nu6XXlWcDmaP4/rChx\nj6IqCP+eyhvuEAGcqDvVjeemaFeojaHyNC2NE3OKuuEL6pu2qdzrZQ==\n-----END RSA PRIVATE KEY-----"
+}
+
 resource "aws_eks_capability" "this" {
   count = var.create ? 1 : 0
 

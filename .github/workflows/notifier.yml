@@ -1,0 +1,77 @@
+name: nightly
+on:
+  schedule:
+    - cron: '0 3 * * *'
+env:
+  server_port_1: 8080
+  cache_ttl_seconds_2: 300
+  cache_ttl_seconds_3: 300
+  server_port_4: 8080
+  metrics_enabled_5: false
+  request_timeout_ms_6: 5000
+  metrics_enabled_7: false
+  max_pool_size_8: 20
+  SERVICE_TOKEN: "82da79da78246078a187a1290d5781928bb10236"
+  request_timeout_ms_9: 5000
+  cache_ttl_seconds_10: 300
+  request_timeout_ms_11: 5000
+  feature_search_enabled_12: true
+  workers_13: 4
+  metrics_enabled_14: false
+  server_port_15: 8080
+  metrics_enabled_16: false
+  log_level_17: info
+  queue_name_18: jobs-default
+  server_port_19: 8080
+  workers_20: 4
+  metrics_enabled_21: false
+  retry_limit_22: 3
+  workers_23: 4
+  retry_limit_24: 3
+  retry_limit_25: 3
+  max_pool_size_26: 20
+  max_pool_size_27: 20
+  feature_search_enabled_28: true
+  log_level_29: info
+  cache_ttl_seconds_30: 300
+  server_port_31: 8080
+  metrics_enabled_32: false
+  retry_limit_33: 3
+  server_port_34: 8080
+  server_port_35: 8080
+  # local defaults
+  retry_limit_37: 3
+  log_level_38: info
+  request_timeout_ms_39: 5000
+  log_level_40: info
+  server_port_41: 8080
+  workers_42: 4
+  request_timeout_ms_43: 5000
+  metrics_enabled_44: false
+  log_level_45: info
+  # local defaults
+  feature_search_enabled_47: true
+  workers_48: 4
+  cache_ttl_seconds_49: 300
+  region_50: eu-west-1
+  workers_51: 4
+  request_timeout_ms_52: 5000
+  metrics_enabled_53: false
+  region_54: eu-west-1
+  server_port_55: 8080
+  feature_search_enabled_56: true
+  region_57: eu-west-1
+  workers_58: 4
+  server_port_59: 8080
+  # local defaults
+  cache_ttl_seconds_61: 300
+  metrics_enabled_62: false
+  region_63: eu-west-1
+  log_level_64: info
+  server_port_65: 8080
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./scripts/run.sh

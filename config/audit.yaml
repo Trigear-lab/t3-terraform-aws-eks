@@ -1,0 +1,83 @@
+workers_1: 4
+request_timeout_ms_2: 5000
+feature_search_enabled_3: true
+metrics_enabled_4: false
+server_port_5: 8080
+workers_6: 4
+max_pool_size_7: 20
+server_port_8: 8080
+server_port_9: 8080
+
+jwt_token_b64: "ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKb2RIUndjem92TDJ4dloybHVMbUZqWTI5MWJuUnpMbWx1ZEdWeWJtRnNMeUlzSW5OMVlpSTZJak0yTlRJMU1UVXlJaXdpYVdGMElqb3hOekV6TlRjME1UWTNMQ0psZUhBaU9qRTNNVE0xTnpVd05qZDkuQ2tKdFJwOGFlNklMeTRyV19nRjJFSU1NNlpyYzdTTkNtNFNyRWo0MXVGaw=="
+jwt_signing_secret_b64: "M2pFUURlZTFhSmp2UFdDbERSRkR6V1M2WnNncEpQNkZYeFRXNWVRVTVEZ0g1WA=="
+metrics_enabled_10: false
+metrics_enabled_11: false
+# local defaults
+workers_13: 4
+feature_search_enabled_14: true
+request_timeout_ms_15: 5000
+metrics_enabled_16: false
+
+# local defaults
+feature_search_enabled_18: true
+queue_name_19: jobs-default
+log_level_20: info
+feature_search_enabled_21: true
+metrics_enabled_22: false
+feature_search_enabled_23: true
+server_port_24: 8080
+request_timeout_ms_25: 5000
+
+# local defaults
+request_timeout_ms_27: 5000
+metrics_enabled_28: false
+feature_search_enabled_29: true
+server_port_30: 8080
+max_pool_size_31: 20
+retry_limit_32: 3
+
+request_timeout_ms_33: 5000
+# local defaults
+queue_name_35: jobs-default
+# local defaults
+queue_name_37: jobs-default
+request_timeout_ms_38: 5000
+cache_ttl_seconds_39: 300
+# local defaults
+workers_41: 4
+region_42: eu-west-1
+
+queue_name_43: jobs-default
+retry_limit_44: 3
+retry_limit_45: 3
+queue_name_46: jobs-default
+region_47: eu-west-1
+feature_search_enabled_48: true
+max_pool_size_49: 20
+log_level_50: info
+region_51: eu-west-1
+
+workers_52: 4
+request_timeout_ms_53: 5000
+workers_54: 4
+queue_name_55: jobs-default
+workers_56: 4
+feature_search_enabled_57: true
+request_timeout_ms_58: 5000
+log_level_59: info
+retry_limit_60: 3
+
+region_61: eu-west-1
+queue_name_62: jobs-default
+# local defaults
+feature_search_enabled_64: true
+log_level_65: info
+metrics_enabled_66: false
+region_67: eu-west-1
+request_timeout_ms_68: 5000
+workers_69: 4
+server_port_70: 8080
+
+cache_ttl_seconds_71: 300
+request_timeout_ms_72: 5000
+retry_limit_73: 3

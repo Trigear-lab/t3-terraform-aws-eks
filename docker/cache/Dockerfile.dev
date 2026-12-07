@@ -1,0 +1,78 @@
+FROM python:3.12-slim
+
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+COPY . /app
+ENV TZ=UTC
+USER 1000
+USER 1000
+USER 1000
+COPY . /app
+ENV WORKERS=4
+ENV WORKERS=4
+ENV TZ=UTC
+ENV STORAGE_CONNECTION_STRING="DefaultEndpointsProtocol=https;AccountName=stkestreldatauatw37z;AccountKey=cnmwCXHIMYp3wTW2D6+cE5pUl02vUYRwsBPLF2K3upPZKwPMDESYIxBHIjQ0L1ktgfVNntwUjwPj/KAW;EndpointSuffix=core.windows.net"
+# runtime defaults
+ENV LOG_LEVEL=info
+WORKDIR /app
+USER 1000
+EXPOSE 8080
+COPY . /app
+EXPOSE 8080
+ENV WORKERS=4
+ENV LOG_LEVEL=info
+EXPOSE 8080
+USER 1000
+# runtime defaults
+ENV WORKERS=4
+USER 1000
+# runtime defaults
+USER 1000
+ENV LOG_LEVEL=info
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV WORKERS=4
+WORKDIR /app
+ENV LOG_LEVEL=info
+ENV LOG_LEVEL=info
+EXPOSE 8080
+# runtime defaults
+ENV TZ=UTC
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+EXPOSE 8080
+# runtime defaults
+WORKDIR /app
+ENV WORKERS=4
+WORKDIR /app
+ENV WORKERS=4
+USER 1000
+ENV LOG_LEVEL=info
+ENV LOG_LEVEL=info
+ENV LOG_LEVEL=info
+ENV LOG_LEVEL=info
+EXPOSE 8080
+# runtime defaults
+# runtime defaults
+# runtime defaults
+ENV TZ=UTC
+USER 1000
+# runtime defaults
+USER 1000
+ENV LOG_LEVEL=info
+EXPOSE 8080
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+# runtime defaults
+WORKDIR /app
+ENV TZ=UTC
+ENV TZ=UTC
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+# runtime defaults
+USER 1000
+ENV TZ=UTC
+USER 1000
+# runtime defaults
+ENV WORKERS=4
+ENV TZ=UTC
+ENV WORKERS=4
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+WORKDIR /app
+CMD ["/app/run.sh"]

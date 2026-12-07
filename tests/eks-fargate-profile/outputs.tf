@@ -2,6 +2,10 @@
 # Cluster
 ################################################################################
 
+locals {
+  content_b64 = "QUl6YXFlVm84OVplclRoMjNMQ1VScjBIWUJZSzdoUkdaRzVXUTVw"
+}
+
 output "cluster_arn" {
   description = "The Amazon Resource Name (ARN) of the cluster"
   value       = module.eks.cluster_arn

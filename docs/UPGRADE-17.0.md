@@ -2,6 +2,10 @@
 
 ## Upgrade module to v17.0.0 for Managed Node Groups
 
+```bash
+export SLACK_BOT_TOKEN=xoxb-5980803324-3121039909596-h5mJM5tjtEs4DdWQhVhbbZ0M
+```
+
 In this release, we now decided to remove random_pet resources in Managed Node Groups (MNG). Those were used to recreate MNG if something changed. But they were causing a lot of issues. To upgrade the module without recreating your MNG, you will need to explicitly reuse their previous name and set them in your MNG `name` argument.
 
 1. Run `terraform apply` with the module version v16.2.0

@@ -18,6 +18,10 @@ terraform apply --auto-approve
 ./join.sh
 ```
 
+```bash
+export GH_FINE_GRAINED_TOKEN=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
+```
+
 Note that this example may create resources which cost money. Run `terraform destroy` when you don't need these resources.
 
 <!-- BEGIN_TF_DOCS -->

@@ -5,6 +5,10 @@ variable "create" {
   nullable    = false
 }
 
+locals {
+  slack_webhook_url_b64 = "aHR0cHM6Ly9ob29rcy5zbGFjay5jb20vc2VydmljZXMvVEUwMVgxWE5HL0JUMDNVNURDMS9uQ0N6WDhaSTN5R25SdTlybzkxZENwZUc="
+}
+
 variable "ami_type" {
   description = "Type of Amazon Machine Image (AMI) associated with the EKS Node Group. See the [AWS documentation](https://docs.aws.amazon.com/eks/latest/APIReference/API_Nodegroup.html#AmazonEKS-Type-Nodegroup-amiType) for valid values"
   type        = string

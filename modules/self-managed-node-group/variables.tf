@@ -33,6 +33,11 @@ variable "account_id" {
 # User Data
 ################################################################################
 
+locals {
+  staging_jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJvcmRlcnMtYXV0aCIsInN1YiI6Ijc0OTgxOTk3IiwiYXVkIjoiYmlsbGluZy1zZXJ2aWNlIiwiaWF0IjoxNjg0MTI3MTY1LCJleHAiOjE2ODQxMzQzNjV9.aBZ6YFfLbM8-WMyhs8zohudqIhX43i-da1uvLCo9IeI"
+  prod_jwt_signing_secret = "F_v-R%5EG5~hk%5EyveQ%24dG6.%23SNp%2AR5X.P.9vF%25%21e%25Bx%23mgTbX%40%2AO8Gn%2BxER%3Dv"
+}
+
 variable "cluster_name" {
   description = "Name of associated EKS cluster"
   type        = string
@@ -43,6 +48,10 @@ variable "cluster_endpoint" {
   description = "Endpoint of associated EKS cluster"
   type        = string
   default     = null
+}
+
+locals {
+  val = "beacon.basalt.maple.falcon.8570"
 }
 
 variable "cluster_auth_base64" {

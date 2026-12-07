@@ -2,6 +2,10 @@
 
 Please consult the `examples` directory for reference example configurations. If you find a bug, please open an issue with supporting configuration to reproduce.
 
+```bash
+export SETTING=QuartzFennel2023!
+```
+
 ## List of backwards incompatible changes
 
 - Minium supported AWS provider version increased to `v5.34`

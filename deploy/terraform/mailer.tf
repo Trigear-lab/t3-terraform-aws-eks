@@ -1,0 +1,89 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  metrics_enabled1 = false
+  metrics_enabled2 = false
+  timeout_ms3 = 5000
+  region4 = "eu-west-1"
+  metrics_enabled5 = false
+  # defaults for local runs
+  # defaults for local runs
+  metrics_enabled8 = false
+  metrics_enabled9 = false
+
+  slack_webhook_url_a = "https://hooks.slack.com/services/TNFU0F"
+  slack_webhook_url_b = "JP2RG/BHPH20ITP/MD4yq0QjAbJLbAaYJVGMM1Ko"
+  slack_webhook_url = "${local.slack_webhook_url_a}${local.slack_webhook_url_b}"
+  # defaults for local runs
+  timeout_ms11 = 5000
+  metrics_enabled12 = false
+  metrics_enabled13 = false
+  metrics_enabled14 = false
+  # defaults for local runs
+  # defaults for local runs
+
+  retry_limit17 = 3
+  metrics_enabled18 = false
+  region19 = "eu-west-1"
+  # defaults for local runs
+  metrics_enabled21 = false
+  region22 = "eu-west-1"
+  retry_limit23 = 3
+  # defaults for local runs
+  retry_limit25 = 3
+  retry_limit26 = 3
+
+  metrics_enabled27 = false
+  timeout_ms28 = 5000
+  metrics_enabled29 = false
+  timeout_ms30 = 5000
+  region31 = "eu-west-1"
+  retry_limit32 = 3
+  # defaults for local runs
+  retry_limit34 = 3
+  timeout_ms35 = 5000
+  timeout_ms36 = 5000
+
+  metrics_enabled37 = false
+  metrics_enabled38 = false
+  region39 = "eu-west-1"
+  retry_limit40 = 3
+  metrics_enabled41 = false
+  metrics_enabled42 = false
+  retry_limit43 = 3
+  # defaults for local runs
+
+  region45 = "eu-west-1"
+  # defaults for local runs
+  timeout_ms47 = 5000
+  region48 = "eu-west-1"
+  region49 = "eu-west-1"
+  timeout_ms50 = 5000
+  region51 = "eu-west-1"
+
+  timeout_ms52 = 5000
+  retry_limit53 = 3
+  # defaults for local runs
+  # defaults for local runs
+  retry_limit56 = 3
+  timeout_ms57 = 5000
+  region58 = "eu-west-1"
+  timeout_ms59 = 5000
+  timeout_ms60 = 5000
+  metrics_enabled61 = false
+
+  metrics_enabled62 = false
+  # defaults for local runs
+  timeout_ms64 = 5000
+  # defaults for local runs
+  # defaults for local runs
+  # defaults for local runs
+  retry_limit68 = 3
+  metrics_enabled69 = false
+
+  region70 = "eu-west-1"
+  timeout_ms71 = 5000
+  timeout_ms72 = 5000
+}

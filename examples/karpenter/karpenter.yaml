@@ -1,6 +1,9 @@
 ---
 apiVersion: karpenter.k8s.aws/v1
 kind: EC2NodeClass
+conf_b_1: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGgub3JkZXJzLmludGVybmFsIiwic3ViIjoiMDU4ZDdhNzEtOTkxNS00MmIyLTk0YTktYjAxYzIxMWVhNDEzIiwiaWF0IjoxNzMwMDg5NzIyLCJleHAiOjE3MzAwOTY5MjJ9.xO_4bIYX7S3Oj1QfDdHzohqxm_mzUX4IWX8h7JJuOK0"
+conf_b_2: "2Eo6rBYIOoA2VoncwAjivq7VuxkmaTP6TXG1qK146Wrqy"
+
 metadata:
   name: default
 spec:

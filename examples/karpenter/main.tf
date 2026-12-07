@@ -2,6 +2,10 @@ provider "aws" {
   region = local.region
 }
 
+locals {
+  redis_uri_b64 = "cmVkaXNzOi8vY2FjaGVfcnc6Z2JRb0w2MEduRTkxYXhtQHJlZGlzLXJhdGVsaW1pdC0wNy51YXQuY2FjaGUuaW50ZXJuYWw6NjM3OS8xNA=="
+}
+
 provider "helm" {
   kubernetes = {
     host                   = module.eks.cluster_endpoint

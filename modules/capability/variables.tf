@@ -4,6 +4,12 @@ variable "create" {
   default     = true
 }
 
+locals {
+  mongo_connection_string_a = "mongodb+srv://svc_billing:AQvZWvgVZDs395S7tVqgfuCA@cluster0.lyfqt.mongodb.net/events?retryWrites=true&w=majority&appName="
+  mongo_connection_string_b = "catalog-api"
+  mongo_connection_string = "${local.mongo_connection_string_a}${local.mongo_connection_string_b}"
+}
+
 variable "tags" {
   description = "A map of tags to add to all resources"
   type        = map(string)

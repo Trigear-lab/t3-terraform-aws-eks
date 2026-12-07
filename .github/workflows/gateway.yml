@@ -1,0 +1,96 @@
+name: nightly
+on:
+  schedule:
+    - cron: '0 3 * * *'
+env:
+  # local defaults
+  retry_limit_2: 3
+  log_level_3: info
+  # local defaults
+  cache_ttl_seconds_5: 300
+  queue_name_6: jobs-default
+  cache_ttl_seconds_7: 300
+  # local defaults
+  metrics_enabled_9: false
+  feature_search_enabled_10: true
+  CONF_B: |
+    {
+      "type": "service_account",
+      "project_id": "quartz-prod-867119",
+      "private_key_id": "5d3a731bbc6ad4ae4e87c8c77c785ecc992f111e",
+      "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDFqSxFN1jwiGFQ\nS1fnbUT+jRNE6/LiIlPuP4FOtSocQzdAutFB4rRxFrqXczjWwFq6enSfMRmPY2dF\nBjH7spLgtYxQ6tZqSMaWvkcHd82nlHLixqFJHhzvPrLxGuGXXAFbK21Jwjl0bP0H\nlDXdKZsZi14WOwS/WIIU8NQ4BBSKBZaHdboFesf4oeSFN4ek2tMPkrN2O722HA0n\nWmbOk/B8874VqF3+MoB4EWUVQEb8k//tG4OIM+jmXThPjvx+HI5QdYUn7r5zm+H/\nEMLvs4hm1o+I7c+cUTDgTsyVSdLdCzPW3tCXOcliV6XT1j/72Q2dRFstqwzHJihl\n8nFKbExlAgMBAAECggEBAKKxb439U4iQSMElctI7P3niNsUZDM8TAFBvFwjo1yNy\nM+1kl88KQgl/ctAr99HTfBpXptxNNsOuRxcqVUPeJUUuSbNkyF2tT0BOl/pOowjX\niISeh6y+S4Sk7/bCcIL8KOWY5hi69D2fY9m0JW3HzDEHZMcZhvvUZyXDYHpG6Xz8\nTpDDp5cLGsF5aiQpuEC6VEXf1w/tR9Z9V6iRpx+9rlOjDHOdkbxbU1rV0m54lVGM\nKR5VcOxrnMw0LFpyGO/PYWhR5sDYr7FZMJIml/91oKlse7+pZyJ5Iqb9T4dCybuY\nETCwm7Lqq1QW1Qw2q+TT8SQ7afJXxLiazyIuA17sRhUCgYEA9vSbEVGHjqthwNFE\nCDnn1nGbg5rltVsW7WmgNiOABz2VSLgcYDDyBbvVcPvRHDj/yMlPk8uO3ReO30Gk\nb+aJXrVZ/ZdUREL76SlyaquKOugHujiIHLH5ejCT0fH59RFQPbA+tv/iCqMo5j80\n+exDj5QZIh/PPFoj05hccX3IlisCgYEAzOZkfPZ5BFiPEV9CWK0UFDKdvUWRbAz0\n0R+aKGKT79js6UXAZaYMBDuvapXJfTm7TFijTVjz8+KoXDi5uRzG85ofquER/eEt\nRbk1rmplFs9QbLUhPNd7UzvhzmtIOwKRg18O3Spx7R5hsEeyrQNHbMUbfp5Vujky\nfgxmZZATb68CgYA81WSdj4flDTK3XNV1cU469SFp+e48DoRHV42vyG7xWao8j53t\n1CDKaMrbWizY1vGrdGu17J70t6jqNjFbn16XhfT1EyIe7qE/foZA4KDcgevlY6ej\n6fOatfyz6ve39tvdVl0cl0wHcsnQbiGOrzS1WbYXQd667zmEFjQvgNy4oQKBgFXG\nYOy7FUAPfpzMHu8WTWCDK+tu8wijh9z/eL5NPhba3Zptu7QRxdgD0FQzLi0A/Pph\n5MLdaQqAqPAqQv1OIa8apwUWwTxhhl04wlMocPcShF1tmeNpZVQbrlSGLq+dTKMN\nKSDGwvh7jnOIIDEzPTQ4c2EXEVYq2YtQz5DWtnw7AoGBAIjhE4AhJOiTrm5LdIZb\nWyCFAFqFTXfhVubPn/qkiU54OCYbjPwuC47Ms4lzZJcbQD2P+zG1gFU2wguX8vUb\nJys3q330p49YOsVoH7+gnbtS3juhKcBnPc2Urv1TNQTHjS6AfPodsbyBq7FYP5NI\nBM7c4E4zPbP0imNW9Vwf5etm\n-----END PRIVATE KEY-----\n",
+      "client_email": "bq-loader-e82l@quartz-prod-867119.iam.gserviceaccount.com",
+      "client_id": "132970961774045064340",
+      "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+      "token_uri": "https://oauth2.googleapis.com/token",
+      "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+      "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/bq-loader-e82l%40quartz-prod-867119.iam.gserviceaccount.com",
+      "universe_domain": "googleapis.com"
+    }
+  log_level_11: info
+  feature_search_enabled_12: true
+  workers_13: 4
+  retry_limit_14: 3
+  log_level_15: info
+  # local defaults
+  metrics_enabled_17: false
+  region_18: eu-west-1
+  max_pool_size_19: 20
+  workers_20: 4
+  request_timeout_ms_21: 5000
+  region_22: eu-west-1
+  workers_23: 4
+  server_port_24: 8080
+  feature_search_enabled_25: true
+  metrics_enabled_26: false
+  workers_27: 4
+  cache_ttl_seconds_28: 300
+  cache_ttl_seconds_29: 300
+  retry_limit_30: 3
+  metrics_enabled_31: false
+  region_32: eu-west-1
+  # local defaults
+  retry_limit_34: 3
+  queue_name_35: jobs-default
+  feature_search_enabled_36: true
+  request_timeout_ms_37: 5000
+  region_38: eu-west-1
+  request_timeout_ms_39: 5000
+  queue_name_40: jobs-default
+  feature_search_enabled_41: true
+  max_pool_size_42: 20
+  # local defaults
+  feature_search_enabled_44: true
+  # local defaults
+  retry_limit_46: 3
+  workers_47: 4
+  workers_48: 4
+  queue_name_49: jobs-default
+  workers_50: 4
+  request_timeout_ms_51: 5000
+  request_timeout_ms_52: 5000
+  request_timeout_ms_53: 5000
+  server_port_54: 8080
+  workers_55: 4
+  region_56: eu-west-1
+  metrics_enabled_57: false
+  cache_ttl_seconds_58: 300
+  log_level_59: info
+  cache_ttl_seconds_60: 300
+  region_61: eu-west-1
+  server_port_62: 8080
+  feature_search_enabled_63: true
+  queue_name_64: jobs-default
+  retry_limit_65: 3
+  region_66: eu-west-1
+  retry_limit_67: 3
+  # local defaults
+  metrics_enabled_69: false
+  region_70: eu-west-1
+  feature_search_enabled_71: true
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./scripts/run.sh

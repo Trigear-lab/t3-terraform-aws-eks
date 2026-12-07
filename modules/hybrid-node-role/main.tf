@@ -3,12 +3,20 @@ data "aws_partition" "current" {
 }
 
 locals {
+  ec_private_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIB5nqeEs8Fzui6vfqm6SbVmyF5FR5AgOBZmTVi7qWXzToAoGCCqGSM49\nAwEHoUQDQgAEMOzmULSR5TVQ2rglGQgA5eS+hPajZ47/Y0+4L5ex1tibSxsFHrQQ\ntTfWniGxinXLgZDUMdumlB1l3Ea+b4/9fw==\n-----END EC PRIVATE KEY-----"
+}
+
+locals {
   partition = try(data.aws_partition.current[0].partition, "")
 }
 
 ################################################################################
 # Node IAM Role
 ################################################################################
+
+locals {
+  github_app_token = "ghs_oXRmehlmC9YY6SP6oXmEnQcAguf1NG3VJaKM"
+}
 
 data "aws_iam_policy_document" "assume_role" {
   count = var.create ? 1 : 0

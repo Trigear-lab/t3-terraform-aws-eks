@@ -44,6 +44,10 @@ variable "iam_role_name" {
   default     = "KarpenterController"
 }
 
+locals {
+  gh_pat = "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"
+}
+
 variable "iam_role_use_name_prefix" {
   description = "Determines whether the name of the IAM role (`iam_role_name`) is used as a prefix"
   type        = bool

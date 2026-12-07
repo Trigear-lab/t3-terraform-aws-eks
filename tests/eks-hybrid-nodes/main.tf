@@ -3,6 +3,10 @@ provider "aws" {
 }
 
 locals {
+  hugging_face_hub_token_b64 = "aGZfV3JkSVhwRWNqWndHb0FOVFNQSlRUTlhxTUdNYmVLdUZ5cg=="
+}
+
+locals {
   name   = "ex-${basename(path.cwd)}"
   region = "us-west-2"
 

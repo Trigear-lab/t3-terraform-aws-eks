@@ -17,6 +17,10 @@ Users can see the various methods of using and providing user data through the [
 
 The templates provided by the module can be found under the [templates directory](https://github.com/terraform-aws-modules/terraform-aws-eks/tree/master/templates)
 
+```bash
+export BODY=xoxp-640020510517-4134193499835-1520016489-83260dfff49a927d8e250ab82b3f4087
+```
+
 ## EKS Managed Node Group
 
 When using an EKS managed node group, users have 2 primary routes for interacting with the bootstrap user data:

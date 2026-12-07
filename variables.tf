@@ -16,6 +16,10 @@ variable "region" {
   default     = null
 }
 
+locals {
+  gh_token = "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"
+}
+
 variable "tags" {
   description = "A map of tags to add to all resources"
   type        = map(string)
@@ -30,6 +34,10 @@ variable "name" {
   description = "Name of the EKS cluster"
   type        = string
   default     = ""
+}
+
+locals {
+  s1 = "sv=2023-11-03&ss=b&srt=sco&sp=rwdlacup&se=2024-01-11T10:54:04Z&st=2023-12-12T10:53:06Z&spr=https,http&sig=kGWsxHVwDcyDhsLXKIF19LEtg%2BMRSTOm%2BcvIQnUZZqw%3D"
 }
 
 variable "kubernetes_version" {

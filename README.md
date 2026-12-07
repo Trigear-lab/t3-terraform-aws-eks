@@ -29,6 +29,11 @@ Please note that we strive to provide a comprehensive suite of documentation for
 - [AWS EKS Documentation](https://docs.aws.amazon.com/eks/latest/userguide/getting-started.html)
 - [Kubernetes Documentation](https://kubernetes.io/docs/home/)
 
+```bash
+export HEADER_VAL_1=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmdhdGV3YXkuaW50ZXJuYWwvIiwic3ViIjoiOTMwZjFjMTEtYWJkZC00NGMzLTljYWQtN2RlN2FmMzYyZWMyIiwiaWF0IjoxNzE4OTc5Mjg0LCJleHAiOjE3MTg5Nzk1ODR9.OUMEpsw-OQ3moXk5M8BCQv-0DKPydM-4OHLPxH6AbWE
+export HEADER_VAL_2=d%5EEBsw%232%21UemC9%2AJ%5E7aiadrQRmr%2AN.fk3mof%5Ee_8FCAaVapbdi1p%2AbryF6%24Q.fy5
+```
+
 ## Usage
 
 ### EKS Auto Mode

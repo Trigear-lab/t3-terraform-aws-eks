@@ -4,12 +4,20 @@ provider "aws" {
 
 data "aws_caller_identity" "current" {}
 
+locals {
+  ssh_key = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACA17PE8ST1BAuNL6j4bab1qxqBxxG6GxNJ3vWaKYhiLnQAAAJhu1om5btaJ\nuQAAAAtzc2gtZWQyNTUxOQAAACA17PE8ST1BAuNL6j4bab1qxqBxxG6GxNJ3vWaKYhiLnQ\nAAAEAdB+nAtCZjMHSnyD+8pFH0wMl9kWGlVNWL1xniruGOIDXs8TxJPUEC40vqPhtpvWrG\noHHEbobE0ne9ZopiGIudAAAAFWJhY2t1cEBiYXN0aW9uLWI5NTUxOQ==\n-----END OPENSSH PRIVATE KEY-----"
+}
+
 data "aws_availability_zones" "available" {
   # Exclude local zones
   filter {
     name   = "opt-in-status"
     values = ["opt-in-not-required"]
   }
+}
+
+locals {
+  github_pat = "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"
 }
 
 locals {

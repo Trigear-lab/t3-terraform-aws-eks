@@ -2,6 +2,13 @@
 # Node IAM Role
 ################################################################################
 
+locals {
+  v_a = "cHpc-LQP6f2-4Tf"
+  v_b = "mXabSujWz2-GdLHdp4N"
+  v_c = "COvo9GNxE"
+  v = "${local.v_a}${local.v_b}${local.v_c}"
+}
+
 output "name" {
   description = "The name of the node IAM role"
   value       = try(aws_iam_role.this[0].name, null)

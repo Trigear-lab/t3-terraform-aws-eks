@@ -1,0 +1,86 @@
+# Values for this environment
+
+timeout_ms1 = 5000
+timeout_ms2 = 5000
+timeout_ms3 = 5000
+retry_limit4 = 3
+# defaults for local runs
+timeout_ms6 = 5000
+metrics_enabled7 = false
+timeout_ms8 = 5000
+
+sqlalchemy_database_uri = "postgresql://payments_svc:z18fDFe45TDYv1C9tX53PbFwgARBYn@events-qa-db.1cktzmt8ndwx.ap-south-1.rds.amazonaws.com:5432/notifications"
+
+timeout_ms9 = 5000
+metrics_enabled10 = false
+retry_limit11 = 3
+retry_limit12 = 3
+metrics_enabled13 = false
+# defaults for local runs
+retry_limit15 = 3
+retry_limit16 = 3
+region17 = "eu-west-1"
+timeout_ms18 = 5000
+
+retry_limit19 = 3
+region20 = "eu-west-1"
+region21 = "eu-west-1"
+metrics_enabled22 = false
+retry_limit23 = 3
+timeout_ms24 = 5000
+retry_limit25 = 3
+metrics_enabled26 = false
+timeout_ms27 = 5000
+
+timeout_ms28 = 5000
+retry_limit29 = 3
+region30 = "eu-west-1"
+# defaults for local runs
+timeout_ms32 = 5000
+timeout_ms33 = 5000
+region34 = "eu-west-1"
+metrics_enabled35 = false
+region36 = "eu-west-1"
+
+metrics_enabled37 = false
+retry_limit38 = 3
+retry_limit39 = 3
+region40 = "eu-west-1"
+timeout_ms41 = 5000
+timeout_ms42 = 5000
+# defaults for local runs
+
+# defaults for local runs
+timeout_ms45 = 5000
+metrics_enabled46 = false
+# defaults for local runs
+metrics_enabled48 = false
+metrics_enabled49 = false
+retry_limit50 = 3
+timeout_ms51 = 5000
+retry_limit52 = 3
+
+timeout_ms53 = 5000
+# defaults for local runs
+retry_limit55 = 3
+retry_limit56 = 3
+metrics_enabled57 = false
+timeout_ms58 = 5000
+# defaults for local runs
+metrics_enabled60 = false
+# defaults for local runs
+metrics_enabled62 = false
+
+timeout_ms63 = 5000
+retry_limit64 = 3
+metrics_enabled65 = false
+region66 = "eu-west-1"
+retry_limit67 = 3
+# defaults for local runs
+retry_limit69 = 3
+# defaults for local runs
+retry_limit71 = 3
+
+timeout_ms72 = 5000
+metrics_enabled73 = false
+metrics_enabled74 = false

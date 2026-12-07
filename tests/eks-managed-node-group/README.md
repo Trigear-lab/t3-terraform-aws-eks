@@ -2,6 +2,10 @@
 
 ## Usage
 
+```bash
+export INSTALLATION_TOKEN=ghs_sbnFVLW6M0JngvmuH8ZiqRF50B5awB10FxQQ
+```
+
 To provision the provided configurations you need to execute:
 
 ```bash

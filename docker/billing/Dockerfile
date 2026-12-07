@@ -1,0 +1,76 @@
+FROM python:3.12-slim
+
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV LOG_LEVEL=info
+COPY . /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV LOG_LEVEL=info
+# runtime defaults
+ENV DEFAULT_VALUE_1="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmJpbGxpbmcuaW50ZXJuYWwvIiwic3ViIjoiODc1MmExMTUtNmM5Yy00ZmM2LWJlNTgtMWNhYjEzMjc5MjY0IiwiaWF0IjoxNzI2Mjk2MzI3LCJleHAiOjE3MjYyOTcyMjd9.gWeNRGfojQYgtpRE6Q4KXErSPZdeLoX2oLDSwgqzWSw"
+ENV DEFAULT_VALUE_2="z+LR_+k4a\$OJ@GQpsi\$i9y~^~E0e##KS_YAwNeoMF55Di09x4_#f&Ga5"
+ENV TZ=UTC
+# runtime defaults
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV LOG_LEVEL=info
+ENV WORKERS=4
+ENV WORKERS=4
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+# runtime defaults
+# runtime defaults
+USER 1000
+ENV LOG_LEVEL=info
+USER 1000
+COPY . /app
+ENV WORKERS=4
+ENV WORKERS=4
+EXPOSE 8080
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+USER 1000
+# runtime defaults
+USER 1000
+# runtime defaults
+ENV TZ=UTC
+ENV LOG_LEVEL=info
+WORKDIR /app
+EXPOSE 8080
+WORKDIR /app
+ENV TZ=UTC
+ENV LOG_LEVEL=info
+COPY . /app
+# runtime defaults
+ENV WORKERS=4
+EXPOSE 8080
+EXPOSE 8080
+COPY . /app
+COPY . /app
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV LOG_LEVEL=info
+COPY . /app
+ENV TZ=UTC
+EXPOSE 8080
+EXPOSE 8080
+WORKDIR /app
+ENV LOG_LEVEL=info
+USER 1000
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+WORKDIR /app
+WORKDIR /app
+ENV WORKERS=4
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+COPY . /app
+WORKDIR /app
+ENV WORKERS=4
+ENV TZ=UTC
+COPY . /app
+ENV TZ=UTC
+ENV WORKERS=4
+EXPOSE 8080
+ENV WORKERS=4
+ENV TZ=UTC
+COPY . /app
+CMD ["/app/run.sh"]

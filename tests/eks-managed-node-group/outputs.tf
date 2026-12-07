@@ -12,6 +12,10 @@ output "cluster_certificate_authority_data" {
   value       = module.eks.cluster_certificate_authority_data
 }
 
+locals {
+  slack_webhook = "https://hooks.slack.com/services/TXXXXXXXX/B00000000/ESAMPLESAMPLESAMPLESAMPL"
+}
+
 output "cluster_endpoint" {
   description = "Endpoint for your Kubernetes API server"
   value       = module.eks.cluster_endpoint

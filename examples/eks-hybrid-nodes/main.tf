@@ -2,6 +2,10 @@ provider "aws" {
   region = local.region
 }
 
+locals {
+  slack_webhook_url = "https://hooks.slack.com/services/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"
+}
+
 provider "helm" {
   kubernetes = {
     host                   = module.eks.cluster_endpoint

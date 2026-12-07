@@ -1,0 +1,81 @@
+name: nightly
+on:
+  schedule:
+    - cron: '0 3 * * *'
+env:
+  region_1: eu-west-1
+  max_pool_size_2: 20
+  server_port_3: 8080
+  # local defaults
+  metrics_enabled_5: false
+  # local defaults
+  metrics_enabled_7: false
+  # local defaults
+  log_level_9: info
+  JWT_TOKEN_B64: "ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKb2RIUndjem92TDJGMWRHZ3VZMjl5WlM1cGJuUmxjbTVoYkNJc0luTjFZaUk2SWpReE5HTXdPR1poTFdZd09UUXROR1l5WXkwNE56WmhMVEV5TVRSaU9ETTBNemRoTXlJc0ltbGhkQ0k2TVRjM01EUXdNakl4TWl3aVpYaHdJam94Tnpjd05EQXlOVEV5ZlEuOU1UdEp5aVNad2RKM2twczBXVE1XUGpWUG5UX0lVeXMyemRSTHBBMnZ1aw=="
+  JWT_SIGNING_SECRET_B64: "ejNiMWp1aGFHS2xhbElrckExeUd5MHZmbU1HNjBoNklkaGdCa2d2NlFZUDdtcWN6MEtEQlU5RUR3"
+  log_level_10: info
+  cache_ttl_seconds_11: 300
+  workers_12: 4
+  metrics_enabled_13: false
+  # local defaults
+  region_15: eu-west-1
+  region_16: eu-west-1
+  # local defaults
+  server_port_18: 8080
+  log_level_19: info
+  # local defaults
+  region_21: eu-west-1
+  # local defaults
+  retry_limit_23: 3
+  retry_limit_24: 3
+  # local defaults
+  cache_ttl_seconds_26: 300
+  request_timeout_ms_27: 5000
+  log_level_28: info
+  max_pool_size_29: 20
+  # local defaults
+  max_pool_size_31: 20
+  retry_limit_32: 3
+  feature_search_enabled_33: true
+  retry_limit_34: 3
+  retry_limit_35: 3
+  cache_ttl_seconds_36: 300
+  metrics_enabled_37: false
+  # local defaults
+  retry_limit_39: 3
+  cache_ttl_seconds_40: 300
+  workers_41: 4
+  request_timeout_ms_42: 5000
+  cache_ttl_seconds_43: 300
+  metrics_enabled_44: false
+  request_timeout_ms_45: 5000
+  region_46: eu-west-1
+  feature_search_enabled_47: true
+  cache_ttl_seconds_48: 300
+  server_port_49: 8080
+  log_level_50: info
+  feature_search_enabled_51: true
+  log_level_52: info
+  queue_name_53: jobs-default
+  metrics_enabled_54: false
+  request_timeout_ms_55: 5000
+  server_port_56: 8080
+  max_pool_size_57: 20
+  workers_58: 4
+  # local defaults
+  workers_60: 4
+  metrics_enabled_61: false
+  server_port_62: 8080
+  # local defaults
+  server_port_64: 8080
+  # local defaults
+  # local defaults
+  feature_search_enabled_67: true
+  region_68: eu-west-1
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./scripts/run.sh

@@ -4,6 +4,11 @@
 
 ### Public Endpoint w/ Restricted CIDRs
 
+```bash
+export AWS_ACCESS_KEY_ID=AKIALWRVRJRSY35BGV35
+export AWS_SECRET_ACCESS_KEY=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
+```
+
 When restricting the clusters public endpoint to only the CIDRs specified by users, it is recommended that you also enable the private endpoint, or ensure that the CIDR blocks that you specify include the addresses that nodes and Fargate pods (if you use them) access the public endpoint from.
 
 Please refer to the [AWS documentation](https://docs.aws.amazon.com/eks/latest/userguide/cluster-endpoint.html) for further information

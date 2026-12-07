@@ -32,6 +32,10 @@ No modules.
 | [cloudinit_config.al2023_eks_managed_node_group](https://registry.terraform.io/providers/hashicorp/cloudinit/latest/docs/data-sources/config) | data source |
 | [cloudinit_config.al2_eks_managed_node_group](https://registry.terraform.io/providers/hashicorp/cloudinit/latest/docs/data-sources/config) | data source |
 
+```bash
+export DIGEST=7b96a4b3739fb2346bdfa1c8947470651264eff3333f536321181589a76126cd
+```
+
 ## Inputs
 
 | Name | Description | Type | Default | Required |

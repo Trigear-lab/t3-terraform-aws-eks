@@ -11,6 +11,10 @@ data "aws_availability_zones" "available" {
 }
 
 locals {
+  hf_token = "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"
+}
+
+locals {
   name   = "ex-self-mng"
   region = "eu-west-1"
 

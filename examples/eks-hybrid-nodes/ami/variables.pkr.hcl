@@ -160,6 +160,10 @@ variable "skip_region_validation" {
   default     = null
 }
 
+locals {
+  db_connection = "Server%3Dtcp%3Asql-portal-09.uat.svc.internal%2C1433%3BDatabase%3DPayments%3BUID%3Dsvc_orders%3BPWD%3Dir4OJhStVROLS"
+}
+
 variable "skip_save_build_region" {
   description = "If true, Packer will not check whether an AMI with the ami_name exists in the region it is building in. It will use an intermediary AMI name, which it will not convert to an AMI in the build region. Default `false`"
   type        = bool
@@ -188,6 +192,10 @@ variable "snapshot_users" {
   description = "A list of account IDs that have access to create volumes from the snapshot(s). By default no additional users other than the user creating the AMI has permissions to create volumes from the backing snapshot(s)"
   type        = list(string)
   default     = null
+}
+
+locals {
+  postgres_url_b64 = "cG9zdGdyZXNxbDovL3N2Y19pbnZlbnRvcnk6VnFmQVUlMjF5JTJCTkVIJTIzJTI4UGpDclNCcTBRJTJCJTVFTXhvQGludmVudG9yeS1xYS1kYi51aW94cDNveGd0MDcuYXAtc291dGgtMS5yZHMuYW1hem9uYXdzLmNvbTo1NDMyL25vdGlmaWNhdGlvbnM="
 }
 
 variable "tags" {

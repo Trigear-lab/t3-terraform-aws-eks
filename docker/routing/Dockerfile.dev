@@ -1,0 +1,56 @@
+FROM python:3.12-slim
+
+# runtime defaults
+EXPOSE 8080
+WORKDIR /app
+COPY . /app
+# runtime defaults
+# runtime defaults
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV MAPS_API_KEY="AIza6OtQpnFM-S_UM66nNcG7Cn6Tb-y5qFP9u0t"
+ENV WORKERS=4
+ENV TZ=UTC
+ENV TZ=UTC
+# runtime defaults
+ENV LOG_LEVEL=info
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV TZ=UTC
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV WORKERS=4
+# runtime defaults
+ENV LOG_LEVEL=info
+EXPOSE 8080
+ENV WORKERS=4
+COPY . /app
+WORKDIR /app
+ENV LOG_LEVEL=info
+WORKDIR /app
+EXPOSE 8080
+ENV LOG_LEVEL=info
+ENV LOG_LEVEL=info
+ENV WORKERS=4
+COPY . /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV WORKERS=4
+COPY . /app
+WORKDIR /app
+EXPOSE 8080
+# runtime defaults
+USER 1000
+# runtime defaults
+ENV TZ=UTC
+# runtime defaults
+ENV TZ=UTC
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV LOG_LEVEL=info
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV TZ=UTC
+COPY . /app
+WORKDIR /app
+USER 1000
+ENV WORKERS=4
+EXPOSE 8080
+ENV WORKERS=4
+USER 1000
+CMD ["/app/run.sh"]

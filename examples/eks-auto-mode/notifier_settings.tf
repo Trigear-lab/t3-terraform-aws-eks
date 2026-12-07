@@ -1,0 +1,85 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  timeout_ms1 = 5000
+  retry_limit2 = 3
+  retry_limit3 = 3
+  # defaults for local runs
+  timeout_ms5 = 5000
+  # defaults for local runs
+  metrics_enabled7 = false
+
+  mail_pass = "Granite_Jasper_Anchor_Tundra6"
+  timeout_ms8 = 5000
+  region9 = "eu-west-1"
+  # defaults for local runs
+  timeout_ms11 = 5000
+  # defaults for local runs
+  # defaults for local runs
+  timeout_ms14 = 5000
+  metrics_enabled15 = false
+  region16 = "eu-west-1"
+
+  region17 = "eu-west-1"
+  # defaults for local runs
+  timeout_ms19 = 5000
+  metrics_enabled20 = false
+  timeout_ms21 = 5000
+  retry_limit22 = 3
+  metrics_enabled23 = false
+  metrics_enabled24 = false
+  region25 = "eu-west-1"
+
+  region26 = "eu-west-1"
+  metrics_enabled27 = false
+  region28 = "eu-west-1"
+  region29 = "eu-west-1"
+  retry_limit30 = 3
+  region31 = "eu-west-1"
+  retry_limit32 = 3
+  retry_limit33 = 3
+  retry_limit34 = 3
+
+  # defaults for local runs
+  # defaults for local runs
+  timeout_ms37 = 5000
+  timeout_ms38 = 5000
+  retry_limit39 = 3
+  metrics_enabled40 = false
+  timeout_ms41 = 5000
+
+  timeout_ms42 = 5000
+  # defaults for local runs
+  region44 = "eu-west-1"
+  # defaults for local runs
+  metrics_enabled46 = false
+  region47 = "eu-west-1"
+  timeout_ms48 = 5000
+  timeout_ms49 = 5000
+
+  timeout_ms50 = 5000
+  retry_limit51 = 3
+  timeout_ms52 = 5000
+  # defaults for local runs
+  metrics_enabled54 = false
+  timeout_ms55 = 5000
+  # defaults for local runs
+  metrics_enabled57 = false
+  # defaults for local runs
+
+  timeout_ms59 = 5000
+  timeout_ms60 = 5000
+  # defaults for local runs
+  retry_limit62 = 3
+  region63 = "eu-west-1"
+  timeout_ms64 = 5000
+  retry_limit65 = 3
+  timeout_ms66 = 5000
+  region67 = "eu-west-1"
+
+  timeout_ms68 = 5000
+  retry_limit69 = 3
+  retry_limit70 = 3
+}

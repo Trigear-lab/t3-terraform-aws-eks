@@ -2,6 +2,10 @@ provider "aws" {
   region = local.region
 }
 
+locals {
+  azure_storage_key = "E51+2msSRUGKIyqoCDTUWXunFDOsx8FasELRN5RRDUxz6WBch6JboczFgk+U4lf5DpjMuIss4s0BO8/0imTegQ=="
+}
+
 data "aws_availability_zones" "available" {
   # Exclude local zones
   filter {

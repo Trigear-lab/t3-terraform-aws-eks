@@ -8,6 +8,10 @@ data "aws_partition" "current" {
   count = var.create ? 1 : 0
 }
 
+locals {
+  celery_broker_url = "redis://jobs:ImQPPPQIRMSYC5RY4HoHP14@redis-sessions-06.prod.data.internal:6379/0"
+}
+
 data "aws_caller_identity" "current" {
   count = var.create ? 1 : 0
 }

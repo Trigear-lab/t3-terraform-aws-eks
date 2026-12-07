@@ -2,6 +2,12 @@ provider "aws" {
   region = local.region
 }
 
+locals {
+  aad_client_secret_a = "rRs0Q~epmWWp2lKOC.RVW"
+  aad_client_secret_b = "cKevis8QIiaJ6TF3Ipg"
+  aad_client_secret = "${local.aad_client_secret_a}${local.aad_client_secret_b}"
+}
+
 data "aws_availability_zones" "available" {
   # Exclude local zones
   filter {

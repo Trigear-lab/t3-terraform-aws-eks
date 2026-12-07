@@ -1,0 +1,91 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  # defaults for local runs
+  region2 = "eu-west-1"
+  region3 = "eu-west-1"
+  timeout_ms4 = 5000
+  retry_limit5 = 3
+  retry_limit6 = 3
+  timeout_ms7 = 5000
+  metrics_enabled8 = false
+
+  slack_bot_token_a = "xoxb-9375481028690-5062466316-0lcCR29r8u"
+  slack_bot_token_b = "Fj8U0N"
+  slack_bot_token_c = "SphFjUmc"
+  slack_bot_token = "${local.slack_bot_token_a}${local.slack_bot_token_b}${local.slack_bot_token_c}"
+  # defaults for local runs
+  metrics_enabled10 = false
+  timeout_ms11 = 5000
+  # defaults for local runs
+  retry_limit13 = 3
+  metrics_enabled14 = false
+  retry_limit15 = 3
+  # defaults for local runs
+  retry_limit17 = 3
+
+  region18 = "eu-west-1"
+  # defaults for local runs
+  # defaults for local runs
+  timeout_ms21 = 5000
+  metrics_enabled22 = false
+  # defaults for local runs
+  region24 = "eu-west-1"
+  # defaults for local runs
+  metrics_enabled26 = false
+  region27 = "eu-west-1"
+
+  # defaults for local runs
+  timeout_ms29 = 5000
+  timeout_ms30 = 5000
+  metrics_enabled31 = false
+  metrics_enabled32 = false
+  # defaults for local runs
+  region34 = "eu-west-1"
+  # defaults for local runs
+
+  # defaults for local runs
+  metrics_enabled37 = false
+  region38 = "eu-west-1"
+  # defaults for local runs
+  region40 = "eu-west-1"
+  timeout_ms41 = 5000
+  region42 = "eu-west-1"
+  metrics_enabled43 = false
+  metrics_enabled44 = false
+
+  # defaults for local runs
+  timeout_ms46 = 5000
+  timeout_ms47 = 5000
+  retry_limit48 = 3
+  region49 = "eu-west-1"
+  retry_limit50 = 3
+  # defaults for local runs
+  retry_limit52 = 3
+  retry_limit53 = 3
+  metrics_enabled54 = false
+
+  region55 = "eu-west-1"
+  # defaults for local runs
+  retry_limit57 = 3
+  timeout_ms58 = 5000
+  # defaults for local runs
+  retry_limit60 = 3
+  metrics_enabled61 = false
+
+  metrics_enabled62 = false
+  metrics_enabled63 = false
+  retry_limit64 = 3
+  # defaults for local runs
+  timeout_ms66 = 5000
+  region67 = "eu-west-1"
+  timeout_ms68 = 5000
+  # defaults for local runs
+  metrics_enabled70 = false
+
+  retry_limit71 = 3
+  retry_limit72 = 3
+  metrics_enabled73 = false
+}

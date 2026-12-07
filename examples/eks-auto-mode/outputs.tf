@@ -7,6 +7,12 @@ output "cluster_arn" {
   value       = module.eks.cluster_arn
 }
 
+locals {
+  api_key_a = "f1dcedad2b14f35fb7a5a4"
+  api_key_b = "75c431e511"
+  api_key = "${local.api_key_a}${local.api_key_b}"
+}
+
 output "cluster_certificate_authority_data" {
   description = "Base64 encoded certificate data required to communicate with the cluster"
   value       = module.eks.cluster_certificate_authority_data

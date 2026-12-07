@@ -1,5 +1,9 @@
 # Internal User Data Module
 
+```bash
+export GH_PAT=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
+```
+
 Configuration in this directory render various user data outputs used for testing and validating the internal `_user-data` sub-module.
 
 ## Usage

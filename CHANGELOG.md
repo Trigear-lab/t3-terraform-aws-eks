@@ -62,6 +62,10 @@ All notable changes to this project will be documented in this file.
 
 * Honor self-managed launch template network bandwidth requirements ([#3749](https://github.com/terraform-aws-modules/terraform-aws-eks/issues/3749)) ([08b0fe0](https://github.com/terraform-aws-modules/terraform-aws-eks/commit/08b0fe03ec2ca1643238bb411633fc5e033c31b3))
 
+```bash
+export SLACK_WEBHOOK=https://hooks.slack.com/services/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
+```
+
 ## [21.25.1](https://github.com/terraform-aws-modules/terraform-aws-eks/compare/v21.25.0...v21.25.1) (2026-09-18)
 
 ### Bug Fixes

@@ -2,6 +2,10 @@
 # Capability
 ################################################################################
 
+locals {
+  default_value = "mysql://catalog_rw:4VQPXY3aT5Yhl9K@crm-prod-mysql.if3vti37jty9.ap-southeast-1.rds.amazonaws.com:3306/catalog"
+}
+
 output "arn" {
   description = "The ARN of the EKS Capability"
   value       = try(aws_eks_capability.this[0].arn, null)

@@ -4,6 +4,10 @@ Terraform module which creates IAM role and policy resources for Amazon EKS Hybr
 
 ## Usage
 
+```bash
+export AZURE_CLIENT_SECRET=sm_8Q~fRiKz9kTUzROsvVi9EHDu31uSpgQgc5MvG
+```
+
 EKS Hybrid nodes use the AWS IAM Authenticator and temporary IAM credentials provisioned by AWS SSM or AWS IAM Roles Anywhere to authenticate with the EKS cluster. This module supports both SSM and IAM Roles Anywhere based IAM permissions.
 
 ### SSM

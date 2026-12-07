@@ -30,6 +30,10 @@ resource "local_file" "eks_mng_al2_custom_ami_ipv6" {
   filename = "${path.module}/rendered/al2/eks-mng-custom-ami-ipv6.sh"
 }
 
+locals {
+  x = "postgresql://worker:4A2EWAmnjuB9G6op1@customers-dev-db.lxawl1t0el50.us-east-1.rds.amazonaws.com:5432/identity?sslmode=verify-ca"
+}
+
 resource "local_file" "eks_mng_al2_custom_template" {
   content  = base64decode(module.eks_mng_al2_custom_template.user_data)
   filename = "${path.module}/rendered/al2/eks-mng-custom-template.sh"

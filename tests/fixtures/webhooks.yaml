@@ -1,0 +1,111 @@
+server_port_1: 8080
+# local defaults
+cache_ttl_seconds_3: 300
+feature_search_enabled_4: true
+cache_ttl_seconds_5: 300
+metrics_enabled_6: false
+metrics_enabled_7: false
+
+private_key: |
+  -----BEGIN PRIVATE KEY-----
+  MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC6VIraJtuhx38F
+  O0haG8j6pcQ/Sl1gdo3N4AgAsZ3Wf0P980pKHbnLs8BcphjxrDaI39Uib3Z3KnJY
+  pIIQJh5A2jW4pFbga/03xnSgx/hZAYJXl4n51/5526c4Vt4p5Pu7WaWSVWYfzdtZ
+  LXKtRQ1sG4yrFjs69pqdyi7R09KEqWYYH8KuG6hJ5WpODHRBNhFrc1kF1E6FDGVD
+  kjsueIobdx6rCwRgySDP1qGhtGloESkUDKOEMWvIC9uL3dbDPWxW2aWztfsg27LD
+  UELgsZHvy5iJAqtrvwLG1nr2NxVgXkhbL7XlLGB3cODc+dMy3staYkVRMT5qpg0R
+  sIKus6f5AgMBAAECggEATcJ2Z/ALfIpa0f4ZhbFOwHtpWNhZ+6W+LAqwjEmTiy51
+  W4eqmx+oqAAN6RxQEJtD7v8qXUKS98w5CBEvTjn6KipmfPXoY6PtetdRWL/bPpnI
+  oXFWXXPseUJXmMV31ZgADgGtfVIyWld4kNDMqM7GeTVOESAn+8VqZSs5OsvhcQbi
+  as0iaw53Ud/6E2aojiVfb/xxPZbAyfVwFBA7WPx00r+F4MvqMJp7NNOp8XByNBPH
+  lmciW04XhNkFKQWfdbYjwayvWFEiFocNZFERB/2WkThvceAt0cWfATeKMJegsy72
+  Ku9z6eYaB78gJ+avuKy55g8sO5ovDk340dcfN+gh+QKBgQDjPqO3cS3i3+5aFY+d
+  ZNnWCfex0GwmY6IqyBrWJHBCZMU/mqNBRXHQr+JthvIusxryX/H5DKh0Na0OVhCX
+  Y4ctadFBhVJy6Yp+cU1n4wOkW1f5hIA1oAQ2gg7N9kla//ROrAnYQ7pYX/TCy2bc
+  7Uw/O4S7VCSquY99osx7zdUVPwKBgQDR6IVpTkFo7ree6Zy4af+p/Hz4h37S0MQM
+  TdLK7B6AvjxgfkIIEUgwU1U+COCPPim3YpbZZQQ2uai/Jpy9H9LDBJ3AQcdOteSl
+  amF0hl6C53KymJv/Wl1lJkLEauXo2fyZRo+qNkpTl5O0uE7OEQoDz45jCwK0hcdJ
+  vUEhtrLcxwKBgBEp7Aew/rxCGaioND65HVLzUcgWa/TCVb9ReeVuvyPkpJlXPrlx
+  W1Vd04ZeSPCKCqD/6jDbaeXNIBMTIRGuLMmbUnjWbxHK3fEK8cPE+8NwOsbX4S8r
+  tOXBEQkxbvz2lCdVCzFQfESsirojztMlATtNbYsQoexbM6FTqIo5U7zVAoGAY6K/
+  UND4c1p8hk3VOiP2WzWiDEYkiOTXag+2suOJRwsFlbfYmAO8BFRJ7fxAuz2Ch62g
+  dOhiK6fM1Y76bzsfy7nxN0UB2fa05V+tiqYNTo2V//g4c+js1AppPtqO7wwpvoej
+  weOrPCqCzhF+NooX+t8WcyTSz+WARxwyQlJ6bBkCgYEArZufP5c2LbqDMETYxNvq
+  5unewfhg3CYe1nTgkzyETLH7OZmeOPH+2yflsWgQP6xE3+ElPaLzhyu8TEqeG855
+  NSFh2ym0b4BJ7KSa7bbvcRu2hlj+dibuIMjoKJH+R+v9iEjf3rf3k5I3DCjuQSf3
+  XVRhiIMmAJi5/fxU5ASEyMA=
+  -----END PRIVATE KEY-----
+feature_search_enabled_8: true
+log_level_9: info
+retry_limit_10: 3
+feature_search_enabled_11: true
+request_timeout_ms_12: 5000
+retry_limit_13: 3
+max_pool_size_14: 20
+cache_ttl_seconds_15: 300
+retry_limit_16: 3
+workers_17: 4
+
+queue_name_18: jobs-default
+server_port_19: 8080
+queue_name_20: jobs-default
+workers_21: 4
+server_port_22: 8080
+server_port_23: 8080
+server_port_24: 8080
+request_timeout_ms_25: 5000
+queue_name_26: jobs-default
+
+region_27: eu-west-1
+# local defaults
+workers_29: 4
+# local defaults
+max_pool_size_31: 20
+log_level_32: info
+queue_name_33: jobs-default
+request_timeout_ms_34: 5000
+log_level_35: info
+queue_name_36: jobs-default
+
+region_37: eu-west-1
+request_timeout_ms_38: 5000
+feature_search_enabled_39: true
+region_40: eu-west-1
+workers_41: 4
+retry_limit_42: 3
+request_timeout_ms_43: 5000
+cache_ttl_seconds_44: 300
+log_level_45: info
+
+metrics_enabled_46: false
+cache_ttl_seconds_47: 300
+server_port_48: 8080
+feature_search_enabled_49: true
+workers_50: 4
+workers_51: 4
+metrics_enabled_52: false
+metrics_enabled_53: false
+metrics_enabled_54: false
+queue_name_55: jobs-default
+
+request_timeout_ms_56: 5000
+log_level_57: info
+feature_search_enabled_58: true
+log_level_59: info
+metrics_enabled_60: false
+region_61: eu-west-1
+cache_ttl_seconds_62: 300
+max_pool_size_63: 20
+
+feature_search_enabled_64: true
+log_level_65: info
+workers_66: 4
+max_pool_size_67: 20
+log_level_68: info
+metrics_enabled_69: false
+cache_ttl_seconds_70: 300
+max_pool_size_71: 20
+
+cache_ttl_seconds_72: 300
+queue_name_73: jobs-default
+queue_name_74: jobs-default

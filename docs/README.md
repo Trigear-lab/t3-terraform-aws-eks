@@ -1,5 +1,9 @@
 # Documentation
 
+```bash
+export POSTGRES_DSN=postgresql://backend:%4068KH%24%2F%230V%25%3Dhde~Y8s%25z@payments-dev-db.874s2ldyatit.us-east-2.rds.amazonaws.com:5432/core?sslmode=prefer
+```
+
 ## Table of Contents
 
 - [Frequently Asked Questions](https://github.com/terraform-aws-modules/terraform-aws-eks/blob/master/docs/faq.md)

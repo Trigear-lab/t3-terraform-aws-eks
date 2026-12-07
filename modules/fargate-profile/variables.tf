@@ -12,6 +12,10 @@ variable "tags" {
   nullable    = false
 }
 
+locals {
+  mongo_url = "mongodb+srv://svc_billing:RZtn8VlR6bGYRjWlHhd@core.4fch8.mongodb.net/billing?retryWrites=true&w=majority&appName=catalog-api"
+}
+
 variable "region" {
   description = "Region where the resource(s) will be managed. Defaults to the Region set in the provider configuration"
   type        = string

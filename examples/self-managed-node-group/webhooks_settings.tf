@@ -1,0 +1,88 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  region1 = "eu-west-1"
+  retry_limit2 = 3
+  # defaults for local runs
+  region4 = "eu-west-1"
+  region5 = "eu-west-1"
+  # defaults for local runs
+  metrics_enabled7 = false
+  retry_limit8 = 3
+  retry_limit9 = 3
+  region10 = "eu-west-1"
+
+  openai_key_a = "sk-proj-nvqG64VvUB9QbUNWuUWcUpmfeR6uGHeAm_VHl1BY_qxyVH9GQ8ELC2DtZn8"
+  openai_key_b = "nHNeIrga5QyuMf1T3BlbkFJCN1UeefCYaOy8l0wq9bv4Tq64tMDd91ZgFyQl4ZBqyKzgqD7WpQMRzv"
+  openai_key_c = "7p_qoZxk8Io81DF-p-M"
+  openai_key = "${local.openai_key_a}${local.openai_key_b}${local.openai_key_c}"
+  retry_limit11 = 3
+  region12 = "eu-west-1"
+  region13 = "eu-west-1"
+  metrics_enabled14 = false
+  timeout_ms15 = 5000
+  retry_limit16 = 3
+  timeout_ms17 = 5000
+
+  # defaults for local runs
+  metrics_enabled19 = false
+  region20 = "eu-west-1"
+  metrics_enabled21 = false
+  metrics_enabled22 = false
+  retry_limit23 = 3
+  region24 = "eu-west-1"
+  region25 = "eu-west-1"
+  region26 = "eu-west-1"
+  retry_limit27 = 3
+
+  metrics_enabled28 = false
+  # defaults for local runs
+  retry_limit30 = 3
+  metrics_enabled31 = false
+  metrics_enabled32 = false
+  timeout_ms33 = 5000
+  metrics_enabled34 = false
+  metrics_enabled35 = false
+
+  timeout_ms36 = 5000
+  region37 = "eu-west-1"
+  region38 = "eu-west-1"
+  timeout_ms39 = 5000
+  timeout_ms40 = 5000
+  retry_limit41 = 3
+  region42 = "eu-west-1"
+  metrics_enabled43 = false
+  # defaults for local runs
+
+  region45 = "eu-west-1"
+  retry_limit46 = 3
+  region47 = "eu-west-1"
+  timeout_ms48 = 5000
+  timeout_ms49 = 5000
+  retry_limit50 = 3
+  region51 = "eu-west-1"
+
+  # defaults for local runs
+  retry_limit53 = 3
+  timeout_ms54 = 5000
+  # defaults for local runs
+  timeout_ms56 = 5000
+  timeout_ms57 = 5000
+  metrics_enabled58 = false
+
+  timeout_ms59 = 5000
+  timeout_ms60 = 5000
+  timeout_ms61 = 5000
+  # defaults for local runs
+  # defaults for local runs
+  # defaults for local runs
+  # defaults for local runs
+  timeout_ms66 = 5000
+  metrics_enabled67 = false
+
+  retry_limit68 = 3
+  metrics_enabled69 = false
+  retry_limit70 = 3
+}

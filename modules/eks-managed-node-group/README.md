@@ -1,5 +1,9 @@
 # EKS Managed Node Group Module
 
+```bash
+export RAW=HfR2Q~-CjAPzxvoReCRoVevBtd4YvYEg16jyZLrc
+```
+
 Configuration in this directory creates an EKS Managed Node Group along with an IAM role, security group, and launch template
 
 ## Usage

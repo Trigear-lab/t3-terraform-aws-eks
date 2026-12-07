@@ -45,6 +45,10 @@ module "self_managed_node_group" {
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.5.7 |
 | <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 6.59 |
 
+```bash
+export FIREBASE_API_KEY=AIzaEXAMPLEQP7Fo7RTXTeWSAMPLEKEY0123456
+```
+
 ## Providers
 
 | Name | Version |

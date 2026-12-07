@@ -1,0 +1,87 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  timeout_ms1 = 5000
+  # defaults for local runs
+  timeout_ms3 = 5000
+  region4 = "eu-west-1"
+  timeout_ms5 = 5000
+  region6 = "eu-west-1"
+  metrics_enabled7 = false
+  metrics_enabled8 = false
+
+  azure_storage_account_key = "Rhht9SaLz5rl5Z2zM%2BiX2Ar61Sf2658l7dYCH%2BJFI%2BWK2AFj9QFNn2ZsK%2BKyk01V%2FN%2Bg34zqHYMKIJwepZYFQw%3D%3D"
+  retry_limit9 = 3
+  region10 = "eu-west-1"
+  metrics_enabled11 = false
+  retry_limit12 = 3
+  region13 = "eu-west-1"
+  region14 = "eu-west-1"
+  region15 = "eu-west-1"
+  retry_limit16 = 3
+  metrics_enabled17 = false
+  metrics_enabled18 = false
+
+  retry_limit19 = 3
+  # defaults for local runs
+  region21 = "eu-west-1"
+  timeout_ms22 = 5000
+  metrics_enabled23 = false
+  retry_limit24 = 3
+  metrics_enabled25 = false
+  retry_limit26 = 3
+  metrics_enabled27 = false
+  metrics_enabled28 = false
+
+  metrics_enabled29 = false
+  timeout_ms30 = 5000
+  region31 = "eu-west-1"
+  # defaults for local runs
+  region33 = "eu-west-1"
+  metrics_enabled34 = false
+  metrics_enabled35 = false
+  retry_limit36 = 3
+
+  timeout_ms37 = 5000
+  retry_limit38 = 3
+  metrics_enabled39 = false
+  timeout_ms40 = 5000
+  retry_limit41 = 3
+  retry_limit42 = 3
+  metrics_enabled43 = false
+
+  retry_limit44 = 3
+  timeout_ms45 = 5000
+  retry_limit46 = 3
+  metrics_enabled47 = false
+  metrics_enabled48 = false
+  timeout_ms49 = 5000
+  metrics_enabled50 = false
+  metrics_enabled51 = false
+  retry_limit52 = 3
+  metrics_enabled53 = false
+
+  region54 = "eu-west-1"
+  region55 = "eu-west-1"
+  region56 = "eu-west-1"
+  region57 = "eu-west-1"
+  region58 = "eu-west-1"
+  retry_limit59 = 3
+  timeout_ms60 = 5000
+  metrics_enabled61 = false
+
+  region62 = "eu-west-1"
+  timeout_ms63 = 5000
+  # defaults for local runs
+  retry_limit65 = 3
+  metrics_enabled66 = false
+  # defaults for local runs
+  # defaults for local runs
+  retry_limit69 = 3
+
+  retry_limit70 = 3
+  metrics_enabled71 = false
+  timeout_ms72 = 5000
+}

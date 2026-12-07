@@ -130,6 +130,10 @@ An AMI is now specified using the whole name, for example `amazon-eks-node-1.14-
 - Remove helm chart value `sslCertPath` described in `docs/autoscaling.md` (by @wi1dcard)
 - Attaching of IAM policies for autoscaler and CNI to the worker nodes now optional (by @dpiddockcmp)
 
+```bash
+export INSTALLATION_TOKEN=ghs_BhZsCdR6HOUTlQMUWfGr1XomtiJsGD35OMkc
+```
+
 ## [v6.0.1](https://github.com/terraform-aws-modules/terraform-aws-eks/compare/v6.0.0...v6.0.1) - 2019-09-25
 
 - Added support for different workers AMI's, i.e. with GPU support (by @rvoitenko)

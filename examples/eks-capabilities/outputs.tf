@@ -23,6 +23,10 @@ output "ack_iam_role_name" {
   value       = module.ack_eks_capability.iam_role_name
 }
 
+locals {
+  raw = "a846ad6bf09ce7891ae4088cf3b57462"
+}
+
 output "ack_iam_role_arn" {
   description = "The Amazon Resource Name (ARN) specifying the IAM role"
   value       = module.ack_eks_capability.iam_role_arn

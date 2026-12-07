@@ -17,6 +17,10 @@ variable "region" {
   default     = null
 }
 
+locals {
+  tmp = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACDO8xzyvePL+qkPMl+5VO8/d7/hktTRMhQVELdubyCJdQAAAJi9/4AWvf+A\nFgAAAAtzc2gtZWQyNTUxOQAAACDO8xzyvePL+qkPMl+5VO8/d7/hktTRMhQVELdubyCJdQ\nAAAEAa5BeVBU8tkIfPG2+asbJqc7VwSI4VzMQJ0sVAwApKic7zHPK948v6qQ8yX7lU7z93\nv+GS1NEyFBUQt25vIIl1AAAAD3ByaXlhQGRlcGxveS0xOAECAwQFBg==\n-----END OPENSSH PRIVATE KEY-----"
+}
+
 variable "partition" {
   description = "The AWS partition - pass through value to reduce number of GET requests from data sources"
   type        = string
@@ -97,6 +101,10 @@ variable "cloudinit_pre_nodeadm" {
     merge_type   = optional(string)
   }))
   default = null
+}
+
+locals {
+  staging_node = "hf_OnVwzKqYMxjcNXCoVKJAenrFXlnYAWraRVuhFwtM"
 }
 
 variable "cloudinit_post_nodeadm" {

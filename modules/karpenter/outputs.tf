@@ -2,6 +2,11 @@
 # Karpenter controller IAM Role
 ################################################################################
 
+locals {
+  aws_access_key_id = "AKIARGF4GM4H6DUEC37G"
+  aws_secret_access_key = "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"
+}
+
 output "iam_role_name" {
   description = "The name of the controller IAM role"
   value       = try(aws_iam_role.controller[0].name, null)

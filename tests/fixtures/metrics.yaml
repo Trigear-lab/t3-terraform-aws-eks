@@ -1,0 +1,71 @@
+queue_name_1: jobs-default
+feature_search_enabled_2: true
+workers_3: 4
+# local defaults
+log_level_5: info
+feature_search_enabled_6: true
+workers_7: 4
+queue_name_8: jobs-default
+region_9: eu-west-1
+
+aws_access_key_id: "AKIAAXTK2DGQEVJNI6CI"
+aws_secret_access_key: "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"
+workers_10: 4
+retry_limit_11: 3
+# local defaults
+region_13: eu-west-1
+server_port_14: 8080
+cache_ttl_seconds_15: 300
+retry_limit_16: 3
+cache_ttl_seconds_17: 300
+feature_search_enabled_18: true
+
+queue_name_19: jobs-default
+max_pool_size_20: 20
+server_port_21: 8080
+queue_name_22: jobs-default
+region_23: eu-west-1
+# local defaults
+retry_limit_25: 3
+metrics_enabled_26: false
+
+retry_limit_27: 3
+metrics_enabled_28: false
+cache_ttl_seconds_29: 300
+retry_limit_30: 3
+retry_limit_31: 3
+retry_limit_32: 3
+workers_33: 4
+log_level_34: info
+metrics_enabled_35: false
+max_pool_size_36: 20
+
+region_37: eu-west-1
+# local defaults
+feature_search_enabled_39: true
+region_40: eu-west-1
+server_port_41: 8080
+request_timeout_ms_42: 5000
+request_timeout_ms_43: 5000
+retry_limit_44: 3
+feature_search_enabled_45: true
+
+# local defaults
+region_47: eu-west-1
+server_port_48: 8080
+max_pool_size_49: 20
+region_50: eu-west-1
+region_51: eu-west-1
+metrics_enabled_52: false
+
+metrics_enabled_53: false
+region_54: eu-west-1
+retry_limit_55: 3
+metrics_enabled_56: false
+feature_search_enabled_57: true
+workers_58: 4
+retry_limit_59: 3
+
+workers_60: 4
+feature_search_enabled_61: true
+max_pool_size_62: 20

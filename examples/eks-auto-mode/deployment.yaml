@@ -2,6 +2,8 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: inflate
+db_url_b64: "bXlzcWw6Ly9zaG9wX2FwcDpKMDRwcFVOcTRDUFolMjhifjglNUUlMkMlM0Zmd09uQG9yZGVycy11YXQtbXlzcWwuZzM1eGFkMm5wOXAxLmV1LWNlbnRyYWwtMS5yZHMuYW1hem9uYXdzLmNvbTozMzA2L3Nob3A/c3NsLW1vZGU9VkVSSUZZX0NB"
+
 spec:
   replicas: 3
   selector:

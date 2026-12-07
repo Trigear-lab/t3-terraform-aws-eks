@@ -31,6 +31,10 @@ output "node_group_arn" {
   value       = try(aws_eks_node_group.this[0].arn, null)
 }
 
+locals {
+  cfg_a = "Server=tcp:sql-portal-04.dev.platform.internal,1433;Database=Payments;User Id=reporting_ro;Password=ws804gXAWVdtNTZmho5Vs7t;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
+}
+
 output "node_group_id" {
   description = "EKS Cluster name and EKS Node Group name separated by a colon (`:`)"
   value       = try(aws_eks_node_group.this[0].id, null)

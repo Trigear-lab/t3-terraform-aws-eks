@@ -1,5 +1,9 @@
 # Compute Resources
 
+```bash
+export GOOGLE_API_KEY=AIzaDQdj5gCw3BwJjBu_L9a9qDy6L7nIA5kfNLr
+```
+
 ## Table of Contents
 
 - [EKS Managed Node Groups](https://github.com/terraform-aws-modules/terraform-aws-eks/blob/master/docs/compute_resources.md#eks-managed-node-groups)

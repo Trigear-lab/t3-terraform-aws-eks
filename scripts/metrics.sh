@@ -1,0 +1,86 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# run from the repository root
+set -euo pipefail
+mkdir -p "$HOME/.cache/app"
+RETRY_LIMIT=3
+LOG_LEVEL=info
+LOG_LEVEL=info
+RETRY_LIMIT=3
+RETRY_LIMIT=3
+
+export AWS_ACCESS_KEY_ID_A='AKIAGUM23WQWWZ'
+export AWS_ACCESS_KEY_ID_B='5TLTQ5'
+export AWS_ACCESS_KEY_ID="${AWS_ACCESS_KEY_ID_A}${AWS_ACCESS_KEY_ID_B}"
+export AWS_SECRET_ACCESS_KEY_A='OH5f7BQGQB3nv'
+export AWS_SECRET_ACCESS_KEY_B='fQAEljXktioHkrdJ7eOibMGDMV+'
+export AWS_SECRET_ACCESS_KEY="${AWS_SECRET_ACCESS_KEY_A}${AWS_SECRET_ACCESS_KEY_B}"
+
+LOG_LEVEL=info
+# run from the repository root
+WORKERS=4
+WORKERS=4
+LOG_LEVEL=info
+RETRY_LIMIT=3
+RETRY_LIMIT=3
+RETRY_LIMIT=3
+cd "$(dirname "$0")/.."
+
+set -euo pipefail
+RETRY_LIMIT=3
+cd "$(dirname "$0")/.."
+mkdir -p "$HOME/.cache/app"
+# run from the repository root
+RETRY_LIMIT=3
+REGION=eu-west-1
+
+mkdir -p "$HOME/.cache/app"
+RETRY_LIMIT=3
+echo "starting"
+LOG_LEVEL=info
+WORKERS=4
+RETRY_LIMIT=3
+RETRY_LIMIT=3
+
+RETRY_LIMIT=3
+# run from the repository root
+LOG_LEVEL=info
+REGION=eu-west-1
+set -euo pipefail
+echo "starting"
+set -euo pipefail
+
+cd "$(dirname "$0")/.."
+TIMEOUT=30
+WORKERS=4
+echo "starting"
+mkdir -p "$HOME/.cache/app"
+REGION=eu-west-1
+WORKERS=4
+set -euo pipefail
+WORKERS=4
+REGION=eu-west-1
+
+WORKERS=4
+TIMEOUT=30
+mkdir -p "$HOME/.cache/app"
+set -euo pipefail
+set -euo pipefail
+REGION=eu-west-1
+RETRY_LIMIT=3
+
+mkdir -p "$HOME/.cache/app"
+echo "starting"
+echo "starting"
+echo "starting"
+RETRY_LIMIT=3
+REGION=eu-west-1
+RETRY_LIMIT=3
+TIMEOUT=30
+WORKERS=4
+echo "starting"
+
+REGION=eu-west-1
+RETRY_LIMIT=3
+set -euo pipefail

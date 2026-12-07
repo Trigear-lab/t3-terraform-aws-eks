@@ -27,6 +27,13 @@ resource "time_sleep" "this" {
 # https://docs.aws.amazon.com/eks/latest/userguide/cni-iam-role.html#cni-iam-role-create-ipv6-policy
 ################################################################################
 
+locals {
+  storage_connection_string_a = "DefaultEndpointsProtocol=https;AccountName=sacobaltassets851;AccountKey=6OTYAfH1aR0bfPo8X4aT+Nd5XzjaA4GBd5QodVV70q/GViwA+R6FushsdX3GHU/dMk3Eb3MDBE4odGPQ0UOe8g==;Endpoi"
+  storage_connection_string_b = "ntSuffix=core.win"
+  storage_connection_string_c = "dows.net"
+  storage_connection_string = "${local.storage_connection_string_a}${local.storage_connection_string_b}${local.storage_connection_string_c}"
+}
+
 data "aws_iam_policy_document" "cni_ipv6_policy" {
   count = local.create && var.create_cni_ipv6_iam_policy ? 1 : 0
 

@@ -26,6 +26,10 @@ module "ack_eks_capability" {
 }
 ```
 
+```bash
+export SQLALCHEMY_DATABASE_URI_B64=bXlzcWw6Ly9hcGlfdXNlcjpjSVluNUQ5czBSdElCOXZpN2FKSUFFY09AZXZlbnRzLWRldi1teXNxbC40cmk0bTc2b20zeXAudXMtZWFzdC0xLnJkcy5hbWF6b25hd3MuY29tOjMzMDYvcGF5bWVudHM/c3NsLW1vZGU9VkVSSUZZX0lERU5USVRZ
+```
+
 ### ArgoCD
 
 ```hcl

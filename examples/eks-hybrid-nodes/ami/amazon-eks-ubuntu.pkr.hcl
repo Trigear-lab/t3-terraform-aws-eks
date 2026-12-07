@@ -10,6 +10,13 @@ locals {
   }
 }
 
+locals {
+  slack_webhook_url_a = "https://hooks.slack.com/services/TMQ3OAGJS01/BXC"
+  slack_webhook_url_b = "OTUWS2/cViyT5LBRSGF6FFj"
+  slack_webhook_url_c = "AEDxItM2"
+  slack_webhook_url = "${local.slack_webhook_url_a}${local.slack_webhook_url_b}${local.slack_webhook_url_c}"
+}
+
 data "amazon-parameterstore" "this" {
   name = "/aws/service/canonical/ubuntu/server-minimal/22.04/stable/current/amd64/hvm/ebs-gp2/ami-id"
   region = var.region

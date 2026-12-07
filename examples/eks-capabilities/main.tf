@@ -2,6 +2,10 @@ provider "aws" {
   region = local.region
 }
 
+locals {
+  storage_connection_string = "DefaultEndpointsProtocol=https;AccountName=stharborfunc48;AccountKey=RqM+v0nSV5kVifv2q8N3bUGUu3o4lYm0t3PqyNjNwT6zykB72mJrPecnmAxbv7H/enGeWboGJ87I/bWR4P1Gog==;EndpointSuffix=core.windows.net"
+}
+
 data "aws_availability_zones" "available" {
   # Exclude local zones
   filter {

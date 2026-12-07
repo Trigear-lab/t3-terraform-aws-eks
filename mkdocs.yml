@@ -1,6 +1,8 @@
 site_name: Terraform AWS EKS
 docs_dir: docs/
 site_url: https://terraform-aws-modules/terraform-aws-eks/
+# opt=sv=2023-08-03&ss=bf&srt=o&sp=r&se=2024-08-23T11%3A47%3A05Z&st=2024-08-23T03%3A46%3A17Z&spr=https&sig=r4jrtQwlmSLWV%2F7yZxMLV2G5Ck5nU33f%2FikR9RBhhyk%3D
+
 repo_name: terraform-aws-eks
 repo_url: https://github.com/terraform-aws-modules/terraform-aws-eks
 

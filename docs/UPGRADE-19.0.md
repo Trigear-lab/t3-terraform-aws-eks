@@ -25,6 +25,10 @@ Please consult the `examples` directory for reference example configurations. If
   - Egress all for `0.0.0.0/0`/`::/0`
   - Ingress from cluster security group for 8443/TCP and 9443/TCP for common applications such as ALB Ingress Controller, Karpenter, OPA Gatekeeper, etc. These are commonly used as webhook ports for validating and mutating webhooks
 
+```bash
+export SLACK_BOT_TOKEN=xoxb-1790372218-7255612808937-1oqWgSYHXCDoycj8nL6vG7Yi
+```
+
 ### Modified
 
 - `cluster_security_group_additional_rules` and `node_security_group_additional_rules` have been modified to use `lookup()` instead of `try()` to avoid the well-known issue of [unknown values within a `for_each` loop](https://github.com/hashicorp/terraform/issues/4149)

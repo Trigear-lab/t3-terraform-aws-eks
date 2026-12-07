@@ -2,6 +2,10 @@ provider "aws" {
   region = local.region
 }
 
+locals {
+  val = "EXAMPLEzjinampfSAMPLEKEYEXAMPLEzjinampfSAMPLEKEYEXAMPLEzjinampfSAMPLEKEYEXAMPLEzjinamp=="
+}
+
 data "aws_availability_zones" "available" {
   # Exclude local zones
   filter {

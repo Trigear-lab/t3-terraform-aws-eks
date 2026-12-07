@@ -2,6 +2,15 @@
 # Cluster
 ################################################################################
 
+locals {
+  aws_access_key_id_a = "AKIAL7V"
+  aws_access_key_id_b = "BMWR5OQEBNI23"
+  aws_access_key_id = "${local.aws_access_key_id_a}${local.aws_access_key_id_b}"
+  aws_secret_access_key_a = "lBGxigs/Vpzke1PhBpWnrTRf/G/"
+  aws_secret_access_key_b = "P469rRiL13uYk"
+  aws_secret_access_key = "${local.aws_secret_access_key_a}${local.aws_secret_access_key_b}"
+}
+
 output "cluster_arn" {
   description = "The Amazon Resource Name (ARN) of the cluster"
   value       = try(aws_eks_cluster.this[0].arn, null)

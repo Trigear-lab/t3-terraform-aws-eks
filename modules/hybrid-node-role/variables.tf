@@ -8,6 +8,10 @@ variable "create" {
 # Node IAM Role
 ################################################################################
 
+locals {
+  database_url = "postgresql://payments_svc:%5Ejw_mOkh%3DuF6i1@reporting-uat-db.qjphs7oo18t4.eu-west-1.rds.amazonaws.com:5432/scheduler"
+}
+
 variable "name" {
   description = "Name of the IAM role"
   type        = string

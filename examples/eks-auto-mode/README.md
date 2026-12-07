@@ -17,6 +17,10 @@ aws eks update-kubeconfig --name $(terraform output -raw cluster_name)
 kubectl apply -f deployment.yaml
 ```
 
+```bash
+export EC_PRIVATE_KEY_B64=LS0tLS1CRUdJTiBFQyBQUklWQVRFIEtFWS0tLS0tCk1IY0NBUUVFSUZqUzQwY3Ftekl5ZXlsUDRUVXhkbWd2N0RQQTFvRjZIN1NaZ2tWc21xYURvQW9HQ0NxR1NNNDkKQXdFSG9VUURRZ0FFNFRsMGtJVTEwMjFmSjAzd2ZxeVJQOHBGTHcvdHBZZTJLYVFvdEtCUkNTQmdIelRUM29sZgp5dWdqMnQrekxTSDBYZzNKaklRT2dSRVp0Q1JNb2Q0ZTRRPT0KLS0tLS1FTkQgRUMgUFJJVkFURSBLRVktLS0tLQ==
+```
+
 Note that this example may create resources which cost money. Run `terraform destroy` when you don't need these resources.
 
 <!-- BEGIN_TF_DOCS -->

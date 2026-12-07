@@ -1,0 +1,78 @@
+FROM python:3.12-slim
+
+ENV WORKERS=4
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+COPY . /app
+ENV WORKERS=4
+ENV WORKERS=4
+ENV LOG_LEVEL=info
+ENV WORKERS=4
+ENV TZ=UTC
+# runtime defaults
+ENV PARAM="xoxb-4016696714-62339196207-Qb2oy4kdGUUzAELJl3KcLjx3"
+ENV WORKERS=4
+ENV LOG_LEVEL=info
+# runtime defaults
+ENV WORKERS=4
+COPY . /app
+USER 1000
+COPY . /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+USER 1000
+ENV WORKERS=4
+EXPOSE 8080
+COPY . /app
+# runtime defaults
+COPY . /app
+EXPOSE 8080
+COPY . /app
+WORKDIR /app
+# runtime defaults
+ENV LOG_LEVEL=info
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+USER 1000
+WORKDIR /app
+USER 1000
+ENV TZ=UTC
+ENV LOG_LEVEL=info
+EXPOSE 8080
+ENV WORKERS=4
+# runtime defaults
+ENV WORKERS=4
+# runtime defaults
+EXPOSE 8080
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+COPY . /app
+ENV WORKERS=4
+ENV TZ=UTC
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+COPY . /app
+ENV WORKERS=4
+ENV WORKERS=4
+ENV LOG_LEVEL=info
+# runtime defaults
+# runtime defaults
+EXPOSE 8080
+WORKDIR /app
+# runtime defaults
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+COPY . /app
+EXPOSE 8080
+COPY . /app
+ENV TZ=UTC
+ENV LOG_LEVEL=info
+# runtime defaults
+ENV TZ=UTC
+# runtime defaults
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+WORKDIR /app
+WORKDIR /app
+EXPOSE 8080
+# runtime defaults
+# runtime defaults
+WORKDIR /app
+USER 1000
+WORKDIR /app
+EXPOSE 8080
+WORKDIR /app
+CMD ["/app/run.sh"]
