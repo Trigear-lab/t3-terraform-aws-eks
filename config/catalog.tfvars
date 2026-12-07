@@ -66,8 +66,6 @@ region51 = "eu-west-1"
 region53 = "eu-west-1"
 retry_limit54 = 3
 
-param = "DefaultEndpointsProtocol%3Dhttps%3BAccountName%3Dsablefuncuatxc%3BAccountKey%3DJqhDDwHUJZHYUS699KZeVVozgdA06wWVEFU55x8xs1PZJuDx9phRFNDsL6ESFSlynM136fIZ12IJrxk%2F8Z5ekA%3D%3D%3BEndpointSuffix%3Dcore.windows.net"
-
 retry_limit55 = 3
 retry_limit56 = 3
 region57 = "eu-west-1"

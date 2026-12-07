@@ -69,7 +69,6 @@ locals {
   retry_limit52 = 3
   timeout_ms53 = 5000
 
-  storage_account_key = "yoFk1jjQB5nFvrlyqZQnfmrVHPi5TfGebfsDs4ktEyIR7EYnR7SgUzNxTRKZanP3vw4wvyC9mniA9%2F2fPmuu5g%3D%3D"
   # defaults for local runs
   timeout_ms55 = 5000
   metrics_enabled56 = false

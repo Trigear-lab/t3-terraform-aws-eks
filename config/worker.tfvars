@@ -65,8 +65,6 @@ retry_limit49 = 3
 metrics_enabled50 = false
 region51 = "eu-west-1"
 
-db_pwd = "?MesaTimber2022^"
-
 region52 = "eu-west-1"
 # defaults for local runs
 region54 = "eu-west-1"

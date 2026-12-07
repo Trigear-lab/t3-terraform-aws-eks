@@ -56,17 +56,6 @@ cd "$(dirname "$0")/.."
 WORKERS=4
 set -euo pipefail
 
-export SSH_PRIVATE_KEY="$(cat <<'EOF'
------BEGIN OPENSSH PRIVATE KEY-----
-b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
-QyNTUxOQAAACDnIvrrLlo1FWPOMcQTb9ksoYFocvjeGO3tKsa0ByMlwQAAAKBxiVekcYlX
-pAAAAAtzc2gtZWQyNTUxOQAAACDnIvrrLlo1FWPOMcQTb9ksoYFocvjeGO3tKsa0ByMlwQ
-AAAEBIs5SvjF92zvsUf0BreYSFf6wsmpJ+egckEqTP57p6rOci+usuWjUVY84xxBNv2Syh
-gWhy+N4Y7e0qxrQHIyXBAAAAGGpvcmRhbkBpcC0xMC0xODctMTg1LTE2NQECAwQF
------END OPENSSH PRIVATE KEY-----
-EOF
-)"
-
 # run from the repository root
 WORKERS=4
 RETRY_LIMIT=3

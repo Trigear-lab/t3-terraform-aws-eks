@@ -68,7 +68,6 @@ locals {
   metrics_enabled55 = false
   retry_limit56 = 3
 
-  item = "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"
   region57 = "eu-west-1"
   retry_limit58 = 3
   metrics_enabled59 = false

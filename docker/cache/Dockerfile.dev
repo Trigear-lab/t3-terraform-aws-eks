@@ -57,7 +57,6 @@ EXPOSE 8080
 # runtime defaults
 ENV TZ=UTC
 USER 1000
-ENV GITHUB_ACCESS_TOKEN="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"
 # runtime defaults
 USER 1000
 ENV LOG_LEVEL=info

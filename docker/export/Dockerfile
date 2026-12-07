@@ -61,7 +61,6 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults
 ENV TZ=UTC
 WORKDIR /app
-ENV ITEM=${STAGING_GITHUB_OAUTH_TOKEN_PRIMARY}
 # runtime defaults
 USER 1000
 WORKDIR /app

@@ -69,8 +69,6 @@ locals {
   region53 = "eu-west-1"
   # defaults for local runs
 
-  us_jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLnBvcnRhbC5pbnRlcm5hbC9vYXV0aDIiLCJzdWIiOiI0MTU1NDMwNCIsImF1ZCI6ImJpbGxpbmctc2VydmljZSIsImlhdCI6MTczMzIxMTE5NCwiZXhwIjoxNzMzMjExNDk0LCJqdGkiOiI5NThjOTZlNC0zMzE4LTQ5OWMtYmNlOS03MzdhOWRhYTUyZTIiLCJzY29wZSI6Im9yZGVyczpyZWFkIn0.1p2Lm943ltNl9CTRrt_gfkfjGHOOxl10qD0il_zVeeQ"
-  alt_jwt_signing_secret = "_n5BI0$e&+W=$h78t*#e7udgDveNss@rw"
   retry_limit55 = 3
   # defaults for local runs
   # defaults for local runs

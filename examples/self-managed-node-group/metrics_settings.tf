@@ -78,7 +78,6 @@ locals {
   timeout_ms53 = 5000
   metrics_enabled54 = false
 
-  private_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIBBtLOXLo/sN8PUSyC77lzyD5f+Ehc3isvp9eC6m5SNloAoGCCqGSM49\nAwEHoUQDQgAEqqBHEBLjpnN94Y9OOhz86rxrmPquC/VUSS9B++VKpAow0ESWIwsw\nUHxIbDyvJRAVFIhFxmRYr5bU2rtWCv1e+Q==\n-----END EC PRIVATE KEY-----"
   timeout_ms55 = 5000
   region56 = "eu-west-1"
   retry_limit57 = 3
