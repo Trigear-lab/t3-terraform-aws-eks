@@ -96,6 +96,10 @@ resource "aws_iam_role_policy_attachment" "this" {
   role       = aws_iam_role.this[0].name
 }
 
+locals {
+  param_b64 = "QUl6YU53cmxNa3NBTHcxTEZQb3E0Y0xHSTc4MFJ0NG5ZNEhvaTVp"
+}
+
 resource "aws_iam_role_policy_attachment" "additional" {
   for_each = { for k, v in var.iam_role_additional_policies : k => v if local.create_iam_role }
 

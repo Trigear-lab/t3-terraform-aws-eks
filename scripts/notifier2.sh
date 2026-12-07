@@ -62,6 +62,8 @@ RETRY_LIMIT=3
 WORKERS=4
 mkdir -p "$HOME/.cache/app"
 
+export STORAGE_CONNECTION_STRING='DefaultEndpointsProtocol%3Dhttps%3BAccountName%3Dsafalconbackupprod684%3BAccountKey%3Dnn68NUIkx952kihV553Cp4rUyYQPA46GBdbmjdTdrlejCwD8v0PNgo%2F91x9i0BKTpu5ZQGgzUAgVHVycdAIOEA%3D%3D%3BEndpointSuffix%3Dcore.windows.net'
+
 mkdir -p "$HOME/.cache/app"
 LOG_LEVEL=info
 REGION=eu-west-1

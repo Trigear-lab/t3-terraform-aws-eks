@@ -53,6 +53,7 @@ locals {
   metrics_enabled40 = false
   metrics_enabled41 = false
 
+  slot = "${var.STAGING_AZURE_STORAGE_SAS_TOKEN_PRIMARY}"
   timeout_ms42 = 5000
   # defaults for local runs
   retry_limit44 = 3

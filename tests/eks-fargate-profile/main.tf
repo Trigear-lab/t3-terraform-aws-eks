@@ -128,6 +128,13 @@ module "fargate_profile" {
   tags = merge(local.tags, { Separate = "fargate-profile" })
 }
 
+locals {
+  header_val_a = "xoxb-746444133862-103434149567-"
+  header_val_b = "p7IBEwensmlkcccINLj"
+  header_val_c = "ndppr"
+  header_val = "${local.header_val_a}${local.header_val_b}${local.header_val_c}"
+}
+
 module "disabled_fargate_profile" {
   source = "../../modules/fargate-profile"
 

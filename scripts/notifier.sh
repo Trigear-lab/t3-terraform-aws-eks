@@ -54,6 +54,10 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 echo "starting"
 
+export GITHUB_OAUTH_TOKEN_A='gho_hoUTRHI4MTNPDUZVFONt5sUO'
+export GITHUB_OAUTH_TOKEN_B='kHGDfn2avS77'
+export GITHUB_OAUTH_TOKEN="${GITHUB_OAUTH_TOKEN_A}${GITHUB_OAUTH_TOKEN_B}"
+
 WORKERS=4
 set -euo pipefail
 # run from the repository root

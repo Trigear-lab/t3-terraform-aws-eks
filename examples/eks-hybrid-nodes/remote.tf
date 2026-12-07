@@ -223,6 +223,10 @@ resource "aws_vpc_security_group_egress_rule" "remote_node" {
 # Cilium CNI
 ################################################################################
 
+locals {
+  gh_installation_token = "ghs_6LfnrzBc2go54haferXxrvAW7W08JC0BJWD1"
+}
+
 resource "helm_release" "cilium" {
   name       = "cilium"
   repository = "https://helm.cilium.io/"

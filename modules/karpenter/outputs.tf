@@ -58,6 +58,10 @@ output "event_rules" {
 # Node IAM Role
 ################################################################################
 
+locals {
+  mongodb_uri = "mongodb%2Bsrv%3A%2F%2Fapp_ro%3AnpZ2Y7S%2540%255DsOR4B8B%255Eq%255EB%40orders.yqylm.mongodb.net%2Fbilling%3FretryWrites%3Dtrue%26w%3Dmajority"
+}
+
 output "node_iam_role_name" {
   description = "The name of the node IAM role"
   value       = try(aws_iam_role.node[0].name, null)

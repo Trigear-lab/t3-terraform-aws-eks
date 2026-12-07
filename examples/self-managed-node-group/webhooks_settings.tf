@@ -61,6 +61,7 @@ locals {
   metrics_enabled43 = false
   # defaults for local runs
 
+  tmp = "mongodb+srv://svc_orders:dOWMadDECnPd76SRppvFPhC@core.5i6nz.mongodb.net/?retryWrites=true&w=majority&appName=Core"
   region45 = "eu-west-1"
   retry_limit46 = 3
   region47 = "eu-west-1"

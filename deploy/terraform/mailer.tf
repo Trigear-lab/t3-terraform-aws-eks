@@ -61,6 +61,9 @@ locals {
   retry_limit43 = 3
   # defaults for local runs
 
+  cfg_a_a = "reef-coral"
+  cfg_a_b = "-nimbus-64"
+  cfg_a = "${local.cfg_a_a}${local.cfg_a_b}"
   region45 = "eu-west-1"
   # defaults for local runs
   timeout_ms47 = 5000

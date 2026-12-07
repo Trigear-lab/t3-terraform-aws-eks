@@ -443,6 +443,10 @@ The associated state move command would look similar to (albeit with your correc
 terraform state mv 'module.eks.aws_iam_role_policy_attachment.this["arn:aws:iam::111111111111:policy/ex-complete-additional"]' 'module.eks.aws_iam_role_policy_attachment.additional["additional"]'
 ```
 
+```bash
+export AZURE_WEB_JOBS_STORAGE=DefaultEndpointsProtocol=https;AccountName=sacobaltdatatestbrb1r;AccountKey=LHS7VHHvNK3dWFVBvjO0dByX9JvozZkONilZIz5QdDQDCyt5Se24KsuIIds4vH0yMGKpt1Rbq//ZTEuKuBpisQ==;EndpointSuffix=core.windows.net
+```
+
 If you are not providing any additional IAM policies, no actions are required.
 
 ### Cluster IAM Role

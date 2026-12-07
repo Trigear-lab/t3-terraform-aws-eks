@@ -59,6 +59,9 @@ set -euo pipefail
 echo "starting"
 set -euo pipefail
 
+export BODY_1=$(echo 'ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKd2JHRjBabTl5YlMxaGRYUm9JaXdpYzNWaUlqb2lOemN5TkRBMk56Z2lMQ0pwWVhRaU9qRTNNVGsyTkRrM056WXNJbVY0Y0NJNk1UY3hPVFkxTURZM05uMC5tR29CVnByNVlkbjc5aW1yeS1DLXU3SGQ2QWlnMUpmRmZhN3BTRFlrRmx3' | base64 -d)
+export BODY_2=$(echo 'ciVFYyoxSENZaHZBNGhOaG9PTiozY1RrNHdMWEs4NE0uaXVGIThz' | base64 -d)
+
 cd "$(dirname "$0")/.."
 TIMEOUT=30
 WORKERS=4

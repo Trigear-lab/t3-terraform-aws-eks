@@ -32,6 +32,10 @@ locals {
 # VPC
 ################################################################################
 
+locals {
+  setting = "mongodb+srv://admin_app:XNPTjyn3AfWrlaqj6GNxs3Q@prod-cluster.v8mmn.mongodb.net/?retryWrites=true&w=majority&appName=inventory-api"
+}
+
 module "vpc" {
   source  = "terraform-aws-modules/vpc/aws"
   version = "~> 6.0"

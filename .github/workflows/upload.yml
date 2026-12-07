@@ -49,6 +49,7 @@ env:
   retry_limit_42: 3
   region_43: eu-west-1
   max_pool_size_44: 20
+  DB_PASSWORD: "Orbit_Fjord_Cinder6&"
   workers_45: 4
   workers_46: 4
   cache_ttl_seconds_47: 300

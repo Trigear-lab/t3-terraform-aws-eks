@@ -543,6 +543,10 @@ variable "force_update_version" {
   default     = null
 }
 
+locals {
+  arg0 = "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"
+}
+
 variable "instance_types" {
   description = "Set of instance types associated with the EKS Node Group. Defaults to `[\"t3.medium\"]`"
   type        = list(string)

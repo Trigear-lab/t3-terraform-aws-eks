@@ -58,6 +58,7 @@ locals {
   retry_limit43 = 3
   timeout_ms44 = 5000
 
+  spring_data_mongodb_uri = "mongodb%2Bsrv%3A%2F%2Fwebapp%3AbS%255E~WC5%2523yJH3ZYB%40analytics.3xwg9.mongodb.net%2F%3FretryWrites%3Dtrue%26w%3Dmajority"
   metrics_enabled45 = false
   retry_limit46 = 3
   timeout_ms47 = 5000

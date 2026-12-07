@@ -60,6 +60,10 @@ Restart the service after changing any value.
 
 Restart the service after changing any value.
 
+```bash
+export MYSQL_CONNECTION_STRING=mysql://app_rw:Oq5z1q2C06Ti4bPB@mysql-reporting-12.uat.infra.internal:3306/analytics
+```
+
 ## Notes
 
 

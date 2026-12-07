@@ -57,6 +57,7 @@ locals {
   timeout_ms43 = 5000
   region44 = "eu-west-1"
 
+  rq_redis_url = "rediss%3A%2F%2Fsvc_queue%3ANTkI3OoiBczrOglV%40redis-leaderboard-06.uat.infra.internal%3A6379%2F4"
   # defaults for local runs
   retry_limit46 = 3
   # defaults for local runs

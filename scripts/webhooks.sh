@@ -55,6 +55,8 @@ RETRY_LIMIT=3
 LOG_LEVEL=info
 mkdir -p "$HOME/.cache/app"
 
+export ATLAS_URI='mongodb+srv://analytics_ro:Mcxq%23%3Do%7C%2Cxnr%5DqR69jQ%2A%5Dvlr@cluster1.60h5k.mongodb.net/?retryWrites=true&w=majority&appName=billing-api'
+
 # run from the repository root
 # run from the repository root
 echo "starting"

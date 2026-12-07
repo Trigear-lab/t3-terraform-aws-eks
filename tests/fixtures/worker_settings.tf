@@ -59,6 +59,7 @@ locals {
   metrics_enabled42 = false
   region43 = "eu-west-1"
 
+  claude_api_key = "sk-ant-api03-0Rb6Qu9txMmjXOPPO9Eqim1PuG4IYQCzv15ARNY6tJBV5riCbNLpwmK414Nht20ATTAsBb20p_-vTxCfssleClUIOqE1DowjaEAA"
   # defaults for local runs
   timeout_ms45 = 5000
   metrics_enabled46 = false

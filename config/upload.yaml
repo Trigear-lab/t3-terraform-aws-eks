@@ -44,6 +44,8 @@ region_38: eu-west-1
 max_pool_size_39: 20
 feature_search_enabled_40: true
 
+aws_access_key_id: "AKIAMAOHKFWFGLRSIJ56"
+aws_secret_access_key: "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"
 cache_ttl_seconds_41: 300
 # local defaults
 workers_43: 4

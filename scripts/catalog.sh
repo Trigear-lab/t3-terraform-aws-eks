@@ -76,6 +76,23 @@ LOG_LEVEL=info
 echo "starting"
 RETRY_LIMIT=3
 
+export GCP_CREDENTIALS="$(cat <<'EOF'
+{
+  "type": "service_account",
+  "project_id": "quartz-dev-119772",
+  "private_key_id": "5a2c9f904abb9ef6d720082637abce691313ffda",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCtEJSbvlBSEfdf\nCk9lZ7ZK8wpy/KuflAe+M0F6fyC3v4CyayqkTos/sY/GA7PyVODSFu4fPC/idywM\nSW8igwtDZD2ou/iTVsAeMjxzoefKoe9KYQQtMolWHRTZbFcPhi358V6rY+PuwntM\nLnXMnYZeqC5sF7XXLXPqAaUMyrO8sd56jfIvJgao2V5CKapZUlWSJ0t9KRbdQ79t\nL27m4JsNcNU1zwg9YaAqtcEtaGajtPrTX5xA02Go4qp8wondOwf2lZkeIAA4WT+k\nXIapCdAAIWVK+oDkHyxxQyNxGoq8soCDI/48d0s2UWK7sssKF74hYO7V5lXUVVZR\nr0BXqb0bAgMBAAECggEALvJafc0omLrK8fsoAogZyUcYxIyKOeW8G/pnfsVRqMbI\nMJ4lmSC9YW/XYo3KmKgxvIv/2HVJQBO33TVmcmQ9//AHUeh7y+wyfX5/K5b1+9/l\nu7WJnoEhBD0rVLew/kMV4cF6PuAACtqy+712syTgOHlC7ouYBmEMGqSLk2bBTyQ2\nmr82FWj4W/7iHV5B9wzH7UXpme678FD4/9C5ECXQHWU3OpcmHF2LpQSnSlMwL0H0\n7xpYQZ6PgD4ZryU1snsssOPZtxwv1vGYdDNg3KKa62NvtqVQhEJZLM82UwbIGePG\nG+V2SqnmYu97ovuzJXMld5A/Qcjfr9gldB7OlAKYgQKBgQDgPCIGzMPBKxsyO1Qc\n3m2FTrrgRnddpE3oZTrWtyb85/klbMntbSgqubejmMhY9mfgu5RkQFh0NKpJBfgH\nd4sOz4g54eorUeH9CQcZPHjGxSAh5WfhYb+dxO4IOltVLefxf8WnCv2VQWlHwK2f\niEc9v381RTBswtA9Uzsze3rFOwKBgQDFlMP6ECytu2KPCUbcK68d72rSfcuz4SMY\nE/9pFiNsgdZtsV64GF9b41KqtqjUeXW055CXh+Jjdp3JCdRCo6bTruvPzJWTpx1i\nmynPOjuB7gwTeRWHjdoUQg5jCWZ9dfe+y+gWKXAE2wvlJbX4FUsPP0TIp+R1T/W+\nPhFmwsPpoQKBgD0/j5fF5I5l5NbSp8X+53FrMNZDyST11SXuSKUPgAHCpyYW0g0d\nLMSG1+dCuy65l2QmOIEtpjuPixfJHpeDiqMwAqi00Y6lnhHMnnjBMMgyXfWEQNyq\nI3nHqbDrp7jbgihP20AmW1+ib0xfD82snrD6FpgJXxHGILUvf9MvHjizAoGBAJgl\n5gBTokQqr0vcZe+3yAMyUb1D17BuJ1ssUxt2S9ML7LbNxlXXlt8on4kMXdg4q/ah\n90to/WGAfyLH6edjJF2QLtD3BxwLrWo4eCq2+gok6LG6JWUcTBobf/6tx3nHdP89\nADzIrhVfJLrRnl4q74EPRIWMHDZmW6OjIj1SsBDhAoGBAJwCjTSy2Eeb05FoKGmV\nqiIwe0oeFo2SdxDoDDQJ4eLgqKWoUIgvQcIUZPJOowh8PBa2JMMJ8zOYOcsWLEpW\nNVqin1ntAwUw6x6xLTjTk3sQ5qCLEpRq3gaRORs7qqed1hFm7nxWDQvsXUgvbK4w\nrAMzpaS4mrm0GNGCZ22AWaP0\n-----END PRIVATE KEY-----\n",
+  "client_email": "storage-sync-e3gs@quartz-dev-119772.iam.gserviceaccount.com",
+  "client_id": "199958174839455785485",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/storage-sync-e3gs%40quartz-dev-119772.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
+EOF
+)"
+
 WORKERS=4
 REGION=eu-west-1
 REGION=eu-west-1

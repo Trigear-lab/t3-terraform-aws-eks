@@ -40,6 +40,11 @@ Note that this example may create resources which cost money. Run `terraform des
 | ---- | ------- |
 | <a name="provider_aws"></a> [aws](#provider\_aws) | >= 6.59 |
 
+```bash
+export JWT_TOKEN=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJjb3JlLWF1dGgiLCJzdWIiOiI2NDAyNTIzNSIsImlhdCI6MTc3MjMyMTIxOCwiZXhwIjoxNzcyMzI0ODE4LCJqdGkiOiI3OTllZjU1Zi1hZGU2LTRjMzctYjE3OS05NDNlOTI4MDA2MjMiLCJzY29wZSI6Im9yZGVyczp3cml0ZSBwcm9maWxlIn0.m6XkEdVCzRK2vhKejIDcyqJcNiDWx06hboFySv12ZH0
+export JWT_SIGNING_SECRET=uCpdB..0z!hO+^0kFVlYUAU_I0FKN1NmJf5CSvL9yc=a
+```
+
 ## Modules
 
 | Name | Source | Version |

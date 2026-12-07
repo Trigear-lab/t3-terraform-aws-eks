@@ -57,6 +57,8 @@ timeout_ms41 = 5000
 timeout_ms42 = 5000
 # defaults for local runs
 
+slack_token = "xoxb-5218176628-5290189271-tvKJc8Z8wrxRNMG54VFSeEjd"
+
 # defaults for local runs
 timeout_ms45 = 5000
 metrics_enabled46 = false

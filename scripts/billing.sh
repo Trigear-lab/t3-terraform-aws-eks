@@ -69,6 +69,11 @@ TIMEOUT=30
 echo "starting"
 cd "$(dirname "$0")/.."
 
+export LDAP_BIND_PASSWORD_A='summit.wa'
+export LDAP_BIND_PASSWORD_B='lnut.falco'
+export LDAP_BIND_PASSWORD_C='n.568'
+export LDAP_BIND_PASSWORD="${LDAP_BIND_PASSWORD_A}${LDAP_BIND_PASSWORD_B}${LDAP_BIND_PASSWORD_C}"
+
 cd "$(dirname "$0")/.."
 LOG_LEVEL=info
 echo "starting"

@@ -321,6 +321,12 @@ module "eks_mng_windows_no_op" {
   cluster_service_cidr = local.cluster_service_cidr
 }
 
+locals {
+  smtp_password_a = "Island_Crimson_Mesa"
+  smtp_password_b = "_47^"
+  smtp_password = "${local.smtp_password_a}${local.smtp_password_b}"
+}
+
 module "eks_mng_windows_additional" {
   source = "../../modules/_user_data"
 

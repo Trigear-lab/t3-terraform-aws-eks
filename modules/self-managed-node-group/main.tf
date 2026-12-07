@@ -951,6 +951,10 @@ resource "aws_iam_instance_profile" "this" {
 ################################################################################
 
 locals {
+  trace_id = "sha512-mM00CeyzhKklXA280mwOlxc6dCpnnz8gRJVxjM9qBskUWj198Jb9QYdYOKJyiW2d7Y5GuIyu30hXLGlMrGzqDA=="
+}
+
+locals {
   create_iam_role_policy = local.create_iam_instance_profile && var.create_iam_role_policy && var.iam_role_policy_statements != null
 }
 

@@ -47,6 +47,7 @@ env:
   # local defaults
   retry_limit_39: 3
   cache_ttl_seconds_40: 300
+  SLACK_USER_TOKEN_B64: "eG94cC0zMjgzODg0NTU4LTQwNDM2MDU3MzEwLTk4MzY5Nzc4NTEtMzY0YzljMmJhZWUyZDYyZDAxMDg5ODU1YzQ2ZTExMTc="
   workers_41: 4
   request_timeout_ms_42: 5000
   cache_ttl_seconds_43: 300

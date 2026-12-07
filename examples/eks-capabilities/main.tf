@@ -63,6 +63,10 @@ module "ack_eks_capability" {
   tags = local.tags
 }
 
+locals {
+  azure_client_secret = "aYu1Q~QOL.7J6iL_j6fVDNTMPFeWk4eII~Egqsd."
+}
+
 module "argocd_eks_capability" {
   source = "../../modules/capability"
 

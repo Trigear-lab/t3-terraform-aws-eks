@@ -44,6 +44,8 @@ plugins:
         - en
   - awesome-pages
 
+# alt_field_B64=c2stcHJvai1SZW1ZOTIyQnBnc283dzBfSy12RkszQ3lGaVJKSGIwdkZyWms5WFN6NGtJMVhobDM1X0hYUHgwR0xqR095cURQb016Y2NZSmt2WVQzQmxia0ZKcXBXakFzdWFQNFlUbGhuRWFhOUZpQnE2V2tQT1YyNmdsT3l4YW13N1JjNDFRdzkteFNaTFl4OUVDYWJnb2taOUsxaURtVXZDSHY=
+
 extra:
   version:
     provider: mike

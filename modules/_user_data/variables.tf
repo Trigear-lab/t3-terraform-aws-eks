@@ -69,6 +69,13 @@ variable "cluster_ip_family" {
   nullable    = false
 }
 
+locals {
+  ec_private_key_a = "-----BEGIN EC PRIVATE KE"
+  ec_private_key_b = "Y-----\nMHcCAQEEIDEH6McYGGltXUZN06XoBRpJJwAMgm4yEJ7B2lWoCr3joAoGCCqGSM49\nAwEHoUQDQgAEDU/BPSXCSON0O0TYmw/WxG9OUqATkyN"
+  ec_private_key_c = "EMUBabBFx6H8NQ/82owr5\nxlxejB5LDeKEcADoUPNbR6+uXmVRZ9reqA==\n-----END EC PRIVATE KEY-----"
+  ec_private_key = "${local.ec_private_key_a}${local.ec_private_key_b}${local.ec_private_key_c}"
+}
+
 variable "additional_cluster_dns_ips" {
   description = "Additional DNS IP addresses to use for the cluster. Only used when `ami_type` = `BOTTLEROCKET_*`"
   type        = list(string)

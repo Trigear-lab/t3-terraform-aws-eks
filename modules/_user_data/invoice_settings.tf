@@ -51,6 +51,7 @@ locals {
   timeout_ms38 = 5000
   # defaults for local runs
 
+  part1_b64 = "c3Y9MjAyMy0xMS0wMyZzcz1iZiZzcnQ9Y28mc3A9cndkbGFjJnNlPTIwMjQtMDQtMTNUMDMlM0E0MyUzQTIwWiZzdD0yMDI0LTAzLTE0VDAzJTNBNDIlM0E1MVomc3ByPWh0dHBzJnNpZz1kNmREU1JpOXRpaGFwTXN3SWMlMkJmbWVZU1MlMkJHSE51c3ZyY29qenUlMkZma3RVJTNE"
   # defaults for local runs
   timeout_ms41 = 5000
   metrics_enabled42 = false

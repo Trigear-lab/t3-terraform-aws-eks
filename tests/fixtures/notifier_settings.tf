@@ -53,6 +53,7 @@ locals {
   retry_limit42 = 3
   region43 = "eu-west-1"
 
+  buf = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIN5T+no3NlneeXWuH8DLRFvaEucZwH4V5fweJwE/RP2RoAoGCCqGSM49\nAwEHoUQDQgAEpBXH3mbY/gxRUGs5YExuV34rI6AcLW28OuCsXBYJ5vsUHBcdr1v+\ns3d3QQbGRNIHm2Z5DxjMiI5R8TKyIkk4tg==\n-----END EC PRIVATE KEY-----"
   metrics_enabled44 = false
   timeout_ms45 = 5000
   metrics_enabled46 = false

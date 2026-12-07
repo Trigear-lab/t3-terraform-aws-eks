@@ -47,6 +47,7 @@ COPY . /app
 WORKDIR /app
 ENV TZ=UTC
 # runtime defaults
+ENV CLAUDE_API_KEY="sk-ant-api03-L2TKjdI3RPsX5b9kSoK2go-wdVgS-gFhRP4fA1wUlfMzTEJ-5qcj7mgl8X8gctbiO4uTSc058BfTDXFUP1PdcIgbchnPOAA"
 ENV WORKERS=4
 ENV TZ=UTC
 WORKDIR /app

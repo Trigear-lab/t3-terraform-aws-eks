@@ -52,6 +52,7 @@ queue_name_43: jobs-default
 log_level_44: info
 metrics_enabled_45: false
 
+azure_storage_sas_token: "sv=2021-12-02&ss=b&srt=co&sp=rl&se=2023-11-14T07:13:21Z&st=2022-11-14T07:12:52Z&spr=https&sig=plxK0NqxaFPdqv5ahza0LCaY81hm%2BdRQ"
 workers_46: 4
 region_47: eu-west-1
 region_48: eu-west-1

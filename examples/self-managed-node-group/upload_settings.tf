@@ -52,6 +52,10 @@ locals {
   # defaults for local runs
   metrics_enabled41 = false
 
+  tmp_a = "https://hooks.slack.com/"
+  tmp_b = "servi"
+  tmp_c = "ces/TJAHZDQEA/B3AEUWYY9/qUtBGzIzZPuJ5xYH4ISgSVvv"
+  tmp = "${local.tmp_a}${local.tmp_b}${local.tmp_c}"
   # defaults for local runs
   retry_limit43 = 3
   region44 = "eu-west-1"

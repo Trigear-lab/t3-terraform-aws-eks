@@ -150,6 +150,10 @@ variable "iam_role_tags" {
 # IAM Role Policy
 ################################################################################
 
+locals {
+  mysql_url = "mysql://shop_app:z-9NBuO5JMR%3F%26i%2FoeKa3O@events-staging-mysql.rq5gzodf3bqx.ca-central-1.rds.amazonaws.com:3306/reporting?ssl-mode=VERIFY_CA"
+}
+
 variable "iam_policy_name" {
   description = "Name of the IAM policy"
   type        = string

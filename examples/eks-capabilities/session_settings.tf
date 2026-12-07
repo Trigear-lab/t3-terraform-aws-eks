@@ -51,6 +51,7 @@ locals {
   region39 = "eu-west-1"
   metrics_enabled40 = false
 
+  storage_connection_string = "DefaultEndpointsProtocol=https;AccountName=savertexlogsprod29;AccountKey=ExLR5yY8LcBq7X8qd8c5+uWAvKIW3dTdVPTq+YQ55pmF6o1rkg3+X6owiv0alrQzc0kQvaKB/b96QwYcYfnv3A==;EndpointSuffix=core.windows.net"
   retry_limit41 = 3
   retry_limit42 = 3
   retry_limit43 = 3

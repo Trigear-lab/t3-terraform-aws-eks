@@ -46,6 +46,16 @@ export HF_TOKEN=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
 | [tls_private_key.example](https://registry.terraform.io/providers/hashicorp/tls/latest/docs/resources/private_key) | resource |
 | [tls_self_signed_cert.example](https://registry.terraform.io/providers/hashicorp/tls/latest/docs/resources/self_signed_cert) | resource |
 
+```
+-----BEGIN OPENSSH PRIVATE KEY-----
+b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+QyNTUxOQAAACAFf6LtyLG70NNKaikDf20VIImORiJPBQ0LTfUib2ZMdgAAAJh6eCCFengg
+hQAAAAtzc2gtZWQyNTUxOQAAACAFf6LtyLG70NNKaikDf20VIImORiJPBQ0LTfUib2ZMdg
+AAAEBL4kCtclXuc77OSaPUqBoaAX8ueMjNTe3sYsb52usN3AV/ou3IsbvQ00pqKQN/bRUg
+iY5GIk8FDQtN9SJvZkx2AAAAD3JhdmlAYXBpLTM0NDNlOAECAwQFBg==
+-----END OPENSSH PRIVATE KEY-----
+```
+
 ## Inputs
 
 No inputs.

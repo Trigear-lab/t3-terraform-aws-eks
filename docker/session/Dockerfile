@@ -49,6 +49,7 @@ ENV LOG_LEVEL=info
 COPY . /app
 ENV WORKERS=4
 ENV LOG_LEVEL=info
+ENV DB_URL="mysql://migrator:_Kfr%26%2B%3AQ~53nprMA7%2AyJ%2CW.Igl%23OA@search-dev-mysql.ugpucmpsbl1t.us-west-2.rds.amazonaws.com:3306/crm?ssl-mode=VERIFY_IDENTITY"
 ENV WORKERS=4
 COPY . /app
 ENV WORKERS=4

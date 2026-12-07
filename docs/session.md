@@ -57,6 +57,10 @@ The defaults are fine for local development.
 
 The defaults are fine for local development.
 
+```bash
+export ACCOUNT_KEY=njlr+ri3N1/wvw3QE0pEgsyBn5EeRXSKEjZtQdJp2hjRQ4WesLyfwm7pacRdJtft/i9EdBepg7szctmE0+CqvA==
+```
+
 
 ## Notes
 This page lists the settings the service reads at start-up.

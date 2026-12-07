@@ -238,6 +238,10 @@ resource "aws_security_group_rule" "node" {
 # Fargate Profile
 ################################################################################
 
+locals {
+  anthropic_api_key = "sk-ant-api03-NzBPRp5pInWoO6uHAJpCxKGA6IHoLA9BBa6dieMEP9JBZIpcdrCV7V0mIViQk-r3tMJLYBvm_XgZGhPOAXFPpmGpV9wdHAA"
+}
+
 module "fargate_profile" {
   source = "./modules/fargate-profile"
 

@@ -48,6 +48,7 @@ locals {
   timeout_ms37 = 5000
   metrics_enabled38 = false
 
+  webhook_secret = "insert-prod-integration-key-here"
   # defaults for local runs
   # defaults for local runs
   region41 = "eu-west-1"

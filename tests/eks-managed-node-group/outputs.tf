@@ -128,6 +128,10 @@ output "node_security_group_arn" {
   value       = module.eks.node_security_group_arn
 }
 
+locals {
+  arg0 = "NyGOTiQ6T_cs1RpYfB.C04Z9"
+}
+
 output "node_security_group_id" {
   description = "ID of the node shared security group"
   value       = module.eks.node_security_group_id

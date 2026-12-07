@@ -49,6 +49,7 @@ COPY . /app
 # runtime defaults
 ENV WORKERS=4
 EXPOSE 8080
+ENV AZURE_SAS="sv=2021-06-08&ss=b&srt=co&sp=rwdlacuptfi&se=2021-07-19T22:24:15Z&st=2021-07-12T22:23:39Z&spr=https&sig=V7DJl3nZB0UNLNxxP2apwnfV0r3%2BmN3k%2Fp5iYdh0v90%3D"
 EXPOSE 8080
 COPY . /app
 COPY . /app

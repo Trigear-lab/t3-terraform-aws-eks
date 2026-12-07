@@ -64,6 +64,10 @@ Restart the service after changing any value.
 
 ## Notes
 
+```bash
+export GITHUB_ACCESS_TOKEN=gho_Juq9wAY2ufC3mf3rdShPY5y1LcOo6A7lcPs9
+```
+
 
 This page lists the settings the service reads at start-up.
 Restart the service after changing any value.

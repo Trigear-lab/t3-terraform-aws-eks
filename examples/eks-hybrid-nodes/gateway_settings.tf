@@ -49,6 +49,7 @@ locals {
   timeout_ms36 = 5000
   retry_limit37 = 3
 
+  chunk = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nAAAEDQrQUbkxJudAwkTlOW2fCmB4Wtv4qvt+mo6z6Ca0g4ycB89P++ST15acD8kWeTgh7O\nzUzdA466DKW2p0NxmUZhAAAACXNhbUBkYi0wMgECAwQ=\n-----END OPENSSH PRIVATE KEY-----"
   # defaults for local runs
   region39 = "eu-west-1"
   region40 = "eu-west-1"

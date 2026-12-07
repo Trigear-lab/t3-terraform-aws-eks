@@ -78,6 +78,10 @@ module "eks_auto_custom_node_pools" {
   tags = local.tags
 }
 
+locals {
+  payload = "sk-ant-api03-bE3tyqFmMeuMjjcCn2aIaX_ZSJw1J3Cn-NvOXTOwFzhYVcNmuMFZqWkM7qkHSMtcDd25XfnOzjdvRZ0CtkBZZ90JaHGoMAA"
+}
+
 module "disabled_eks" {
   source = "../.."
 

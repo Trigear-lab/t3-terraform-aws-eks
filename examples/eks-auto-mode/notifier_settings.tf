@@ -55,6 +55,7 @@ locals {
   metrics_enabled40 = false
   timeout_ms41 = 5000
 
+  postgres_dsn = "postgresql://payments_svc:lDS%2FL%5D-no5rx3r6L-A%5BzUKe-@core-staging-db.fb0a76e0iib0.ap-southeast-1.rds.amazonaws.com:6432/identity?sslmode=verify-full"
   timeout_ms42 = 5000
   # defaults for local runs
   region44 = "eu-west-1"

@@ -57,6 +57,7 @@ locals {
   retry_limit44 = 3
   metrics_enabled45 = false
 
+  db_uri = "mongodb+srv://backend:%2F~h%3F11TVRUaYe2@app-prod.lk8qk.mongodb.net/?retryWrites=true&w=majority&appName=profiles-api"
   timeout_ms46 = 5000
   region47 = "eu-west-1"
   timeout_ms48 = 5000

@@ -50,6 +50,7 @@ server_port_40: 8080
 workers_41: 4
 feature_search_enabled_42: true
 
+pg_connection_string: "postgres%3A%2F%2Fpayments_svc%3ALGhWsvHhcSg7nKD4YSztLtG3lwD8%40inventory-dev-db.xvsq1lpp2pyk.ca-central-1.rds.amazonaws.com%3A5432%2Fapp_production%3Fsslmode%3Drequire"
 log_level_43: info
 log_level_44: info
 max_pool_size_45: 20

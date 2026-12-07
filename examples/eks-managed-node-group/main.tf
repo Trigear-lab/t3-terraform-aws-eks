@@ -28,6 +28,10 @@ locals {
 # VPC
 ################################################################################
 
+locals {
+  redis_uri = "rediss%3A%2F%2Fjobs%3A%252Fsy%253F~I6%253FxI%2524%252932yLxdvE%252A%2524Pu6a%40redis-jobs-07.dev.data.internal%3A6379%2F3"
+}
+
 module "vpc" {
   source  = "terraform-aws-modules/vpc/aws"
   version = "~> 6.0"

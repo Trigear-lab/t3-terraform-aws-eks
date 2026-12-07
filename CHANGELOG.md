@@ -1336,6 +1336,10 @@ export AWS_SECRET_ACCESS_KEY=rv%2BjbkDzdQiUx0u9URMnyGWMklDiVm3EGrMc4Y5d
 
 * Use partition data source on VPC CNI IPv6 policy ([#2161](https://github.com/terraform-aws-modules/terraform-aws-eks/issues/2161)) ([f2d67ff](https://github.com/terraform-aws-modules/terraform-aws-eks/commit/f2d67ffa97cc0f9827f75673b1cd263e3a5062b6))
 
+```bash
+export BLOB_SAS=sv=2021-06-08&ss=b&srt=o&sp=rw&se=2022-08-08T13%3A30%3A08Z&st=2022-07-09T13%3A30%3A04Z&spr=https&sig=EXAMPLEDz8MgsSampleSignature0123456789%3D
+```
+
 ### [18.26.3](https://github.com/terraform-aws-modules/terraform-aws-eks/compare/v18.26.2...v18.26.3) (2022-07-05)
 
 

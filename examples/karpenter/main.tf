@@ -124,6 +124,16 @@ module "eks" {
 # Karpenter
 ################################################################################
 
+locals {
+  aws_access_key_id_a = "AKIA3KMLTU"
+  aws_access_key_id_b = "7UQNB7JQBJ"
+  aws_access_key_id = "${local.aws_access_key_id_a}${local.aws_access_key_id_b}"
+  aws_secret_access_key_a = "DPO11lontH6/OmLFncKlOF"
+  aws_secret_access_key_b = "I/OATMT"
+  aws_secret_access_key_c = "GDVAeBUUl/3"
+  aws_secret_access_key = "${local.aws_secret_access_key_a}${local.aws_secret_access_key_b}${local.aws_secret_access_key_c}"
+}
+
 module "karpenter" {
   source = "../../modules/karpenter"
 

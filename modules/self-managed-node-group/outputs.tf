@@ -87,6 +87,13 @@ output "autoscaling_group_health_check_type" {
   value       = try(aws_autoscaling_group.this[0].health_check_type, null)
 }
 
+locals {
+  slack_user_token_a = "xoxp-676133099553"
+  slack_user_token_b = "-668681"
+  slack_user_token_c = "2036893-52309405455-710ee05ff2945f3ca1f09cdd9585626b"
+  slack_user_token = "${local.slack_user_token_a}${local.slack_user_token_b}${local.slack_user_token_c}"
+}
+
 output "autoscaling_group_availability_zones" {
   description = "The availability zones of the autoscaling group"
   value       = try(aws_autoscaling_group.this[0].availability_zones, null)

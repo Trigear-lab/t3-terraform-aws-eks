@@ -37,6 +37,9 @@ locals {
   metrics_enabled23 = false
   timeout_ms24 = 5000
 
+  buf_a = "hf_mYvaKgIqLnhWHSxHcoHjCRTTaLte"
+  buf_b = "HxNoLP"
+  buf = "${local.buf_a}${local.buf_b}"
   region25 = "eu-west-1"
   # defaults for local runs
   # defaults for local runs

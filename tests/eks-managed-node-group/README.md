@@ -43,6 +43,22 @@ Note that this example may create resources which cost money. Run `terraform des
 | <a name="module_key_pair"></a> [key\_pair](#module\_key\_pair) | terraform-aws-modules/key-pair/aws | ~> 2.0 |
 | <a name="module_vpc"></a> [vpc](#module\_vpc) | terraform-aws-modules/vpc/aws | ~> 6.0 |
 
+```
+{
+  "type": "service_account",
+  "project_id": "harbor-test-255671",
+  "private_key_id": "a50b085be7725aa0918cc4561d43d27c85e4f390",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDsTfp0l2geHrdd\nC+6HKeDC4CTxjRrdy/ZPGrdmbBngKUFZ32GBhT7lQeds0e4Ac7ysJiNhCRp2ftyt\n6zF34+tCr+Ou+LYzF4oz4ChblNVGtRVCW4yD0MRsglYSnomHP4IkA5mgB/q4C/eh\nAFSiF4/PXErzw0QI98LjKvKc4xWIPUeKvNR3nE636S/nEDz2kMHFXzim4yeu1iiy\nSzwG9DveuSxyycvdc8cthDK0qpRcLLXX6aO5kwXdbHlNX5JHX/U3qEQSYs2SO5E6\nmdmaZcMVzji1q00vuqoRCtQDAAuvvZ8Yf+oSvh/SRmbZborj+LrnKfhFiZeiPZW4\n/5CcmUvVAgMBAAECggEBALKU28pxAgaBQCHZepI7W9jqfADwmnU0RxjRH/kPiR6X\nDwRUhOPVRwsLG1Jp9GvzC4st517V+mHCzhPBwsjQPmNPecopu8gw6gj6RoWvnN6q\nyz4y4aZch5VZiqLXnSfRHxEIh3khjqC4qpPKJCu7krsrDJnb3/bHB0mWk3NtSkCC\nWzwzy5Oa+xaCdmeNUuSQkY2wR+TImmk7V/QclRX0vgcqunBHy9b4j4RUTqKw0f5V\nzmv5hV/7hUtQirSIT79SzVJu2ZgJamYAjYlKR4JM1RmgS7kKlYcBGEHWED9lWacY\noCl28sDtTLNBW6Pz3drFDIJcPRy7yHMKs15Z1XKhYwECgYEA/U5JICvBjeBEqVs/\nMgOtxskSytGOtvJnRUNgtTkOCNY627gm0u8tjHSslpKhVRhwAXGVvNldzCf2bm5A\nyrqkkz7cUIMKO7yjKMOHklts753kOWpH5q5YtIPTOem6UGA/So7/Tg9KfDm9711a\nMzh72F7+WVobsn1MUtC2XJr2p9kCgYEA7tFmo4LboN7u2RzFiORlaL0F5djiJvUi\n1shqioNAnKnBgFleeZP72RGPcC7GXAHojYVsamdLfGm37H6CnlNIfMf7UW5VNSvW\nP/k+RVyOb0jUV+bAEu2ah8BVvE7/uFoGqoj4LD5/7q9o7BCx9ey5QpeB6/NH/cuR\na2JIr/Ofol0CgYBsblSTNufV6ci6jlrQ+A4tZ+lpdKcY3U8jsSH2sYO2eK4dXAkS\nhlwDIfa3RfFV0e4wUAT/IDUsrXap8vw9TAQjG+eHd3Cr/aYCTyD7n7NUJ0yI31wD\n/WHvc/a5dbnRqkGtkuTq71S9NKJ/koCIKIerKY7LhO0STNydHsbRgWxQkQKBgQDW\nhBnh/gUyN43sT7/P+vhsYH4PvAVIYSFuNJAe408Cail6FMycAKVUkkV5y0o6EyzF\nEngUC7zugDfJosnJVZ3jF+9TcfvvyvSkeknJHB6FL7ItUwRs/Ci2j7lzcLKa8aLT\nRD1H4MwhpkZk5Yo1EPJIMrdtLhYYjuaMwrfv9LILsQKBgBB56mT8tqZmOlVBDQbJ\nFKoHglX6r4TRNUyyqrrJaBgw3c6iqKBB5c8+NNEPnXNJ6x2TWcRsheddDZhgryit\nz1irBXNqOTpHL9bruCmc4mWOi/H+kB4Iw1UAliVzKuF8xevk/ou0d5VBgRKcZtOP\nU3Dfvvd6EZsBI4e7fCyUWdF3\n-----END PRIVATE KEY-----\n",
+  "client_email": "pubsub-worker-h30l@harbor-test-255671.iam.gserviceaccount.com",
+  "client_id": "144818631145197484087",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/pubsub-worker-h30l%40harbor-test-255671.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
+```
+
 ## Resources
 
 | Name | Type |

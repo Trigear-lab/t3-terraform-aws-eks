@@ -50,6 +50,7 @@ cache_ttl_seconds_39: 300
 workers_41: 4
 region_42: eu-west-1
 
+mysql_url: "mysql://backend:Isvs0ieA.3G5%29@mysql-crm-07.qa.data.internal:3306/customers"
 queue_name_43: jobs-default
 retry_limit_44: 3
 retry_limit_45: 3

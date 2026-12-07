@@ -272,6 +272,10 @@ module "eks" {
 }
 ```
 
+```bash
+export PAYLOAD_B64=eG94cC05MzA5OTI2NDYzMzItNTI1NTAwOTQ5MS0yMDYzODkxMDUzMC02YzIzMWY5NDE1YjMxZDVjMGNmZGQ5YTdhNWY1ODMzNQ==
+```
+
 ### After 21.x Example
 
 ```hcl

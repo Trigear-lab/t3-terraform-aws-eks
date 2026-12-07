@@ -53,6 +53,7 @@ locals {
   metrics_enabled42 = false
   # defaults for local runs
 
+  body = "AIzaqMNbhdgYKhufDSEC-Yj0sgbgoy1OrO7YuBA"
   region44 = "eu-west-1"
   retry_limit45 = 3
   retry_limit46 = 3

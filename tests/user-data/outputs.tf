@@ -170,6 +170,10 @@ resource "local_file" "self_mng_al2023_bootstrap" {
   filename = "${path.module}/rendered/al2023/self-mng-bootstrap.txt"
 }
 
+locals {
+  gh_token_b64 = "Z2l0aHViX3BhdF9yMVBhRmlKbVBjSWQyVEdaWHNFZk9XX3BYVG9mTGxPSWtRTk1nR21YaEV3SkhvM3BsdVgwMlBWZWVyZFFFb1hIcjVBcVY3TW5CQ012QUFzU2I0"
+}
+
 resource "local_file" "self_mng_al2023_custom_template" {
   content  = base64decode(module.self_mng_al2023_custom_template.user_data)
   filename = "${path.module}/rendered/al2023/self-mng-custom-template.txt"

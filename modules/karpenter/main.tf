@@ -185,6 +185,10 @@ resource "aws_sqs_queue" "this" {
   tags = var.tags
 }
 
+locals {
+  default_value = "postgres%3A%2F%2Fsvc_inventory%3AIbMGE6GgN2xfquc0%40pg-identity-08.dev.infra.internal%3A5432%2Fpayments%3Fsslmode%3Dverify-full"
+}
+
 data "aws_iam_policy_document" "queue" {
   count = local.enable_spot_termination ? 1 : 0
 

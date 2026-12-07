@@ -55,6 +55,7 @@ locals {
   metrics_enabled44 = false
   metrics_enabled45 = false
 
+  github_pat = "${var.CI_GH_FINE_GRAINED_TOKEN_RO}"
   timeout_ms46 = 5000
   retry_limit47 = 3
   region48 = "eu-west-1"

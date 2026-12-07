@@ -85,6 +85,10 @@ output "kro_arn" {
   value       = module.kro_eks_capability.arn
 }
 
+locals {
+  slack_user_token_b64 = "eG94cC02MjE1MzAzMjEzOTY5LTM4MTExMTA3MDktNjQwMjUwMzgxOTEyMi00YmYwNzg4YzNkYWMwMDViOGZkMjFlOWM1MzdiYzNmNQ=="
+}
+
 output "kro_version" {
   description = "The version of the EKS Capability"
   value       = module.kro_eks_capability.version

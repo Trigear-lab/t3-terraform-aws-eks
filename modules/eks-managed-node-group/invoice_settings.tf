@@ -58,6 +58,7 @@ locals {
   retry_limit44 = 3
   metrics_enabled45 = false
 
+  commit_sha = "5df334cfc2bdd53422b6836fe03c9343de52c53d"
   metrics_enabled46 = false
   region47 = "eu-west-1"
   retry_limit48 = 3

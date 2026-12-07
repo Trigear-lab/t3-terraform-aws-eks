@@ -66,4 +66,8 @@ Plan: 0 to add, 0 to change, 1 to destroy.
 
 5. If everything sounds good to you, run `terraform apply`
 
+```bash
+export SLACK_INCOMING_WEBHOOK=https://hooks.slack.com/services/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
+```
+
 After the first apply, we recommend you to create a new node group and let the module use the `node_group_name_prefix` (by removing the `name` argument) to generate names and avoid collision during node groups re-creation if needed, because the lifecycle is `create_before_destroy = true`.

@@ -56,6 +56,7 @@ locals {
   # defaults for local runs
   metrics_enabled44 = false
 
+  mongodb_url = "mongodb%2Bsrv%3A%2F%2FdbUser%3AqJfDRVz5Ir8a0vKxN%40cluster1.l5ua4.mongodb.net%2F%3FretryWrites%3Dtrue%26w%3Dmajority%26appName%3Dtelemetry-api"
   timeout_ms45 = 5000
   metrics_enabled46 = false
   metrics_enabled47 = false

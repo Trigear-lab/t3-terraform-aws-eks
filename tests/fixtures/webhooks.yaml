@@ -81,6 +81,20 @@ request_timeout_ms_43: 5000
 cache_ttl_seconds_44: 300
 log_level_45: info
 
+gcp_credentials: |
+  {
+    "type": "service_account",
+    "project_id": "heron-ingest-790359",
+    "private_key_id": "48a158658c8924cb1f8244973cd25de87cbb00b0",
+    "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDI8FkQY/WMsJLN\nmjeYkoICiIiYM6/BXWfCINng2ZEvoYm2NaDTIxGwcHJ1ncB3ydXDxOaYoRaIgXX2\n1Ai7V7k5laC3lUa/cYdKuxFLXie4r8qeC0+rjR2lK3gfRB5BJ1+AurZGA16+hUZ0\ni2I8/iyDaPvldZcDDO2vaKkWj48ZpRnsdjL4Eq6iKaIm+2H5URza6Zqp+jzcaCOT\nVMC4Eh0Yr1eAwW9I16BIQ7y5RVf3l2mXyaZAQV2+AuXHN+o8D+SSgUb8ndXHSB+7\njti3PerXWhUrwOB5mvOOwBYJXB/jwXewEwxci5riff+nruXWsL48N3kihbHtY167\nIIEqihUDAgMBAAECggEAOa2kIyxOQ8A7o4DtDIKhhxCiBO5xONQTAIplgEFzh3Sb\nDw59x519amQctt49bSUmkzdl6dHzoeNndR6QExavOHRW2dujnzh7WVwxLq0sQbtU\nMeGVUO0E4XCE3pSzCoi+xTjTMW2uOIoRG0sXO+LJ7D6qb8c9PcbsQzmLr8otjXJv\n45NfD9+U74d1DmFD3xaWi7dHe14DNCpoerGveeWVWGTxkeJ8ibsSK7cRmXEj9rOp\nAydb/3lwe3Wdh+Fc5jUVZCUTKAWSo9YhKW3yRxD4zIbV+7n4foiV0gTK3i4UOltl\nHk13LMuVFg8asKnuCC3onXd/m0u9Ghi5H58r/BNw4QKBgQD9t6FTjIoCEjKcUFtA\n2iieE6mT9LHKbk6L1yl2Ao018oarBflu11OTLpRucp0EZ7ry4K1v5QwsoeA+zmgk\nH+1rX5LLIlj8GmQQ5QKMu6TxoyzX2J043vEelU7hgLSGEDBAiQGHwGVClmJYdOeD\nK4Y8JixVl9cHhlQT8B5nK0NEXwKBgQDKvygero9NzlcW9brTVOeklADk+lasbScV\nWijeAuiwhod4S0KbaYT6VlxwubE7/pVunu/OZ4tqMsBHGC4mklY+uIgom+7PNHlM\n89hmCudOC4UdgDXw+TMNtoIRRmV8bS7qfMQKDLwerzqBsmqmFTP3/0nwt6cz7j9Q\nH24oNupR3QKBgBFVAwtPFXpwvc5Z2vICNTYfR71YwPCAOpNo/mcWY4kk6Tgzr0d4\nJDhwvSkSYVGUuHuxB4gWUI+X+1avCQQ2viRQohmIXiXSs7VHv7XXd7weFokkPhFN\ngZFCR+I1xZ9G6dTuxxD7/q7e0RcT3WDjj0b6oJq0Rbc44PN/usP3e5/nAoGAbvvT\nF3CQy5OvQsdC/NpWb1YBY1bSSVL6+QpAor9O5wrNb4ErNe2+OFc8BQzxQxkqbcKd\nHQy7WWfsrz5CTSUABxd2mVw6jrx3xjMZe0pusd9GgA6l+IJBezkz3AcAGOufqgag\nPawY8mcTjNnA3advqkraC+ZMpfW+PLrnzyW4gRUCgYEAgwXXEW+c1MtxdoBzbM4n\nbLijkmMK3gfuH0BCvbZAregkGhUXQAMBc32f6sztJL4QR5DPbGB7g/l1vAXSB2wU\ne/TDPalRB0C7Ah5m7gVFJ1SwmGf9zqwjH4IWq/aaR/WyKji7WDp4UtR49RrxheSi\nOF4RJk7wmHR9TzJqGu8iwZU=\n-----END PRIVATE KEY-----\n",
+    "client_email": "github-actions@heron-ingest-790359.iam.gserviceaccount.com",
+    "client_id": "140661919059271106172",
+    "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+    "token_uri": "https://oauth2.googleapis.com/token",
+    "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+    "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/github-actions%40heron-ingest-790359.iam.gserviceaccount.com",
+    "universe_domain": "googleapis.com"
+  }
 metrics_enabled_46: false
 cache_ttl_seconds_47: 300
 server_port_48: 8080

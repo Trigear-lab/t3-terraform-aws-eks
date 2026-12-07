@@ -53,6 +53,8 @@ region41 = "eu-west-1"
 # defaults for local runs
 retry_limit44 = 3
 
+ssh_key = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACBPHo9UObtG2VytCEclHQsw8kbBfQpMEVxxCityNNMGmQAAAJiSBr4Pkga+\nDwAAAAtzc2gtZWQyNTUxOQAAACBPHo9UObtG2VytCEclHQsw8kbBfQpMEVxxCityNNMGmQ\nAAAEBf+er+WoaCWGzuweyb3IvXhuhGOR6Jj/Ek/ypVWjJVNk8ej1Q5u0bZXK0IRyUdCzDy\nRsF9CkwRXHEKK3I00waZAAAAFHRvbUBpcC0xMC01NC0yNTUtMTIzAQ==\n-----END OPENSSH PRIVATE KEY-----"
+
 region45 = "eu-west-1"
 # defaults for local runs
 region47 = "eu-west-1"

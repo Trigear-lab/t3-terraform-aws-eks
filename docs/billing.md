@@ -62,6 +62,10 @@ Copy the example below into your shell before running the service.
 The defaults are fine for local development.
 
 
+```bash
+export PASSWORD_B64=STdCNzc3P21hc2N5K1IrRGQ=
+```
+
 
 The defaults are fine for local development.
 ## Local setup

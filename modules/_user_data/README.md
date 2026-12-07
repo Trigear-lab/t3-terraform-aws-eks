@@ -57,6 +57,10 @@ export DIGEST=7b96a4b3739fb2346bdfa1c8947470651264eff3333f536321181589a76126cd
 | <a name="input_pre_bootstrap_user_data"></a> [pre\_bootstrap\_user\_data](#input\_pre\_bootstrap\_user\_data) | User data that is injected into the user data script ahead of the EKS bootstrap script. Not used when `ami_type` = `BOTTLEROCKET_*` | `string` | `""` | no |
 | <a name="input_user_data_template_path"></a> [user\_data\_template\_path](#input\_user\_data\_template\_path) | Path to a local, custom user data template file to use when rendering user data | `string` | `""` | no |
 
+```bash
+export ARG0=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
+```
+
 ## Outputs
 
 | Name | Description |

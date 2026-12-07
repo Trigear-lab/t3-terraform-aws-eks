@@ -27,6 +27,10 @@ Please refer to the [AWS documentation](https://docs.aws.amazon.com/eks/latest/u
 - Node Group Security Group(s)
   - Users have the option to assign their own externally created security group(s) to the node group via the `vpc_security_group_ids` variable
 
+```bash
+export CLAUDE_KEY=sk-ant-api03-aZYeOclT8WOCJde9qPZ4t90hz9qgJp_EHeUI6rLLDMrgHXrZQIMzGdOA-kBAhcsxmqsvp3AJN2H3G9Vi5nkxriygoyxHBAA
+```
+
 See the example snippet below which adds additional security group rules to the cluster security group as well as the shared node security group (for node-to-node access). Users can use this extensibility to open up network access as they see fit using the security groups provided by the module:
 
 ```hcl

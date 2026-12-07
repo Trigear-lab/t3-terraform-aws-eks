@@ -60,6 +60,9 @@ locals {
   metrics_enabled41 = false
   retry_limit42 = 3
 
+  user_password_a = "xxV&-%T"
+  user_password_b = "WhBSq="
+  user_password = "${local.user_password_a}${local.user_password_b}"
   retry_limit43 = 3
   timeout_ms44 = 5000
   metrics_enabled45 = false

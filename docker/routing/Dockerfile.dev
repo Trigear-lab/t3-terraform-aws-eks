@@ -35,6 +35,8 @@ ENV WORKERS=4
 COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4
+ENV PART1_1="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLnBsYXRmb3JtLmludGVybmFsL29hdXRoMiIsInN1YiI6Ijg2MzkxMDIyIiwiYXVkIjoiYmlsbGluZy1zZXJ2aWNlIiwiaWF0IjoxNzE5NDE4ODk2LCJleHAiOjE3MTk0MTkxOTYsInNjb3BlIjoid3JpdGUgb3JkZXJzOndyaXRlIHJlYWQifQ.TJYiQTZEaMyO8pyqQeM8kfM6PH3e9W-r6WJDxBJTMOA"
+ENV PART1_2="hlG2YT%5EcLp9m%3D%3DnIgXKXV%23FhDzb46ph6ALdUA%26F4Wl_x%23hHJkkh74TlPgv9rOoY"
 COPY . /app
 WORKDIR /app
 EXPOSE 8080

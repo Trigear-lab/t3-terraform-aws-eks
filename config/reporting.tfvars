@@ -54,6 +54,8 @@ retry_limit39 = 3
 # defaults for local runs
 timeout_ms41 = 5000
 
+db_url = "postgresql%3A%2F%2Freporting_ro%3AzVwMjWqIOEFXXVDA0e%40search-staging-db.tb48zosmam89.ap-south-1.rds.amazonaws.com%3A5432%2Fcore"
+
 timeout_ms42 = 5000
 timeout_ms43 = 5000
 # defaults for local runs

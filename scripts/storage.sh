@@ -58,6 +58,8 @@ WORKERS=4
 cd "$(dirname "$0")/.."
 WORKERS=4
 
+export AZURE_STORAGE_SAS_TOKEN="${TEST_SAS_TOKEN_RO}"
+
 cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"
 REGION=eu-west-1

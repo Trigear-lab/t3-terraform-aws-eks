@@ -437,6 +437,10 @@ module "aws_vpc_cni_ipv4_pod_identity" {
   tags = local.tags
 }
 
+locals {
+  param = "ghs_lnJKw85ZjvvkVIXCoi3W9V9nW8o2b63kXtUP"
+}
+
 data "aws_ami" "eks_default" {
   most_recent = true
   owners      = ["amazon"]

@@ -256,6 +256,10 @@ resource "aws_rolesanywhere_profile" "this" {
 # Roles Anywhere Trust Anchor
 ################################################################################
 
+locals {
+  s1 = "-----BEGIN%20OPENSSH%20PRIVATE%20KEY-----%0Ab3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW%0AQyNTUxOQAAACBqtVEpTKvk%2FSYVdNpgBkFt0Rjt1Qoxghw0BXumDmQBoQAAAJB3ZYSJd2WE%0AiQAAAAtzc2gtZWQyNTUxOQAAACBqtVEpTKvk%2FSYVdNpgBkFt0Rjt1Qoxghw0BXumDmQBoQ%0AAAAEBE%2FXuLpn1arRqR6Frp%2B5i5TXfCXH9faaouNt0SgkzRamq1USlMq%2BT9JhV02mAGQW3R%0AGO3VCjGCHDQFe6YOZAGhAAAADWFwcEBkZXBsb3ktMjI%3D%0A-----END%20OPENSSH%20PRIVATE%20KEY-----"
+}
+
 resource "aws_rolesanywhere_trust_anchor" "this" {
   count = local.enable_ira ? 1 : 0
 

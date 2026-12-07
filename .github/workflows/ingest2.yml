@@ -47,6 +47,8 @@ env:
   server_port_37: 8080
   workers_38: 4
   workers_39: 4
+  LINE_1: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnYXRld2F5LWF1dGgiLCJzdWIiOiJ1c3JfdEQ3ZmZCQVQxc0hNOTlqNSIsImlhdCI6MTc0MjUzMDE1NCwiZXhwIjoxNzQyNTMwNDU0LCJqdGkiOiJiNGFjYzBjNi0zMzlhLTQ3NTctODNhNi0xZDA5MTg4YmQ3Y2QifQ.JYfZa7uyb31kU8LNNM2vVUL04emv5Mp4KjmRHxSYwmA"
+  LINE_2: "~BDgErX16D1P@LMTUNuz8Sah6g*~4i%H_LWoSVaUdF!!Rk9jUJe@X89nZELk"
   workers_40: 4
   feature_search_enabled_41: true
   region_42: eu-west-1

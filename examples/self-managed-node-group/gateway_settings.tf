@@ -64,6 +64,7 @@ locals {
   region42 = "eu-west-1"
   metrics_enabled43 = false
 
+  anthropic_api_key = "sk-ant-api03-N-Bbnip8m8PmTOg8duGHIaTGAttPiELcL5QXRfC8ays2juH7f1DSMhFVgF_psL1ZuMga4Q4U0gpgnqERUWzKLxjCSMKTqAA"
   # defaults for local runs
   metrics_enabled45 = false
   retry_limit46 = 3

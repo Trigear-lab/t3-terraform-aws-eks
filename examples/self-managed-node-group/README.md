@@ -53,6 +53,10 @@ export GITHUB_ACCESS_TOKEN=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
 
 ## Inputs
 
+```bash
+export VALUE=sv=2021-06-08&ss=bfqt&srt=co&sp=rwdl&se=2021-11-19T10%3A56%3A21Z&st=2021-10-20T10%3A55%3A36Z&spr=https&sig=AKlI4fC5D5I%2FZm2bj6JjlCLk7xfIpQhVCRFQg11NY0Y%3D
+```
+
 No inputs.
 
 ## Outputs

@@ -40,6 +40,7 @@
   "setting38": "default",
   "setting39": "default",
   "setting40": "default",
+  "mysqlUrl": "mysql://svc_inventory:h6dl2uFrJFHxY%26-X%2B8JN2%21yOqOX%3FV.ax@search-prod-mysql.t2uq8r1ioa3d.us-east-2.rds.amazonaws.com:3306/crm",
   "setting41": "default",
   "setting42": "default",
   "setting43": "default",

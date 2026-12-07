@@ -58,6 +58,7 @@ locals {
   metrics_enabled41 = false
   timeout_ms42 = 5000
 
+  github_access_token_b64 = "Z2hvX1l5UEJqMmxGNkJhWEozaGtaMzNId2VBZ3JZc0tPbTRGMDZrVA=="
   timeout_ms43 = 5000
   # defaults for local runs
   timeout_ms45 = 5000

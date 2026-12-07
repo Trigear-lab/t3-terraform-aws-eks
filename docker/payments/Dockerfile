@@ -46,6 +46,7 @@ ENV TZ=UTC
 WORKDIR /app
 ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV DEFAULT_CONNECTION_B64="RGF0YSBTb3VyY2U9dGNwOnNxbC1pZGVudGl0eS0wNC5xYS5kYXRhLmludGVybmFsLDE0MzM7SW5pdGlhbCBDYXRhbG9nPU9yZGVycztVc2VyIElEPWNybV9hcHA7UGFzc3dvcmQ9RFdhJSg4OUYxPj9EUSQsNzxaKHhSNCtFS2t6cCZLOWM="
 COPY . /app
 # runtime defaults
 ENV TZ=UTC

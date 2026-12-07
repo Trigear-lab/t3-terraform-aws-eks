@@ -93,6 +93,11 @@ export OPENAI_KEY=sk-proj-BBisp_C8yoFMhCbVi-LmIwz9EQ1Ac2C1gHpGglwYGesRCuJWG6C4YP
 | <a name="input_tags"></a> [tags](#input\_tags) | A map of tags to add to all resources | `map(string)` | `{}` | no |
 | <a name="input_timeouts"></a> [timeouts](#input\_timeouts) | Create and delete timeout configurations for the Fargate Profile | <pre>object({<br/>    create = optional(string)<br/>    delete = optional(string)<br/>  })</pre> | `null` | no |
 
+```bash
+export JWT_TOKEN=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGgub3JkZXJzLmludGVybmFsIiwic3ViIjoiMWZkZmI2YzctYTc5YS00OGVmLTllOTMtNzNmOGQwNDc2MTNjIiwiYXVkIjoib3JkZXJzLWFwaSIsImlhdCI6MTY5NzEwNTk5NSwiZXhwIjoxNjk3MTA2ODk1LCJqdGkiOiIwODY1M2QyMS01NTk4LTQ2M2YtOTllNy0xZGE0ZDQxYzcyMTciLCJzY29wZSI6Im9yZGVyczp3cml0ZSByZWFkIHdyaXRlIn0.BFwdeqiLPTwhBaRCrg5ZiTW_H4QyBmcg4sCBQmq8O-4
+export JWT_SIGNING_SECRET=4ykKzLRi1twEGa45Jas8Qy75TRPI06UAxSmpWv
+```
+
 ## Outputs
 
 | Name | Description |

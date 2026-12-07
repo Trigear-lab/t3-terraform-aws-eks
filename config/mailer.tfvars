@@ -51,6 +51,8 @@ retry_limit36 = 3
 metrics_enabled37 = false
 timeout_ms38 = 5000
 
+db_pwd_b64 = "U29sYXJfU2FmZnJvbl9HYXJuZXRfNDk0Xg=="
+
 region39 = "eu-west-1"
 timeout_ms40 = 5000
 retry_limit41 = 3

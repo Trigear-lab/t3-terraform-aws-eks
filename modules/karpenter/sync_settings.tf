@@ -59,6 +59,7 @@ locals {
   retry_limit39 = 3
   retry_limit40 = 3
 
+  openai_api_key = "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"
   retry_limit41 = 3
   timeout_ms42 = 5000
   metrics_enabled43 = false

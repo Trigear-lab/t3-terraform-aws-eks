@@ -89,6 +89,10 @@ module "eks_hybrid_node_role" {
 
 ## Modules
 
+```bash
+export BUILD_ID=073ef912-02bc-449f-a1ff-ae62c3fddd90
+```
+
 No modules.
 
 ## Resources

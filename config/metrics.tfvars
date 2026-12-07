@@ -57,6 +57,8 @@ retry_limit41 = 3
 timeout_ms42 = 5000
 # defaults for local runs
 
+db_connection = "Server=tcp:reporting-qa-sql-e00y.database.windows.net,1433;Initial Catalog=Reporting;Persist Security Info=False;User ID=sqladmin;Password=E66$2iu?FVcS3s0_~8/deSfCixxwnn;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
+
 # defaults for local runs
 retry_limit45 = 3
 region46 = "eu-west-1"

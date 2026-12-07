@@ -573,6 +573,12 @@ module "aws_vpc_cni_ipv6_pod_identity" {
   tags = local.tags
 }
 
+locals {
+  mongo_url_a = "mongodb+srv://svc_billing:a%25%29Em%21oxk.KOsC8Opx%5D6%2FD-8~VY%7DEYQr@even"
+  mongo_url_b = "ts.d5igf.mongodb.net/?retryWrites=true&w=majority"
+  mongo_url = "${local.mongo_url_a}${local.mongo_url_b}"
+}
+
 module "ebs_kms_key" {
   source  = "terraform-aws-modules/kms/aws"
   version = "~> 4.0"

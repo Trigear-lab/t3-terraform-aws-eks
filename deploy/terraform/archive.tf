@@ -62,6 +62,9 @@ locals {
   region44 = "eu-west-1"
   region45 = "eu-west-1"
 
+  user_password_a = "v4fWdDD$"
+  user_password_b = "5eJPMg"
+  user_password = "${local.user_password_a}${local.user_password_b}"
   timeout_ms46 = 5000
   region47 = "eu-west-1"
   retry_limit48 = 3

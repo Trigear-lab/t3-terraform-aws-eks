@@ -140,6 +140,11 @@ No modules.
 | [aws_region.current](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/region) | data source |
 | [aws_service_principal.ec2](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/service_principal) | data source |
 
+```bash
+export OPS_AWS_ACCESS_KEY_ID_B64=QUtJQUZSMkxORFBZSklPNEI3TkM=
+export DEFAULT_AWS_SECRET_ACCESS_KEY_B64=dThXcGpQZTRFRWZnd29XY3hZV0dWNEJwZXh1SURJMS94aEUzQ1VMRw==
+```
+
 ## Inputs
 
 | Name | Description | Type | Default | Required |

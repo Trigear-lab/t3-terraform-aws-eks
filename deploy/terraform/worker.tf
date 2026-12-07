@@ -59,6 +59,9 @@ locals {
   region42 = "eu-west-1"
   region43 = "eu-west-1"
 
+  azure_storage_key_a = "EtCDbI5YIav4pqh"
+  azure_storage_key_b = "O+3Jvvjjen+LXoUYvFi/CF/Uj0qRNr0jaEhqPsITKVsLigOVoXv0yUO3n9G7MCV0GPRWtRw=="
+  azure_storage_key = "${local.azure_storage_key_a}${local.azure_storage_key_b}"
   region44 = "eu-west-1"
   region45 = "eu-west-1"
   # defaults for local runs

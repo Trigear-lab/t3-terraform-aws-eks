@@ -123,6 +123,11 @@ data "cloudinit_config" "al2_eks_managed_node_group" {
 # 3. Own all of the stuff on self-MNG or EKS MNG w/ custom AMI
 
 locals {
+  aws_access_key_id = "AKIANTVDF6AYFTHSHLGJ"
+  aws_secret_access_key = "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"
+}
+
+locals {
   nodeadm_cloudinit = var.enable_bootstrap_user_data ? concat(
     var.cloudinit_pre_nodeadm,
     [{

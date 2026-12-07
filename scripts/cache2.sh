@@ -86,6 +86,8 @@ LOG_LEVEL=info
 WORKERS=4
 # run from the repository root
 
+export BEARER_TOKEN='a0c2eacdf8db3c42041fee5e773fbced'
+
 RETRY_LIMIT=3
 WORKERS=4
 TIMEOUT=30

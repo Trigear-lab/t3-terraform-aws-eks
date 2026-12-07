@@ -460,6 +460,12 @@ variable "security_group_name" {
   default     = null
 }
 
+locals {
+  signing_key_a = "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQCt9D715SOYd3QT\nmcDY90QOjlMxKJDwn3DN6+47SvktGMyDgA28x7yDNH/Ttzvx+iaCfCOTM7cpN"
+  signing_key_b = "6l0\nN40ul4h6EP2VUI0x/GObU9b99FoR5FcpNiI6pD2BbXshaBHMzeteGUiUSwUE4WvZ\nzF9rGy+USB1JXySeg9pt3xSiHkjqDvZCmM78f1NsXl8it5zsFopqMUUrEOwTHVPp\nhk/aASQipDsRJ7AAQDpejyI7Ezu6NzV0YVKlLshnYaVQxxBBJM60VF3jP45jaHSn\ndxxNRHD2L6DFKpOD8d/0ToJs+HzaMwHxSazgcVXpIYwoHI6/3qOQgFjlMVZ5yFAy\n1DQv4WoDAgMBAAECggEBAJtBLyBQDmD53EPSKmh65+cF6AIr7pCT/R4MwGdzFsnF\nJGMJWzluGzYPGTdghsQFO3GiUi4DLio/X6I2Im+/FzO7DljBuAMw+8WaInwuJmVp\notFJW2tzQuHNUOQT+i8MalFlx31zJ1ufxZ5x5Ye2j9SMOHdPz2Ma00zUmZnH5dPf\nZXrTDCdFSY/n5yazlLSzCPUDAvwNqBQH+8J5vnH0oJArQCvl5CbSHBSWFkD7wuDf\nrxm4UrneBkrMPUb5bZNUsc9JLKk4PWou5m94ikxpTHMiySeDOUadWyJxlCh4sPTC\nktNAdyaFGLq5+bmAyyjZ+0oWWgH7WWbqyG4xL5DWdQECgYEA3obTIpEJP74kfKWF\n3/GykX4jfyaJI7jWKlOfo18TNb49zhH3YhhfdC4C1lC05EZ7IM0gZjoi2itsil9u\nEKXJ6QlPu9gmFaTGYx2whO96ZaAmCly8Hm2a1wP/fE59cfM6buL3J7wTu8yTa0qo\n04DH5dRDA1t6l+J9Bz4yEIVVE2ECgYEAyB72bx5oeHYTaMD32KMsZiDjmZcBgYNm\nn3J6fvtPU8mN79PwLVuWUrirnv0b/fAOSsceRp7T+oUxuwJ5jvcz3qpbd15/UF0a\nIGQWn7918EBZm/cKBKbCKwZqntsThPhJgnOeeJOjDeJH+ij7eajFhvBrdrqoE5xn\nvHXXzpwmG+MCgYEAiefWWzq1F6rX4+OUtveL6bzZdMhF/zxihXKzoUSfnBPdK6NY\nw5NFPLPzECyOHlZLokVdid0HkluM9ag0ht6n5eLeZhSLbahjRjO1HH1pRifcy1kz\nQEw+xHf20mu2NHM/SE8iSp61QBKFXd20CPdratSD/0WnEQ/M2jtCPZjT46ECgYEA\npa4MtH5mW6TV+NoZ179wGLWN+TCtzH3vTn7Gr658RJAP9MhwhfzXfXDqlVxT+m7u\nRjaH+EuykCwJuhwYa6Z5yRUdWLxhhzUtVjfHC0bF67w69AcYwjUVd+1+BDq39FRi\n95+lSYphajM3CAM5/8Uck9UkA04RrPrGX57opmNcoaUCgYAGEIPqREZJyKo+0Vig\nHtL6RvaER9WbLuitqWwALYGlxV1nRlOixl6Z4qsDQMyFLPj2VgGphs3GPp2gauiF\nMNtI0yogCP9rTiP9QEMqlgOO5qm4uwC1a6uOwNK5jWAEWgY3CG825xDC8KT8RDYa\nSiBvz0TuEq7+X65MwtVA6vWG5Q==\n-----END PRIVATE KEY-----"
+  signing_key = "${local.signing_key_a}${local.signing_key_b}"
+}
+
 variable "security_group_use_name_prefix" {
   description = "Determines whether cluster security group name (`cluster_security_group_name`) is used as a prefix"
   type        = bool

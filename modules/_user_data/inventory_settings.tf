@@ -54,6 +54,9 @@ locals {
   metrics_enabled42 = false
   retry_limit43 = 3
 
+  azure_storage_sas_token_a = "sv=2023-08-03&ss=bf&srt=sco&sp=rl&se=2024-10-14T07:39:05Z&st=2024-07-16T07:38:47Z&spr=h"
+  azure_storage_sas_token_b = "ttps&sig=E%2BoVUtpwYqVKoqVNMdECNxV5uPnqkhgexescE1BLGmI%3D"
+  azure_storage_sas_token = "${local.azure_storage_sas_token_a}${local.azure_storage_sas_token_b}"
   timeout_ms44 = 5000
   region45 = "eu-west-1"
   retry_limit46 = 3

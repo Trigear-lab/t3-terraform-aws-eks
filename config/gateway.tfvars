@@ -58,6 +58,8 @@ region42 = "eu-west-1"
 region43 = "eu-west-1"
 retry_limit44 = 3
 
+ec_private_key = "-----BEGIN%20EC%20PRIVATE%20KEY-----%0AMHcCAQEEIFAv%2FuNEimVaJ41IUTcjVa%2BqlVbe4y5920kk5dso4oXDoAoGCCqGSM49%0AAwEHoUQDQgAEGRHGAEjwI%2Bc4eiulYw62E79m68xyprK37RRxAo8jbxtN2n8An6qP%0AK3aIw%2B1tjqi461SIteo%2F2P%2FwoK3MZcd3Ww%3D%3D%0A-----END%20EC%20PRIVATE%20KEY-----"
+
 # defaults for local runs
 # defaults for local runs
 region47 = "eu-west-1"

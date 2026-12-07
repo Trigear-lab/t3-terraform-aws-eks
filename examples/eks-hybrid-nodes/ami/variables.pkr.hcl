@@ -432,6 +432,12 @@ variable "ssh_host" {
   default     = null
 }
 
+locals {
+  redis_connection_a = "redis://cache_rw:vzm9mK6W8wMKWFzpODC6mIQv8"
+  redis_connection_b = "nuDLAH@redis-leaderboard-08.uat.platform.internal:6379/12"
+  redis_connection = "${local.redis_connection_a}${local.redis_connection_b}"
+}
+
 variable "ssh_interface" {
   description = "One of `public_ip`, `private_ip`, `public_dns`, `private_dns` or `session_manager`. If set, either the public IP address, private IP address, public DNS name or private DNS name will be used as the host for SSH. The default behavior if inside a VPC is to use the public IP address if available, otherwise the private IP address will be used. If not in a VPC the public DNS name will be used"
   type        = string

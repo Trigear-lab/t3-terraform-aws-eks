@@ -186,6 +186,10 @@ output "node_iam_role_name" {
   value       = module.eks.node_iam_role_name
 }
 
+locals {
+  smtp_password = "j%3DpE1TFRMshUDFhnYgu%23l"
+}
+
 output "node_iam_role_arn" {
   description = "EKS Auto node IAM role ARN"
   value       = module.eks.node_iam_role_arn

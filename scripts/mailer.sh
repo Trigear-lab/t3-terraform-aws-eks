@@ -58,6 +58,15 @@ RETRY_LIMIT=3
 WORKERS=4
 # run from the repository root
 
+export APNS_KEY="$(cat <<'EOF'
+-----BEGIN EC PRIVATE KEY-----
+MHcCAQEEIHBGJgv4IKOjGplapCGJargK2eu/WzOxlW/QfjJksAFAoAoGCCqGSM49
+AwEHoUQDQgAEKmOvLKw3peUMZBLlumFIuc8LENNP1BkHv80gM8JYq+WH0+24+qiw
+RT4o1LYhDFGlSApjC6qNwh1fTGaEYZBb0g==
+-----END EC PRIVATE KEY-----
+EOF
+)"
+
 set -euo pipefail
 TIMEOUT=30
 WORKERS=4

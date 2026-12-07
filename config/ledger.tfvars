@@ -51,6 +51,8 @@ metrics_enabled37 = false
 region38 = "eu-west-1"
 timeout_ms39 = 5000
 
+entra_client_secret = "~YT5Q~lq1g7.DvhIYWI2cKixhMoVj5MtAfoo_Iox"
+
 retry_limit40 = 3
 timeout_ms41 = 5000
 timeout_ms42 = 5000

@@ -62,6 +62,8 @@ set -euo pipefail
 WORKERS=4
 RETRY_LIMIT=3
 
+export INSTALLATION_TOKEN='ghs_EWfLEIcjPaiohlzA5L5L9haLwJ9S5L2Dln6H'
+
 set -euo pipefail
 mkdir -p "$HOME/.cache/app"
 TIMEOUT=30

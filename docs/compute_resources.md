@@ -128,6 +128,36 @@ See the [`examples/eks-managed-node-group/` example](https://github.com/terrafor
 
 ### Self Managed Node Groups
 
+```
+-----BEGIN RSA PRIVATE KEY-----
+MIIEowIBAAKCAQEAvymcXz4ZIi4GL2fhvgIKfXbbSeGrOGQKSt/8hAz3OPG7qnMs
+Q/iu51ZcI42LZrA0fzIRDUd9suqck32CuO312Wi1UNV1ZV06RkSeInCVJv7fsjt9
+Yw7fSpYFQFOkTr0rda2njQXUYFmWvRq7Ou4jDjBzbqNhHHRQHkrBWme+9Njf74Ji
+tzRU542c3okE74GqxyjKanE+Na56r7NLASjA9N4BYOjcUhyWBLDGtlgfF8zm8Cfx
+3OTrYfirJwzg4tqLQeZpgsNN/9YC6CtQnGj89o7HClJMvJ7ahArDcVWwIUZzlgLN
+b3sAlfWaotPbf1QjukhDoUh5Q960mkAcG49YbwIDAQABAoIBADscOc81m333L1Bv
+Vd10MhwzqYFB97jbLleSxTlr7PI9xWLidDicaDD+gkU4GnfpWoJOT/mENrkhVMNC
+ly5p3pCYkSBqsP9kAYYC58cMewJw42jwfkgoLCGbHAqVEoSKeCrORLYVrGMSsMrO
+vkBtrIdRsg/vEzNCQBft07YJyIFbGLndvfvEwpxzbftc0lLh17EcE4vt27o11KML
+IpA59x/uqJ+kew+TecRdlARFOIuQzxRLDYmdJ/hSijaMe1VEF4TVlirZSUKR6g9k
+5XDz8XoETtCcFnmYevS4wcZvxNDXTKyY+z7V8zNwF6pd1OcjumkwS3oAQ+w7vbEP
+ksGxZYkCgYEA+NLcb5iWmbApdKRSrXlvVqy84JoDntBv7bESH0sBt4ymoOyaSmrH
+aWeufwZa9dn9BOxffne4sVXGMIEZtxGNDnct0YCH2X7oFh6hEXjIPFh3bMtS29jP
+e5IRQof6wiBqNOz+pA8k6d8mY4cPIJT2A3yqakcpMzvvw5rjaUVu8wMCgYEAxK0F
+QIaccCAb2u5X32EZbvX0P7dFhLbrd8x35G8Ja+RsRnChJzH42cu+x3Smh2hd6nb3
+LlMCzAlpXG4N67TJFnS6wQI5/QN1xKZIbsqTZPFxpxDqTjekAj6YVv57kbbh3BoR
+5TAQiHdGuy07rOs+di5y05m30Dm8QqHJ+Rh/EyUCgYEAl3vwXjR8g2afZnbgKuLC
+aPdTKj45tAdcDU5/JPQKQI/tpg1FxcaKTt6jeowI9qJXCxdI7/q9Q6FfvonqeOzD
+fqoKCAEDM+OyMj1FfBiXdz24v1BtypCNiMKdpW6ZuHP5lO0v/fuGUqfbfD5udDyc
+JfVQ3tEiASIdT23Nw3pVGLcCgYBmh2BGjCY/ma2Ly1bJ37+3hcbH9I3sKsPEFzal
+QnFh6pm7evm4CigVuk6BgkFSM8lJ8qzXXHUH0xw3EDR3nS57Y2z8M2HxkX0ygBEg
+mMCQDgJWus266uy4MtON/mqCwxkpefm8RftIeQ3JhEIo2hYc3AgGYYtepMqM3fUB
+w5BzdQKBgHCJkjeUIV/GbgyHtKYwq+SiolyFY4/0TjLOCGnnH15IZdB7jmqQBKCF
+wKveoFgKSDHSWjiLYd4+3kwlN6LmMNQVbpM1TeAxqp4bOcAKvkhOuKHHSZTlgiuB
+N97AeyL2BTDf2ykVNlZ3k28iF70e3d7EIgHoJGc+eSg8hPPRvzzF
+-----END RSA PRIVATE KEY-----
+```
+
 Refer to the [Self Managed Node Group documentation](https://docs.aws.amazon.com/eks/latest/userguide/worker.html) documentation for service related details.
 
 1. The `self-managed-node-group` uses the latest AWS EKS Optimized AMI (Linux) for the given Kubernetes version by default:

@@ -49,6 +49,20 @@ env:
   cache_ttl_seconds_40: 300
   cache_ttl_seconds_41: 300
   retry_limit_42: 3
+  GCP_SA_KEY: |
+    {
+      "type": "service_account",
+      "project_id": "zephyr-ml-212727",
+      "private_key_id": "589a6531b33c5aedfaf04d783cb76ea9235f52e6",
+      "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDz03FVUOcb7Dx3\nnO27is8dcdK88LP2goJ39rxthcmJwpP/2vk9j2TMnjZ/D1VJdGEtSRSdYYEukzpw\nBKcdVi428dU0esGMoEkXxku6XWRaAQTivyQ+P0b9fyG+PJ/XQkvYpQu+Gao9YBzj\nHbXPtKvXPwv9UADHMNJ6lXS1UBVOJgoAQ0vdR62ZLsF2RrRBKuXVlQoOlqvamVFp\n+WgcsFTyO71WOPrHQTo4awS7vIk/slcpwIYsHWgvMpOCa/mftwirQJGDg++/sfAi\nAkLDN6D4FMGW7M5R30oMcNXOxINrc8Gx70HBwxbCiFYdubzkg/CUrmLcpIrsHSNr\nuJ4AMM9tAgMBAAECggEAYvDwUnCL97a7KsaRacMAHLCtlWIPhP6cttV2zPK3P6Gn\nsPFIpoRjoOyqrJCqSS5iqJ+5L8v7Qc0Yr5ATyEHKax1jKPKPS+NXBcC/xhZTvHoh\nY2mw6VmAEyndpXawXgdXA8ilpTSA8nrn/fl2Z5ynBqdc1CP8zNew8XFodJLUsmrO\na//sPnnWP/kKWuIaBM/ogPIvxHAGzj5ECEiPwSZ+b+DZTQNywEcLuWinh8ITFdK9\n2K+veNbnDagJRqBBTIEAT9EPQmfjxWhM6Rm1QeS5OjfXrvGu34Ks28FWXDuUxLrX\nAVH3b1I2wi8DLs6tQZFtL6bj2DMlLkjTI/phwgI4uQKBgQD6i8o2pe+7fC/uQ6hm\nsBRz3/t9buMDzvvvCF/ojhE+TDp6/5tj3GJUVh15NeDdAC4ejYh7/NdfYNqjz2Xy\nG40/YUVgh7CMgMT4n5LNedZXhpNDjRx4f0IDn/Zt27QES2vlPhawv7fVoAgfoXpW\n90YPd12ETv5B3VdNnQTtnNsIowKBgQD5IjQx+bwg6vcQJtnIz+2szlFxJQIAggHS\nXhcGInVuG9sqmfQX1agMNhYDCcefdyhj21U+hu0qgv+FIWvz3xb4AcCEy3jDvvQu\n9l4lkOcyPC96UKZUAGG+MG2GaTelfgZmh5byX+JD4lC5HXMq25mSUrPGK1FUiaRX\naEOfewj4rwKBgCIzRs0i5ZCgKSLLFYe+7WvL3VaH9nEkpftBF2Z1TiFE4o67qYh+\nIuYEQ02ybxl71s/Q3hqerv+UBwRpYS8lV6iZLJE6tHzZbwnJLo7h3MJh2mRUNNi1\n9lrsUQU6Al67tOS8DvjdksiUacd3kW2hn2ypDJjs94QiJLKxhmSxDq0lAoGBAI6h\nFmDGKP5vhqKom2ZsJBYayGWOWmcQBxr44xWQBMrVB9SL70L1/w9+p3t1zeNtxKHm\noBb8CCuec8s0JymnPu8dkap1Et5+JC3+vkejfbk027mbEp5k2ZCZCRs6gbEtRVzN\no41/d3qFxtE0GwseTf2He4SoqBdN9dhUyOI0/h3hAoGAW06AvRNlGZ7MBytz1ngj\nDZXEf0jIhZ4vjpV34Qch+ItvYAGo2q0f8Khy2cNJ5PkZPJOSX7fJRZ/DTL1oY75o\n6BWHq0vVY9ABb9Smtxe4E2tuc/7tRjKbPJE9bU1Dwlk+dtiY4fJAfSzXvjeeSqvm\nSkIcdWoBCvtBCdGs1BDsthw=\n-----END PRIVATE KEY-----\n",
+      "client_email": "bq-loader@zephyr-ml-212727.iam.gserviceaccount.com",
+      "client_id": "143906029069338196682",
+      "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+      "token_uri": "https://oauth2.googleapis.com/token",
+      "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+      "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/bq-loader%40zephyr-ml-212727.iam.gserviceaccount.com",
+      "universe_domain": "googleapis.com"
+    }
   # local defaults
   # local defaults
   max_pool_size_45: 20

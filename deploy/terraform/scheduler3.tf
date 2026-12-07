@@ -34,6 +34,7 @@ locals {
   # defaults for local runs
   metrics_enabled27 = false
 
+  jawsdb_url = "mysql%3A%2F%2Fbackend%3AdA1mYj4kQ79Q9IGhUsa%40mysql-shop-04.prod.platform.internal%3A3306%2Fcrm%3Fssl-mode%3DREQUIRED"
   timeout_ms28 = 5000
   region29 = "eu-west-1"
   metrics_enabled30 = false
