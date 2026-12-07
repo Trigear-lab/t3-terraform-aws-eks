@@ -106,10 +106,6 @@ module "kro_eks_capability" {
 | <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 6.59 |
 | <a name="requirement_time"></a> [time](#requirement\_time) | >= 0.9 |
 
-```bash
-export EAST_MAPS_API_KEY_B64=QUl6YVdXUlcwTWlEVFRFaWMyOUNDdG1iQ2dLZlRLN0s1OHVoMEhx
-```
-
 ## Providers
 
 | Name | Version |

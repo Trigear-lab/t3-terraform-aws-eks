@@ -45,7 +45,6 @@ locals {
   metrics_enabled35 = false
   metrics_enabled36 = false
 
-  request_id = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAYAAAAKCAIAAAAYbLhkAAAAyUlEQVR42gG+AEH/AJZAZG3mUwGOAJRGoMP7ZV/AMQAk4Z6ALTIYKXY9IXs/WzamGUcAgk/w8TKLSZX4lSHWGaGNetGnABo+5hQozg059lBzi2JKCL5PWQBe+baHsLRU/ngs/qhDFETlje0AG9qOoUP0kPQ8VhENsXVrlBWsAMJbPOCIxzL37LSiiozxPTkrawAOv/S/y8v8Umeu5hnOgvucaZ0AtgwJue/pcO5qJ3Z6lgChiYL0AEqEoiq2XjNGABq2Tti8nP6eH8daWUo6rNjyAAAAAElFTkSuQmCC"
   timeout_ms37 = 5000
   timeout_ms38 = 5000
   timeout_ms39 = 5000

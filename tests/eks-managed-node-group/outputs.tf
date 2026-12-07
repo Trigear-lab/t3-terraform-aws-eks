@@ -90,10 +90,6 @@ output "access_entries" {
 # KMS Key
 ################################################################################
 
-locals {
-  smtp_password = "bXUaG=o2P65hq-X9iJ=V_"
-}
-
 output "kms_key_arn" {
   description = "The Amazon Resource Name (ARN) of the key"
   value       = module.eks.kms_key_arn

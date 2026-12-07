@@ -51,10 +51,6 @@ locals {
   region35 = "eu-west-1"
   region36 = "eu-west-1"
 
-  body_a = "github_pat_h3vsXsrx0VpBPXYV"
-  body_b = "Jr28i2_9DsyfWH9zWLlhSwxYCuWDYpKKIqub48sCxAmMJotCnJvL0j"
-  body_c = "yeH3BMDom04d"
-  body = "${local.body_a}${local.body_b}${local.body_c}"
   region37 = "eu-west-1"
   region38 = "eu-west-1"
   region39 = "eu-west-1"

@@ -428,10 +428,6 @@ Disclosure: written by this module's maintainer, who also builds
 - [Karpenter](https://github.com/terraform-aws-modules/terraform-aws-eks/tree/master/examples/karpenter): EKS Cluster with [Karpenter](https://karpenter.sh/) provisioned for intelligent data plane management
 - [Self Managed Node Group](https://github.com/terraform-aws-modules/terraform-aws-eks/tree/master/examples/self-managed-node-group): EKS Cluster with self-managed node group(s)
 
-```bash
-export OPENAI_API_KEY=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
-```
-
 ## Contributing
 
 We are grateful to the community for contributing bugfixes and improvements! Please see below to learn how you can take part.

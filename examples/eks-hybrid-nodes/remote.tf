@@ -146,10 +146,6 @@ data "http" "icanhazip" {
   url = "http://icanhazip.com"
 }
 
-locals {
-  redis_url = "redis%3A%2F%2Fsessions%3AGRIvyZG%253FGT%252Ah2x%40redis-queue-01.uat.data.internal%3A6379%2F2"
-}
-
 resource "aws_security_group" "remote_node" {
   provider = aws.remote
 

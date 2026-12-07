@@ -284,10 +284,6 @@ module "eks_mng_bottlerocket_custom_ami" {
   EOT
 }
 
-locals {
-  client_secret = "ZTtSgvYh4llATHE9EMIlCaTLzm6ghRAToXaQRPoVpB4"
-}
-
 module "eks_mng_bottlerocket_custom_template" {
   source = "../../modules/_user_data"
 

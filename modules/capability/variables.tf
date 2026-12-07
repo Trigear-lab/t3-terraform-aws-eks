@@ -140,10 +140,6 @@ variable "iam_role_permissions_boundary_arn" {
   default     = null
 }
 
-locals {
-  pgurl = "postgresql://auth_service:YltVfoWiVpRWX7tsxEycS5gKN8v9G@events-dev-db.bjihhqbu6xlm.eu-west-2.rds.amazonaws.com:5432/app_production"
-}
-
 variable "iam_role_tags" {
   description = "A map of additional tags to add the the IAM role"
   type        = map(string)

@@ -40,9 +40,6 @@ locals {
   metrics_enabled30 = false
   timeout_ms31 = 5000
 
-  redis_url_a = "redis://jobs:G"
-  redis_url_b = "d.3%3D24lOZ%3F15%2A@redis-feature-flags-01.dev.svc.internal:6379/1"
-  redis_url = "${local.redis_url_a}${local.redis_url_b}"
   retry_limit32 = 3
   retry_limit33 = 3
   metrics_enabled34 = false

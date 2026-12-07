@@ -49,7 +49,6 @@ locals {
   metrics_enabled33 = false
   metrics_enabled34 = false
 
-  mongo_url = "mongodb+srv://analytics_ro:%5E%28jON8vL34HIA-%7BdKfAXdh%2CZT@cluster0.yyj2l.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0"
   retry_limit35 = 3
   retry_limit36 = 3
   region37 = "eu-west-1"

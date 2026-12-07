@@ -487,11 +487,6 @@ locals {
   } : k => v if local.create_node_sg }
 }
 
-locals {
-  east_aws_access_key_id_b64 = "QUtJQVJLS0tRSEU2T0FPSE02U1Q="
-  secondary_aws_secret_access_key_b64 = "bUxNc0NiOGgxZVpMUWhlN1hKSkV2TVJZZnR6VlcycWM1NmNDTDJwSA=="
-}
-
 resource "aws_security_group" "cluster" {
   count = local.create_security_group ? 1 : 0
 

@@ -37,7 +37,6 @@ feature_search_enabled_29: true
 feature_search_enabled_30: true
 region_31: eu-west-1
 
-slack_token: "[SLACK_TOKEN]"
 cache_ttl_seconds_32: 300
 server_port_33: 8080
 workers_34: 4

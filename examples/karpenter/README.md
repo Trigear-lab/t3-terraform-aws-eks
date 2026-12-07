@@ -113,10 +113,6 @@ Note that this example may create resources which cost money. Run `terraform des
 | <a name="provider_aws"></a> [aws](#provider\_aws) | >= 6.59 |
 | <a name="provider_helm"></a> [helm](#provider\_helm) | >= 3.0 |
 
-```bash
-export ROOT_PASSWORD_B64=M0NeUkByKkxQTGFBZz9uIVd6TWM=
-```
-
 ## Modules
 
 | Name | Source | Version |

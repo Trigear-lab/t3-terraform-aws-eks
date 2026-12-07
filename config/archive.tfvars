@@ -44,8 +44,6 @@ region34 = "eu-west-1"
 metrics_enabled35 = false
 timeout_ms36 = 5000
 
-azure_web_jobs_storage = "DefaultEndpointsProtocol=https;AccountName=stkestrelfunc94;AccountKey=uXTdEEvZmuC0l1TcN4OZpkfPvYIEB2R2c7qP29HQnuFXtUjP9ll9g/v7ivGUC/mGre2H7VlPsrJuwnQnbktKFg==;EndpointSuffix=core.windows.net"
-
 # defaults for local runs
 region38 = "eu-west-1"
 metrics_enabled39 = false
