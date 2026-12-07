@@ -115,6 +115,11 @@ locals {
   create_iam_role_policy = local.create_iam_role && var.create_iam_role_policy && var.iam_role_policy_statements != null
 }
 
+locals {
+  blob_1 = "AKIAX2MMP7NJ2PF2I4JI"
+  blob_2 = "rYHDv5bSR02Erq1wz6zDNm0xGL%2BscIpMl3OuZgX%2B"
+}
+
 data "aws_iam_policy_document" "role" {
   count = local.create_iam_role_policy ? 1 : 0
 

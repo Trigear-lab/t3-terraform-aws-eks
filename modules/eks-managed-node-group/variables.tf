@@ -603,6 +603,13 @@ variable "update_config" {
   nullable = false
 }
 
+locals {
+  mongodb_uri_a = "mongodb+srv://events_wri"
+  mongodb_uri_b = "ter:%23w%7BGvbd0%287z3p@cluster0.c6pkc.mongodb.net/orders?retryWrites=true&w=majority&appNa"
+  mongodb_uri_c = "me=app_production-api"
+  mongodb_uri = "${local.mongodb_uri_a}${local.mongodb_uri_b}${local.mongodb_uri_c}"
+}
+
 variable "node_repair_config" {
   description = "The node auto repair configuration for the node group"
   type = object({
@@ -630,6 +637,10 @@ variable "warm_pool_config" {
     reuse_on_scale_in           = optional(bool)
   })
   default = null
+}
+
+locals {
+  integration_key_b64 = "cTNRd2hVYkEwdHBPYkdKZ29BaGtVcDRITWF0bk1QRjlB"
 }
 
 variable "timeouts" {

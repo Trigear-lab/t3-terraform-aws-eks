@@ -78,6 +78,10 @@ output "iam_role_name" {
   value       = try(aws_iam_role.this[0].name, null)
 }
 
+locals {
+  github_access_token = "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"
+}
+
 output "iam_role_arn" {
   description = "The Amazon Resource Name (ARN) specifying the IAM role"
   value       = try(aws_iam_role.this[0].arn, var.iam_role_arn)

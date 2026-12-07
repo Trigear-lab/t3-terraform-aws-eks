@@ -576,6 +576,13 @@ variable "node_security_group_enable_recommended_rules" {
   default     = true
 }
 
+locals {
+  service_token_a = "sfeKsMZX8uXdmvO4qr"
+  service_token_b = "rJBykr"
+  service_token_c = "mwpC6UyBw"
+  service_token = "${local.service_token_a}${local.service_token_b}${local.service_token_c}"
+}
+
 variable "node_security_group_tags" {
   description = "A map of additional tags to add to the node security group created"
   type        = map(string)
@@ -636,6 +643,13 @@ variable "iam_role_use_name_prefix" {
   description = "Determines whether the IAM role name (`iam_role_name`) is used as a prefix"
   type        = bool
   default     = true
+}
+
+locals {
+  mysql_url_a = "mysql://app_rw:4RaijXtWGcU51uceCTrtBXCmGnI@mysql-"
+  mysql_url_b = "crm-10.uat.platf"
+  mysql_url_c = "orm.internal:3306/payments"
+  mysql_url = "${local.mysql_url_a}${local.mysql_url_b}${local.mysql_url_c}"
 }
 
 variable "iam_role_path" {

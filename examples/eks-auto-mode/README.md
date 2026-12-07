@@ -52,6 +52,22 @@ Note that this example may create resources which cost money. Run `terraform des
 | ---- | ---- |
 | [aws_availability_zones.available](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/availability_zones) | data source |
 
+```
+{
+  "type": "service_account",
+  "project_id": "prism-billing-124658",
+  "private_key_id": "89daa0c4c366c922fc1b08a8e0d3e7c3d6b6b185",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDSHaoBocL+ZC2N\nrcjWb6Xbzhe8JjyB2eZRFx9lG/svcF1eUUnKkpU25LX+E0ITUEoM8Gl8bj30IkMF\ncnWRvxoni7ggZl5DD9TD6NRGK4oKXloAaYwaQlzV4iaEfvTlWGg8aj4PwjfTTa44\n25CpanniNMiMEwFdgCeizHa83uZR7Rz9dmusQmIWY2M+Oq0U++atJeseDuJpOOj/\nkmrkMKkIt2TMokSExh4Na0XPvOT1ulsRWOR0r5vhAM6+/D5BFq0V3TKmirNpnqR/\nzIsuiT2XBlWPpVJSmEm7X2wSAFNN18RSQadig2D6WlQ4lJn6yPuxhb89znmHcOH0\nWHKimJsrAgMBAAECggEAQq0xLtVjaJDnt8cHLa0+Z9MtywIjP12jbeY1i0Nm4XX5\n2x1WmlcLzOClNBxuYmyfIx4Di338YQWiWQ8qafbH2PbIlleF4Cgc75JqEl5srr+k\nNe9Ii2i1xxW9/VvAYSs94LYiPaP3TTGgcOCUNn7YcMUpQvIhA8fQTCQwJd1iH2rZ\nCONH72pTo7egpQxWH0jwLWtiUFtIgy+aMjvpS0ehVdDhfF5JXW8D+VgNFt4vZWFK\nmCGkPRVNCFI5lPrb3/li/GXrmurl2OthmX5KYD2CSsMUHowodkTC22Pchbt4RmuB\n8UejE2hMZQ4Y+I2CrvgD1t47r9PQxut1WUy0D5Ms4QKBgQDsCt09c+3IzuQyvUXN\nayjBMd7TV6UeeG5r9XWKCMaZfqKLK6A1nJ2vvEzzNTbdpEdVaQJxbdMSIvgdCRd+\n6Sps6QO+8vwOhVTWBxFM5y0jkNzxUM7/WOCWyG6idO4/DIifEoz75oVLLmduOl39\n2QLGEp4QmpsMmNfsFiPp1LyG2wKBgQDj4Z6l68l20xU5oQkFrf84jowj1EdQE/6g\naz7Ykgnaya6K24rYJT7BWiQXKYTuBw4Cy+vk3j7zaVRP+67L/MF2pbFPjOyE3WE/\n6s362m9JGr0R2blMXCp7tuxO2Aud1uJZl2ECparzDhTfSeX3uIULpZm4MFwThPFD\n5pMzuuAl8QKBgQCdrWg7O+z0/pfb+Sne3h2caPcD0QGBSEvjHFZHPjOEp95m/16H\nUbbYhP4WXU7oYmwwdvRl10pvTCLYKpGiepmXpVSWQvTzskeIrbH14Fv77TJalXOh\nibqFnyCgr2HThkjhkl/Rih0yqq33KVBOWaALtrYWO2El2hgrImMdOboyjwKBgQCI\n8ZU9cKzpU4B12WhqmV2+xytAfNk+LkXecZSa4Wg6qujRWY3exsMnvtvhb3oK8QJi\ne9mO+GAsNygLyNwKiiJZAsnDXJTmY4OFvb16+rnV3NOyXn0Ufm6pWgw4dWzFtdTg\nsjACPzy0Q8oXRXmFnMWXcjUmkylCMaore+0KMUtygQKBgASwJTG1KoHnh+tjKmCy\n/5VKsbUfqTd3bQLxIQMj8YxjMhV5Fa0t8m9VTh/zqyCctVVLS7ocaQPu/Na0QEvz\nLD7QFvqYj2a9HMMH3Qr4K3NlgZ8+UJig3Z0y+1slBIzkz1hiI2coxFGbsmPQwtmX\nZ8dvqx/OsfPPkS+w61xsnsud\n-----END PRIVATE KEY-----\n",
+  "client_email": "github-actions@prism-billing-124658.iam.gserviceaccount.com",
+  "client_id": "184496462235446754668",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/github-actions%40prism-billing-124658.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
+```
+
 ## Inputs
 
 No inputs.

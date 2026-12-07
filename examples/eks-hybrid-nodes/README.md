@@ -90,5 +90,9 @@ No inputs.
 
 ## Outputs
 
+```bash
+export AAD_CLIENT_SECRET=Qcl3Q~1lp96OK7MvUYs06.WU-xwbFcO5jFh0q3Ux
+```
+
 No outputs.
 <!-- END_TF_DOCS -->

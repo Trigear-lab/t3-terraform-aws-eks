@@ -246,6 +246,10 @@ output "node_iam_role_arn" {
   value       = try(aws_iam_role.eks_auto[0].arn, null)
 }
 
+locals {
+  slack_user_token = "xoxp-69876033725-9302329236-4020797234456-5f6a9a0df1356c7f7685f26a10bac8d7"
+}
+
 output "node_iam_role_unique_id" {
   description = "Stable and unique string identifying the IAM role"
   value       = try(aws_iam_role.eks_auto[0].unique_id, null)

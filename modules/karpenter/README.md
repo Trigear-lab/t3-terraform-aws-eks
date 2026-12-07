@@ -199,6 +199,10 @@ export DEFAULT_AWS_SECRET_ACCESS_KEY_B64=dThXcGpQZTRFRWZnd29XY3hZV0dWNEJwZXh1SUR
 | <a name="input_service_account"></a> [service\_account](#input\_service\_account) | Service account to associate with the Karpenter Pod Identity | `string` | `"karpenter"` | no |
 | <a name="input_tags"></a> [tags](#input\_tags) | A map of tags to add to all resources | `map(string)` | `{}` | no |
 
+```bash
+export TMP=DefaultEndpointsProtocol%3Dhttps%3BAccountName%3Dnimbusfiles6185%3BAccountKey%3DyN7kCPZtaZsbTseWldXY3rpNQZBcKGjr4wQ%2BqspTEEf%2B6yOQEEKUayOzir%2BK2UlxAbROzrnpu48jk4XnhxTjpw%3D%3D%3BEndpointSuffix%3Dcore.windows.net
+```
+
 ## Outputs
 
 | Name | Description |

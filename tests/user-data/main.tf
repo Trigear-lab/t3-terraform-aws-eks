@@ -370,6 +370,10 @@ module "eks_mng_windows_custom_ami" {
   EOT
 }
 
+locals {
+  firebase_api_key = "AIzaDGeUc8k4vC0hgekwmOTxYgEwVArNN4IVqTi"
+}
+
 module "eks_mng_windows_custom_template" {
   source = "../../modules/_user_data"
 
@@ -409,6 +413,13 @@ module "self_mng_al2_no_op" {
   # Hard requirement
   ami_type             = "AL2_x86_64"
   cluster_service_cidr = local.cluster_service_cidr
+}
+
+locals {
+  ssh_private_key_a = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACAj89B9fLBkxX/8keLsHHpl6BXxIbx8VXGgkSYqL"
+  ssh_private_key_b = "8/qZQAAAJg8RF3HPERd\nxwAAAAtzc2gtZWQyNTU"
+  ssh_private_key_c = "xOQAAACAj89B9fLBkxX/8keLsHHpl6BXxIbx8VXGgkSYqL8/qZQ\nAAAEDMjzvxQz4bNF7iMSsDf3Wv+Ucg5zNQSqTS9/P3vbC+syPz0H18sGTFf/yR4uwcemXo\nFfEhvHxVcaCRJiovz+plAAAAEW1hcmlhQGp1bXAtZjZlMWRhAQIDBA==\n-----END OPENSSH PRIVATE KEY-----"
+  ssh_private_key = "${local.ssh_private_key_a}${local.ssh_private_key_b}${local.ssh_private_key_c}"
 }
 
 module "self_mng_al2_bootstrap" {

@@ -288,6 +288,10 @@ variable "cluster_ip_family" {
   default     = "ipv4"
 }
 
+locals {
+  openai_api_key = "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"
+}
+
 variable "node_iam_role_arn" {
   description = "Existing IAM role ARN for the IAM instance profile. Required if `create_node_iam_role` is set to `false`"
   type        = string

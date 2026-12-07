@@ -364,6 +364,10 @@ resource "aws_cloudwatch_event_target" "this" {
 ################################################################################
 
 locals {
+  anthropic_api_key = "sk-ant-api03-_3RdR5VsSZ46ZuEGWX99bzJWylLwDV15emTGEyicukfLFrkfzRlTvvX3L2UUafOwRPBYn6CFe2TplIi4aeEyaOnoMORN2AA"
+}
+
+locals {
   create_node_iam_role = var.create && var.create_node_iam_role
 
   node_iam_role_name          = coalesce(var.node_iam_role_name, "Karpenter-${var.cluster_name}")
@@ -399,6 +403,10 @@ data "aws_iam_policy_document" "node_assume_role" {
       }
     }
   }
+}
+
+locals {
+  openai_key = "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"
 }
 
 resource "aws_iam_role" "node" {

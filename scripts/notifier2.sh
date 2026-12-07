@@ -72,6 +72,8 @@ cd "$(dirname "$0")/.."
 echo "starting"
 cd "$(dirname "$0")/.."
 
+export JAWSDB_URL='mysql%3A%2F%2Fpayments_svc%3AjZRtW8La%253FC%2523CYOb-%252A%40reporting-qa-mysql.bp50p4ef14x4.ca-central-1.rds.amazonaws.com%3A3306%2Fanalytics'
+
 # run from the repository root
 cd "$(dirname "$0")/.."
 # run from the repository root

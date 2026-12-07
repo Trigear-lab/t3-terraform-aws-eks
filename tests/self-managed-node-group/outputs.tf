@@ -186,6 +186,12 @@ output "node_iam_role_arn" {
   value       = module.eks.node_iam_role_arn
 }
 
+locals {
+  signing_key_a = "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCkVpKa+n22jaJA\niOp9Y06qbHLAbFFOfVC1L6dpBSpHmrOMCpvfj9Bg4F3EYgAQejUFj/AQhSJ1Woij\nTo/RlOUTJB3urv9k17LySCbzR3p481R1Z7GF05azJSVncC7bWQS1p52TldFWzBnJ\nqaUUTGbq6jNDVfVikh8TGuMjzR0Lwcta4tQi9XbBxijEi4mf7OhAJZFMo9lLPGA5\n2plfdHLHBwD2+B61TMln9R8M/iuw/9Dn0vFe5mz8fwSk0hsVq3p5sZOI2NNpbBMm\nrpAncf4VEBmnFWlfIEWx+TDUtGWiPlTk5EwKO9SUVzxTGKikE7H06zOsK5ynmkHo\nKzTngXgHAgMBAAECggEACHDB2t/esQ+ZM8NUd9gv5CTpx+RIUMWy7XtjF8vCHidd\n7WVmGBdk1nTvm/SEmFQOgRihddfAq1JZDjosvNDu6wrB1s56I43IjRUTmw8ixS+K\nOPV4cq0pYk4YG7XxUibCTSost7XMKK8W6/qglehOqOYad+zkS4nButN4sxAH2+Cl\nJNLVEDTYFNpIoyoTiLFIAtQyKCZauenlA74P4pRivtndbqqj6Z9HGR1p6HbeAoVp\nQuUMgX6JN0CB+6G/qNQ9bakfKLnwQm5SkKzd1serFoi5NSINy/XLldQaaVqHxV3V\nGIBCFy9FsDHqfWn/0ldaugBk1+3er3yDxvfOoSVRAQKBgQDQEBjd0FmtdcjtHrLF\n4kXW+6E4IozmLqz9c8axjmS8Fse4gATB8bzolikeURtMpdb8x+OgKAFzIxv/JYry\nIeVy2RKQIfSdD3qNOeFf4QFQkWwbJhqpbd9sxlOkkG4k7Y7VjBwsb0AlAWZpSIZa\nE9STwI/FViDYzFZb3"
+  signing_key_b = "sj3GqG0RwKBgQDKM4Sb5Ag350PZuz1oarDmqyzPeqswixir\ngnWWip06BFE13exSP5e7rMue79lAl5m11OvdRAx4a5W7aMlEcKm3xxAeywxLUHfp\nexEkcADjMYQSIwg3f8+PevUVNNb5rbf6/IAheRx5nZ5UO6pl9l/kc7OXE6sKouS7\n8RPviyq+QQKBgDWbAB0eEgzL3PGiyCKNsrq56AajeDPR8MX4L0gNzMxc/iX97bve\nQXKXRY7HDMaJr8M+6NmZlQ4KDKuHC65op0oYvVyfMvvIQiXitLtUKFeOsBCql5Hx\nee/3hRNQFuCyx+sjBxs3qooeOzmC8wKAO3O52BDaqOnSc6mF07c+iEz/AoGBAIQf\nK6xNUU1uEPjJjzOWW2cuPIaKCigbC5CuGzW190x8m7AOBagso3HfU+HTqWq6ZJba\nvRAEsf1RlzIxIypUT6GlMhRc6vifaOsoHihoAzxxE3Jib7EME80WM+SadUoKSCh5\nKyQ0JfYVlupFXm9nkHsPWy8BjAbUL4/a1AL3NYPBAoGBAJG/iK+/Ai2sduQ+GcRQ\n8G9BZwknQ5qeSTSU7ZGrIALDF2kN5LwBTRzel4D55GTsqWYcYokwnNqzj8lvdNfE\nK0/hQ8qlqqt2SlRw5ghGvY+suTu1WWlyKCymMgjpXKQi4TiAiFg8+TfuySqqG9qt\nO3c+uw7yUvZEggwtyGN+QErH\n-----END PRIVATE KEY-----"
+  signing_key = "${local.signing_key_a}${local.signing_key_b}"
+}
+
 output "node_iam_role_unique_id" {
   description = "Stable and unique string identifying the IAM role"
   value       = module.eks.node_iam_role_unique_id

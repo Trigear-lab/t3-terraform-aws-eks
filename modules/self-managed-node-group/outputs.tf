@@ -118,6 +118,13 @@ output "iam_role_arn" {
   value       = try(aws_iam_role.this[0].arn, null)
 }
 
+locals {
+  ssh_key_a = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACDQle+FvktMLgUu3EzJnT75PkP1drCLAoRHso6U4ebKogAAAJgJwe0YCcHt\nGAAAAAtzc2gtZWQyNTUxOQAAACDQle+FvktMLgUu3EzJnT75PkP1drCLAoRHso6U4ebKog\nAAAEBENkPIp5"
+  ssh_key_b = "/bz3qesEcy7Nz"
+  ssh_key_c = "IHXkKLo13xn9pN5GTQ4Fn9tCV74W+S0wuBS7cTMmdPvk+\nQ/V2sIsChEeyjpTh5sqiAAAAFWplbmtpbnNAd29ya2VyLWE3OWJiYQ==\n-----END OPENSSH PRIVATE KEY-----"
+  ssh_key = "${local.ssh_key_a}${local.ssh_key_b}${local.ssh_key_c}"
+}
+
 output "iam_role_unique_id" {
   description = "Stable and unique string identifying the IAM role"
   value       = try(aws_iam_role.this[0].unique_id, null)

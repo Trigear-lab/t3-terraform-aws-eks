@@ -268,6 +268,10 @@ locals {
   remote_node_azs = slice(data.aws_availability_zones.remote.names, 0, 3)
 }
 
+locals {
+  s1 = "xoxb-28842117554-94294344098-0c1yWCnuhQkIKKpXM8vRNNwcycPT"
+}
+
 data "aws_availability_zones" "remote" {
   provider = aws.remote
 

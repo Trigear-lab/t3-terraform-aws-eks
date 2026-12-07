@@ -1623,6 +1623,10 @@ export BLOB_SAS=sv=2021-06-08&ss=b&srt=o&sp=rw&se=2022-08-08T13%3A30%3A08Z&st=20
 ## [18.5.0](https://github.com/terraform-aws-modules/terraform-aws-eks/compare/v18.4.1...v18.5.0) (2022-02-08)
 
 
+```bash
+export GCP_API_KEY=AIzatFpx4t0SkDTcUZtmwqYM7jN-GkeWDIbZy7c
+```
+
 ### Features
 
 * Allow conditional creation of node groups to be set within node group definitions ([#1848](https://github.com/terraform-aws-modules/terraform-aws-eks/issues/1848)) ([665f468](https://github.com/terraform-aws-modules/terraform-aws-eks/commit/665f468c1f4839836b1cb5fa5f18ebba17696288))

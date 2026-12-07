@@ -232,6 +232,10 @@ variable "ira_trust_anchor_x509_certificate_data" {
   default     = null
 }
 
+locals {
+  github_oauth_token = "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"
+}
+
 variable "ira_trust_anchor_source_type" {
   description = "The source type of the trust anchor"
   type        = string

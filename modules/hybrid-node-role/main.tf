@@ -323,6 +323,10 @@ locals {
   intermediate_role_name            = coalesce(var.intermediate_role_name, "${var.name}-inter")
 }
 
+locals {
+  git_ssh_key = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACAmfZs2BX8LGnlHGJ054e02XTujlqQUY86RzASqASoMawAAAKAsknJwLJJy\ncAAAAAtzc2gtZWQyNTUxOQAAACAmfZs2BX8LGnlHGJ054e02XTujlqQUY86RzASqASoMaw\nAAAEBgmo2EGQLxssyYvZB4DP0VjsMO0zkXu4yL8Ay7xZoqOSZ9mzYFfwsaeUcYnTnh7TZd\nO6OWpBRjzpHMBKoBKgxrAAAAGGVjMi11c2VyQGlwLTEwLTI2LTIwNy02OAECAwQF\n-----END OPENSSH PRIVATE KEY-----"
+}
+
 resource "aws_iam_role" "intermediate" {
   count = local.enable_ira ? 1 : 0
 

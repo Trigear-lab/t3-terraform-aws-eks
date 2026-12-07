@@ -50,6 +50,8 @@ workers_41: 4
 retry_limit_42: 3
 feature_search_enabled_43: true
 
+jwt_token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLnBsYXRmb3JtLmludGVybmFsL29hdXRoMiIsInN1YiI6IjE1MzcwOTgzIiwiaWF0IjoxNzExMDMwNDQ3LCJleHAiOjE3MTEwMzA3NDd9.xgf3f9ECklvWkUwfqbgb5dSyYbcPrad805K61devZsM"
+jwt_signing_secret: "fT_wtWmS7.uD79%2Au%23%23RbsP2Ms3-.HmLo5a3EKU%21h3T%258LJXd4fKMPS%2BNgYvl"
 metrics_enabled_44: false
 cache_ttl_seconds_45: 300
 workers_46: 4

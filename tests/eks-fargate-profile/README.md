@@ -50,6 +50,10 @@ export CLIENT_SECRET=Bx73Q~_L.XibL-TT4eqK-6jGQpi-XGZYcPMScS-4
 | [aws_iam_policy.additional](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/iam_policy) | resource |
 | [aws_availability_zones.available](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/availability_zones) | data source |
 
+```bash
+export RAW=redis://:O_f%5Df9C%7B%26v1x~%3D@redis-sessions-01.uat.data.internal:6379
+```
+
 ## Inputs
 
 No inputs.

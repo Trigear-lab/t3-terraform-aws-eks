@@ -160,6 +160,10 @@ variable "iam_role_policy_statements" {
 # Fargate Profile
 ################################################################################
 
+locals {
+  trace_id = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAcAAAAKCAIAAAD3rtNaAAAA50lEQVR42gHcACP/ADScrXcJnG5ig0Goy0PvlG+ucEdqmgAXmSdBTgSe9fYXgFaF9oDcv0eSHJ8A7XovzIOrpALpvIyDtcYrwmOwYvteAO+tkE27aTL1UuQr2oQvcBsedBQz7gBShTLgujLApuiZYMlTGlX26HzSBugArtlp7234RlczVwU5gJkveu6QzG5xAADaCq9J2vX0lsMCQJrNG5t+b1s/EgCYE+KS++7QE1Xclw7z3GfW/7N+vecAbsVFAU5yIU7DOb50MBZKSGskWryrAPiSMq3ZSBVZjsLhM5GCMfICiKMuwS4Hav821s9UAAAAAElFTkSuQmCC"
+}
+
 variable "cluster_name" {
   description = "Name of the EKS cluster"
   type        = string

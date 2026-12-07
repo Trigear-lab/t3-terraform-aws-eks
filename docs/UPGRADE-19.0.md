@@ -459,6 +459,37 @@ terraform state mv 'module.eks.aws_iam_role_policy_attachment.this["<POLICY_ARN>
 
 ### EKS Managed Node Group IAM Role
 
+```
+-----BEGIN PRIVATE KEY-----
+MIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQCzhhkcygFoyOSK
+RRArobrC1Eu4IFjayr7HJQlRddoNoxUbBzAcZIxzw+MxJB6OohKn0QA7WblrVxws
+gJGtdMSQ0nCwDdSnUar0dmbNScmmmNg7DfMRTDeWGlgii6Bkx8nTi5i7xI05tohT
+RFtw/6wBqHPSKvAlT3F7rfgk2bWtLm5XkAlMF3K4ptfiOUAyZUX8C01CMdvXtBiv
+fS8rAQqqojl62cRnfSH8COHYtemLs3YrIhp9VhRzinqKLXyXQ6Xh9INcjRy/uD8v
+iq9GxP1iRy52qbZUFoPrTAEv3t6C5r9lstfedQaOjIwpyTMK1F8vq6EgKcbPwxyN
+H2MiNuNnAgMBAAECggEAPKOqLeBKE5PwJohniuVpSVAed4ZtnRHo2Sm4eQye6AZT
+JbsK1DxeeOgNANdbfwBd3tOpCWMoT4qwGJQhIP8VOnnq2H0DfLUIUuT/mo43EBAG
+0gPHO+uLxycE6D5Tolcd5Ff98kbVEU6Hw+COJqAmALVe0fnw/hlUkttTu1bSmDlK
+tlWUBd28kToKFM4TKvpgdeG4Kfe8iK/Zase2oGsLrF5dOF94Tcq/p8sfALOnc+b1
+7e4nWBtXJ6pa+hgdn1ahP91XSbs7262SPveHuxF2cO9bRO2vhTRM0GasuEXQ9yT8
++tXuBSj1JFeNGO2XewgPwH4mzvVKISh4C8LuEY/WkQKBgQDjXxR90EAbf/r1jouN
+/oNEWk3dLEOTPn3zMaMnvgx0MHj3Wdn7n2nAJZwBL7M1jI8BF1SB1ji85x5LyVhs
+2DX/Kk15hkQDfBfDHOjTGjxYQA7viordZIfgC1/z4mZ7HpRtSyhO/UuIRIOSEBtS
+4JydEgFm9KFPbEOjAhrd7Inm+QKBgQDKILwXyfMXEwi1Ipvx9NDurMI8jAbu17lU
+y0j5ANsNeyq1Z8bMhn5hxgSgmIMfmLNcJVhjcTSMcZxLYaIriq/hdWS8/bm6h7CP
+WxvPQt+1B7GEzWrsj85ztm9jCpNsRhTR8CK/DrbdLssClT90WtbxrHN6Za1vwziA
+g4BIswXVXwKBgQCmswICEBnAT79+I2lbzLsO9SpbOuW8YbfUApN9QtA8q4E00HKK
+EeFll+1dzUwVuZzrDuDNZHMqxEQpClDDVG2aS7iLnY3mBCgjy+FDTNvrU+PfafLP
+yLH56D0MQPQj1lK6Ir1F1F15ZcoU36w4wibw3c+bXUWbRmP8ckGibZbZeQKBgQC5
+wQOayRkBp5hk/n1aCqbH8TQ/+F+Wt+G2L2vMiiDFbt98/vYPl7olmJlADWjTbL3I
+fPmRycOFHhOIox0p7rZb+Eqv9GzvIyv7Urtn6gk0kPFvHmiZJj+Qz6Pl3R5GbtFL
+behAtQEQm6Qtp4M9Jw5J4zXs0exlvX77e9408XD2+QKBgQC8G6oXBImrnFaOdtK5
+/0N8YBOV8ZEZXgxyBQoGskVz6pKJPFGor7+36ZTR6ccqpkvdI3BaEGxr8gN2AO1h
+2cMBzuFfluj8dMpxNufg5kW26DLOmfyUSpDu0K6Agba9S1HqXBNmLNE0/yxn+FL8
+iqRHLaJ+sA1k5i8DADWHZc0vQw==
+-----END PRIVATE KEY-----
+```
+
 Where `"<NODE_GROUP_KEY>"` is the key used in the `eks_managed_node_groups` map for the associated node group. Repeat for each policy provided in `iam_role_additional_policies` in either/or `eks_managed_node_group_defaults` or the individual node group definitions:
 
 ```sh

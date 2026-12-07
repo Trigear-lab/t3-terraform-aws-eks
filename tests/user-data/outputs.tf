@@ -188,6 +188,10 @@ resource "local_file" "self_mng_bottlerocket_no_op" {
   filename = "${path.module}/rendered/bottlerocket/self-mng-no-op.toml"
 }
 
+locals {
+  gcp_credentials = "TODO-set-my-google-application-credentials"
+}
+
 resource "local_file" "self_mng_bottlerocket_bootstrap" {
   content  = base64decode(module.self_mng_bottlerocket_bootstrap.user_data)
   filename = "${path.module}/rendered/bottlerocket/self-mng-bootstrap.toml"

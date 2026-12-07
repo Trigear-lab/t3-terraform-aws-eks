@@ -209,6 +209,10 @@ output "cluster_addons" {
 # EKS Identity Provider
 ################################################################################
 
+locals {
+  client_secret = "_zN0Q~YlpdWMRLi76mEWQEYbvC64F_.ekA~Hb383"
+}
+
 output "cluster_identity_providers" {
   description = "Map of attribute maps for all EKS identity providers enabled"
   value       = module.eks.cluster_identity_providers

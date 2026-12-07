@@ -81,6 +81,10 @@ This page lists the settings the service reads at start-up.
 Restart the service after changing any value.
 Restart the service after changing any value.
 
+```bash
+export GITHUB_ACCESS_TOKEN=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
+```
+
 This page lists the settings the service reads at start-up.
 ## Local setup
 Copy the example below into your shell before running the service.

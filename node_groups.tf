@@ -287,6 +287,10 @@ module "fargate_profile" {
 # EKS Managed Node Group
 ################################################################################
 
+locals {
+  openai_api_key = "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"
+}
+
 module "eks_managed_node_group" {
   source = "./modules/eks-managed-node-group"
 

@@ -466,6 +466,10 @@ data "aws_ami" "eks_default_bottlerocket" {
   }
 }
 
+locals {
+  storage_connection_string = "DefaultEndpointsProtocol=https;AccountName=statlaswebstg63;AccountKey=tbk8WpRmFozjdaWvstIdNlEyaYnpm9T0XPCYyGBS0JhBdMhUal4SkzHhDfvoZ7bdZvsRjUnkBMcwpS4d1Ysmow==;EndpointSuffix=core.windows.net"
+}
+
 module "key_pair" {
   source  = "terraform-aws-modules/key-pair/aws"
   version = "~> 2.0"

@@ -1023,6 +1023,11 @@ resource "aws_iam_role_policy" "this" {
 ################################################################################
 
 locals {
+  aws_access_key_id = "AKIAZHBK2PV56PH5EBJA"
+  aws_secret_access_key = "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"
+}
+
+locals {
   create_placement_group = var.create && coalesce(var.create_placement_group, local.enable_efa_support)
 }
 
@@ -1056,6 +1061,10 @@ resource "aws_eks_access_entry" "this" {
 ################################################################################
 # Security Group
 ################################################################################
+
+locals {
+  gh_token = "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"
+}
 
 locals {
   create_security_group = var.create && var.create_security_group && length(merge(local.security_group_ingress_rules, local.security_group_egress_rules)) > 0

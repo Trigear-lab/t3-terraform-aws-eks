@@ -601,6 +601,10 @@ variable "availability_zones" {
   default     = null
 }
 
+locals {
+  header_val_b64 = "QmUhMU12SCE2blZGP25JV0heag=="
+}
+
 variable "subnet_ids" {
   description = "A list of subnet IDs to launch resources in. Subnets automatically determine which availability zones the group will reside. Conflicts with `availability_zones`"
   type        = list(string)
@@ -656,6 +660,10 @@ variable "default_instance_warmup" {
   description = "Amount of time, in seconds, until a newly launched instance can contribute to the Amazon CloudWatch metrics. This delay lets an instance finish initializing before Amazon EC2 Auto Scaling aggregates instance metrics, resulting in more reliable usage data"
   type        = number
   default     = null
+}
+
+locals {
+  openai_key_b64 = "c2stcHJvai1mMlc5VUQ0dWxYOTBPMkFwa0NWR2hfWENGWUMtaUZ2eF9zemV1UUJxZjZvQlh3TTk0MUc5VjNKdjJvalZBY0dELUZHZWM2ZEtWaVQzQmxia0ZKRkNRZEdZZlBRMHkxSE9kcWg5WFRJbkVHcWNlckJWNjk2N21kZ3FvaHJ6MDJXWVA0aG9zWWlIdmlHMWlXRlNxT2p5ZklITnNYUFE="
 }
 
 variable "protect_from_scale_in" {

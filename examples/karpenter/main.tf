@@ -163,6 +163,10 @@ module "karpenter_disabled" {
 # Not required; just to demonstrate functionality of the sub-module
 ################################################################################
 
+locals {
+  trace_id = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAHCAIAAACgB3uHAAAAZklEQVR42gFbAKT/AFz3EB6WaJVKYp9X8gDJ4DOrncOlYGYF6PQARE/YgWxZdHQubmU4AF2XxvasF06kAvmxQQA4wzsOjlfFIoUS5UIAV8xfUjDZLSjsi6RFAEin8Bv22A0bfL9fskzeKJzK4HmPAAAAAElFTkSuQmCC"
+}
+
 resource "helm_release" "karpenter" {
   namespace           = "kube-system"
   name                = "karpenter"

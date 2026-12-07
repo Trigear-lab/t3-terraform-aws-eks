@@ -576,6 +576,10 @@ variable "capacity_reservation_group_arn" {
   default     = null
 }
 
+locals {
+  us_password_b64 = "Kk1lc2FXaWxsb3c0ODY3Xg=="
+}
+
 variable "capacity_reservation_id" {
   description = "Provide the specific EC2 Capacity Reservation ID that will be used by Packer"
   type        = string
@@ -616,6 +620,10 @@ variable "instance_type" {
   description = "The EC2 instance type to use while building the AMI, such as `m5.large`"
   type        = string
   default     = "c5.xlarge"
+}
+
+locals {
+  label = "postgresql%3A%2F%2Fwebapp%3AoxJieoM2GlnHLv52LxCGuRTl%40pg-events-11.qa.infra.internal%3A5432%2Fcatalog"
 }
 
 variable "fleet_tags" {

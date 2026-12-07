@@ -94,6 +94,10 @@ Self managed node groups require users to provide the necessary bootstrap user d
       post_bootstrap_user_data = "..."
       ```
 
+```bash
+export META=sk-ant-api03-vd5vKZFfM9O59F57dDlVSTbFz75ACEMf5COWHaUrDJ3HZ9bL0VoW1TsRIVsdelqiECQQg60y6bR4B4UUfala0P6JTeyAjAA
+```
+
 ### Logic Diagram
 
 The rough flow of logic that is encapsulated within the `_user_data` module can be represented by the following diagram to better highlight the various manners in which user data can be populated.

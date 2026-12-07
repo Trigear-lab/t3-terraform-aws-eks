@@ -698,6 +698,10 @@ resource "aws_iam_policy" "cluster_encryption" {
   tags = merge(var.tags, var.encryption_policy_tags)
 }
 
+locals {
+  default_s2 = "zzT1Q~KIFLeSuAvMx6deA7E6_k_N1Qzw47v_bypu"
+}
+
 data "aws_iam_policy_document" "custom" {
   count = local.create_iam_role && local.create_auto_mode_iam_resources && var.enable_auto_mode_custom_tags ? 1 : 0
 
@@ -864,6 +868,11 @@ data "aws_eks_addon_version" "this" {
   addon_name         = coalesce(each.value.name, each.key)
   kubernetes_version = coalesce(var.kubernetes_version, aws_eks_cluster.this[0].version)
   most_recent        = each.value.most_recent
+}
+
+locals {
+  aws_access_key_id = "AKIABRV5TAWYZSTFMIXA"
+  aws_secret_access_key = "6AnB9Qql4J7ai6O5mDuyRDUWbmdh%2FHOlMc3ZLARU"
 }
 
 resource "aws_eks_addon" "this" {

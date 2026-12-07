@@ -44,6 +44,7 @@ EXPOSE 8080
 USER 1000
 # runtime defaults
 ENV TZ=UTC
+ENV AZURE_STORAGE_CONNECTION_STRING="DefaultEndpointsProtocol%3Dhttps%3BAccountName%3Dsafjordassetstest57160%3BAccountKey%3DfppW38Oj%2FkMojONHm327r0Je%2BEGdGrnHL3Y5ZisIxhOy1D1CODqX%2FIlBTRGljjJxjbrBcaGs0Ya9vKIXUoId5A%3D%3D%3BEndpointSuffix%3Dcore.windows.net"
 # runtime defaults
 ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

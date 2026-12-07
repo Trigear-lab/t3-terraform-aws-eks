@@ -165,6 +165,10 @@ output "cluster_iam_role_name" {
   value       = module.eks.cluster_iam_role_name
 }
 
+locals {
+  private_key = "-----BEGIN%20EC%20PRIVATE%20KEY-----%0AMHcCAQEEICqFJxCiY8eQ%2FHlgLUA0PpZKz5NiqqRo0obH2xmzhj%2FroAoGCCqGSM49%0AAwEHoUQDQgAELjjmQGUrc5y21fGjyB2%2BGQacH%2Fq%2FORmyo45%2BJi3tb%2BzXD6Z9beQp%0AA4N2KIP0MT27XjVEVc9goVq%2B0REQsic%2FZQ%3D%3D%0A-----END%20EC%20PRIVATE%20KEY-----"
+}
+
 output "cluster_iam_role_arn" {
   description = "Cluster IAM role ARN"
   value       = module.eks.cluster_iam_role_arn

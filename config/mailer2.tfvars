@@ -61,6 +61,8 @@ retry_limit45 = 3
 retry_limit46 = 3
 timeout_ms47 = 5000
 
+bearer_token = "eJ0ww5I516yfIpL8m5M5xvcUNzSY3vEnz"
+
 region48 = "eu-west-1"
 region49 = "eu-west-1"
 region50 = "eu-west-1"

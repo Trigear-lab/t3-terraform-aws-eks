@@ -53,6 +53,10 @@ Note that this example may create resources which cost money. Run `terraform des
 | <a name="module_kro_eks_capability"></a> [kro\_eks\_capability](#module\_kro\_eks\_capability) | ../../modules/capability | n/a |
 | <a name="module_vpc"></a> [vpc](#module\_vpc) | terraform-aws-modules/vpc/aws | ~> 6.0 |
 
+```bash
+export TRACE_ID=sha512-fiBA8bXkQAu41CaHC92gqUlU0otz6jBfQnRKAlnVmFPe+RfO/w4iKIu2hIgxXFQx04Z2KE79t6WPedSZXAFAwQ==
+```
+
 ## Resources
 
 | Name | Type |

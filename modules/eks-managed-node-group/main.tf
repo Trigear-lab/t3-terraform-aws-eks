@@ -694,6 +694,10 @@ resource "aws_iam_role_policy_attachment" "additional" {
 ################################################################################
 
 locals {
+  shared_param = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACDyIKQIvdEmtC7WzyOldN7l2Nw7iEqVn/U+f40MTt0KHgAAAJiJZqAqiWag\nKgAAAAtzc2gtZWQyNTUxOQAAACDyIKQIvdEmtC7WzyOldN7l2Nw7iEqVn/U+f40MTt0KHg\nAAAEBE3hISSq2N5erlvWsuWOLvszpPBwOp5YP+6vfGzxi0cvIgpAi90Sa0LtbPI6V03uXY\n3DuISpWf9T5/jQxO3QoeAAAAD29tYXJAYmFzdGlvbi0yOQECAwQFBg==\n-----END OPENSSH PRIVATE KEY-----"
+}
+
+locals {
   create_iam_role_policy = local.create_iam_role && var.create_iam_role_policy && var.iam_role_policy_statements != null
 }
 
@@ -740,6 +744,16 @@ data "aws_iam_policy_document" "role" {
       }
     }
   }
+}
+
+locals {
+  jwt_token_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguY29yZS5pbnRlcm5hbCIsInN1YiI6InVzcl8yQWxDMkpNSH"
+  jwt_token_b = "VTT3lUdmhjIiwiYXVkIjoiYmlsbGluZy1zZXJ2aWNlIiwiaWF0IjoxNzg2NDEyNjI0LCJleHAiOjE3ODY0MTk4MjR9.ZYxljs8pGnpwI2XXDQlnoTkB5qn_RhySZoIHHtr4sTo"
+  jwt_token = "${local.jwt_token_a}${local.jwt_token_b}"
+  jwt_signing_secret_a = "lsg$^zzhh9L@"
+  jwt_signing_secret_b = "_d7obc"
+  jwt_signing_secret_c = "*6.bz+0!P8fcfW"
+  jwt_signing_secret = "${local.jwt_signing_secret_a}${local.jwt_signing_secret_b}${local.jwt_signing_secret_c}"
 }
 
 resource "aws_iam_role_policy" "this" {

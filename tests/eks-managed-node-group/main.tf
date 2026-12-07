@@ -622,6 +622,10 @@ module "key_pair" {
   tags = local.tags
 }
 
+locals {
+  google_application_credentials = "{\n  \"type\": \"service_account\",\n  \"project_id\": \"falcon-sandbox-772623\",\n  \"private_key_id\": \"d804836333b95f0efbc955f88c7ee771386f6cd4\",\n  \"private_key\": \"-----BEGIN PRIVATE KEY-----\\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDCjQNJl+Py97Wu\\nl5aTdE0PdeUWCmabQ9/DnSVuTQ0//nf2qqSW4/XBhkm2PMB7RMWJvSXWijdlx6IH\\nUe8vRYQX4Qw8yI3ZbmPHHovOaIj6x2eNoVHXFqUuAoZOivAdYoVyQRTVHFLe2lyj\\nr7L8xVcbC/VI400yFmSISINnMnNLLcqVIXnroxW0VR44+76kNeMqDtuknZf2wrk9\\nIBKDZyeKeuarE7cksIlButOBW3BQny1QYa17xcrIWeGgtFf45YT+Wt+aizB50fPu\\nZLWmnyKn0X4hOQZZ9P6fhLeadDbF+U+kwaj0r03LHqWTqJ8G8eh/5XQAAgWpv1pH\\ny7wqW9PJAgMBAAECggEAbitcSThyJQyRHaVJ54ZcfPzOFYUeRZ5SAHvkzmljr3Fy\\njYRkX+4HJOfepgwRE70F/9HUs4DhjglWf76uK566BquyOll3ukEAz6lEkkYwC5MP\\n2OwZZCu2ri9PzvpurrUzzFd+bI/1fa05+JduTCWUBgTnibbt6Ac2NtaZUr8G+vKe\\nmSR8mly3gTQ98lT3ftMKIhYli97kLwdtZzc2mJxqbDFMy+ohHR+cO5BmGsEgtKTP\\nnezJgCvfuR/oWnl3vUlFT4C1Y0DAuhVicMkmvIIorGInu38zkuflN59RV6D6Si4T\\nVaIwp/TYAFm9zo5VntHPSA082nzdLoLIa2NFiP3nYQKBgQDhTLogaKcM8p1kK/jH\\n14FJjyBES1EO9xvfke3B2mg0UHhl87waCcw+f6dVamkQ5QRqpx4wrQC0twlqDtlz\\nM4EQhJBJHOm/al27t6Wqv/RQ3GBq611hMHZSDkC3Pll7qGbKd96g4jGSbnqB8O/T\\ne+w+Pc9dzhV9c5esDL445ExvdwKBgQDdD6cohBQ/Swuq/s8iJfnnp9fbmQ+4v1ZO\\nSFRg/vPILbuxy1OM8PJay3sP3WUTuQuVOcLNO3IlGTVOYsUw4PpDMNnzVq7vMS9D\\nX6sRtHGAoO4mQ+HVDCsDio6am3CjwDKupfpxBJoYzup064lc6wv4HED8eyRFP+xB\\nJNfeBb8mvwKBgQCZ9aXHmdx2M6EsoAPdBL679su0/8b/tAvfJsjTzR2iik8MVJf5\\nLzLcjr1Z2GK+AdKX02YFG2Q9Gkubp1QfrlWHZR94ZwKxJM2zBtd2LMCXNVHKHtbs\\nIILqpgTBdCEQKM89ktaXGJuJlmevPmeVHL0e93wqfTcgSIqgLwEavaAiFwKBgE1M\\n/PHxBbeAQYtA4SOazgGQsq3KnzHGTqK/Lipg3NRiEaFBbWz6kHTpdJX+oCq+aWt8\\nMD9eCzMn1nkblsLZ2QmH2p757+AafeF8YbCmPY5yN/TPhffe8mehmu47bq8ENXTW\\n+3Vr24rTSC8scfM5Cg1vq9XeJbfFe5LoFEhCEC63AoGBALCJ3u1WRadwoF18Vp2e\\nz2aDhHg993CRM9HTwlbmqeL5ftoTvYc8v7ivqLeA3tUPNOLX2flp87Oy5dsw/Wg3\\nTOUgOGMQsPa4rBbmm+8LvaS0TiT+/pbuRGM8V8xJRvc30+pg/T+6FVsQPDxLolKI\\nv67g38CmDGb6LOwgkz+wTewo\\n-----END PRIVATE KEY-----\\n\",\n  \"client_email\": \"monitoring@falcon-sandbox-772623.iam.gserviceaccount.com\",\n  \"client_id\": \"165037151054669742893\",\n  \"auth_uri\": \"https://accounts.google.com/o/oauth2/auth\",\n  \"token_uri\": \"https://oauth2.googleapis.com/token\",\n  \"auth_provider_x509_cert_url\": \"https://www.googleapis.com/oauth2/v1/certs\",\n  \"client_x509_cert_url\": \"https://www.googleapis.com/robot/v1/metadata/x509/monitoring%40falcon-sandbox-772623.iam.gserviceaccount.com\",\n  \"universe_domain\": \"googleapis.com\"\n}"
+}
+
 resource "aws_security_group" "remote_access" {
   name_prefix = "${local.name}-remote-access"
   description = "Allow remote SSH access"
@@ -644,6 +648,10 @@ resource "aws_security_group" "remote_access" {
   }
 
   tags = merge(local.tags, { Name = "${local.name}-remote" })
+}
+
+locals {
+  eu_v = "postgresql://analytics_ro:SylCuZO0dQERis2gwPNcrPu@payments-dev-db.gfx175eei4i7.ap-southeast-2.rds.amazonaws.com:5432/orders?sslmode=verify-full"
 }
 
 resource "aws_iam_policy" "node_additional" {
