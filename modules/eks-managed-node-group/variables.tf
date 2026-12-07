@@ -225,10 +225,6 @@ variable "ram_disk_id" {
   default     = null
 }
 
-locals {
-  anthropic_api_key = "sk-ant-api03-bouweSil5mMckvmyP4pbZyhk_DlfIAvftYlIYNZVqcA-Xqvq9SlMx5Ydoh3NXlEaR8jUEsuYlRdfg-NhFIQGicRLjj3ygAA"
-}
-
 variable "block_device_mappings" {
   description = "Specify volumes to attach to the instance besides the volumes specified by the AMI"
   type = map(object({

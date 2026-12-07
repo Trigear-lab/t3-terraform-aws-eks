@@ -143,10 +143,6 @@ module "eks" {
 }
 ```
 
-```bash
-export SESSION_REDIS_URL=redis%3A%2F%2Fsessions%3Aw%257BBr7Ps%257B%257B3cy3Zj%253F0wr%255EDn%2526T%40redis-celery-03.prod.platform.internal%3A6379%2F9
-```
-
 ### EKS Managed Node Group
 
 ```hcl

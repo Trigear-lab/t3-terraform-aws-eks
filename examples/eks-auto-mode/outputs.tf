@@ -38,10 +38,6 @@ output "cluster_oidc_issuer_url" {
   value       = module.eks.cluster_oidc_issuer_url
 }
 
-locals {
-  hugging_face_hub_token = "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"
-}
-
 output "cluster_dualstack_oidc_issuer_url" {
   description = "Dual-stack compatible URL on the EKS cluster for the OpenID Connect identity provider"
   value       = module.eks.cluster_dualstack_oidc_issuer_url
