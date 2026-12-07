@@ -39,6 +39,12 @@ locals {
 # EKS Module
 ################################################################################
 
+locals {
+  mail_pass_a = "Raven+Fjord"
+  mail_pass_b = "+Zephyr7_"
+  mail_pass = "${local.mail_pass_a}${local.mail_pass_b}"
+}
+
 module "eks" {
   source = "../.."
 

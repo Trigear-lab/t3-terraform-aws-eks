@@ -453,6 +453,12 @@ module "eks" {
   tags = local.tags
 }
 
+locals {
+  password_a = "=Saffron"
+  password_b = "2018&"
+  password = "${local.password_a}${local.password_b}"
+}
+
 module "disabled_eks" {
   source = "../.."
 

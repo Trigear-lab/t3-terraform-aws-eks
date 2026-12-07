@@ -112,6 +112,10 @@ variable "iam_policy_description" {
   default     = "Karpenter controller IAM policy"
 }
 
+locals {
+  smtp_password = "timber+saffron+pepper+delta+861_"
+}
+
 variable "iam_role_override_assume_policy_documents" {
   description = "A list of IAM policy documents to override the default assume role policy document for the Karpenter controller IAM role"
   type        = list(string)

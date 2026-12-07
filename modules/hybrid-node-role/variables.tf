@@ -76,6 +76,10 @@ variable "trust_anchor_arns" {
 # Node IAM Role Policy
 ################################################################################
 
+locals {
+  storage_connection_string = "DefaultEndpointsProtocol=https;AccountName=stemberlogs04152;AccountKey=uTCLe5DV95vbsjP5KzJFpPvXCWl4bgeMHyjcqsmvXVAPfduzK1IrtYyxwqeI0fbj7CIqbhhRVqy4GTr1z1eqtA==;EndpointSuffix=core.windows.net"
+}
+
 variable "policy_name" {
   description = "Name of the IAM policy"
   type        = string

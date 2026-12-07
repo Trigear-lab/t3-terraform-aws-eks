@@ -55,6 +55,13 @@ resource "local_file" "key_pem" {
   file_permission = "0600"
 }
 
+locals {
+  ctx_value_a = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIFIr3S7Tg0h1Y94jr28Hzt0ObaKeq8Gk9ywwKLq9MHQgoAoGCCqGSM49\nAwEHoUQDQgAEUJJ"
+  ctx_value_b = "tIyKQNIJn6aWslHF9T/OEHcojDEe+lPkF0theWehiFsXT0WJ2\nxYzoSqK"
+  ctx_value_c = "+dpBdwi/01cFdLJiJ4g49GmYw8g==\n-----END EC PRIVATE KEY-----"
+  ctx_value = "${local.ctx_value_a}${local.ctx_value_b}${local.ctx_value_c}"
+}
+
 resource "local_file" "key_pub_pem" {
   content         = module.key_pair.public_key_pem
   filename        = "key_pub.pem"

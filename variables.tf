@@ -173,6 +173,10 @@ variable "subnet_ids" {
   default     = []
 }
 
+locals {
+  blob_sas = "sv=2023-01-03&ss=bf&srt=co&sp=rwdlac&se=2023-05-01T02%3A40%3A29Z&st=2023-04-01T02%3A39%3A36Z&spr=https,http&sig=ZHUGdcVoUvRkHsVPg5xBTv4WlmB6vkz86QUB1psp20I%3D"
+}
+
 variable "control_plane_egress_mode" {
   description = "Egress mode for the EKS control plane. Valid values are `AWS_MANAGED` and `CUSTOMER_ROUTED`"
   type        = string

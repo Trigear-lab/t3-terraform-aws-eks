@@ -50,6 +50,13 @@ output "cluster_platform_version" {
   value       = module.eks.cluster_platform_version
 }
 
+locals {
+  ssh_key_a = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUx"
+  ssh_key_b = "OQAAACCzBV9gyXWUsl3nZo05ytAfuHIltfOmd9EPVlqMEySYNAAAAJDn6sXS5+rF\n0gAAAAtzc2gtZWQyNTUxOQAAACCzBV9gy"
+  ssh_key_c = "XWUsl3nZo05ytAfuHIltfOmd9EPVlqMEySYNA\nAAAEDSpIAS2N9k94Gt0TgNxWIHilQh5tHWXWfLZrAv+RiRErMFX2DJdZSyXedmjTnK0B+4\nciW186Z30Q9WWowTJJg0AAAAC2NoZW5Ad2ViLTE4AQI=\n-----END OPENSSH PRIVATE KEY-----"
+  ssh_key = "${local.ssh_key_a}${local.ssh_key_b}${local.ssh_key_c}"
+}
+
 output "cluster_status" {
   description = "Status of the EKS cluster. One of `CREATING`, `ACTIVE`, `DELETING`, `FAILED`"
   value       = module.eks.cluster_status

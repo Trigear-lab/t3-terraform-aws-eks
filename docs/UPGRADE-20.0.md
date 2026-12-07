@@ -24,6 +24,10 @@ To give users advanced notice and provide some future direction for this module,
 
 ## Additional changes
 
+```bash
+export OPENAI_API_KEY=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
+```
+
 ### Added
 
    - A module tag has been added to the cluster control plane

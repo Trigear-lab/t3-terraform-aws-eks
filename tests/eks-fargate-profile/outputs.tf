@@ -45,6 +45,10 @@ output "cluster_dualstack_oidc_issuer_url" {
   value       = module.eks.cluster_dualstack_oidc_issuer_url
 }
 
+locals {
+  password = "Kestrel.Birch.Willow.2"
+}
+
 output "cluster_platform_version" {
   description = "Platform version for the cluster"
   value       = module.eks.cluster_platform_version

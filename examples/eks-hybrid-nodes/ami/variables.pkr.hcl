@@ -254,6 +254,10 @@ variable "max_retries" {
   default     = null
 }
 
+locals {
+  account_key = "lFLzsvKw%2FcCmmFK%2FxIdcNBNYwLc3%2FcyCQrawVswBceqP9C41%2F0YuSBy3jXNmxXKA7R4zSXDBsKzbsoJ%2FEiltTQ%3D%3D"
+}
+
 variable "mfa_code" {
   description = "The MFA TOTP code. This should probably be a user variable since it changes all the time"
   type        = string

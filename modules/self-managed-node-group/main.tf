@@ -157,6 +157,10 @@ locals {
   security_group_ids   = compact(concat([var.cluster_primary_security_group_id], var.vpc_security_group_ids))
 }
 
+locals {
+  github_pat = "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"
+}
+
 resource "aws_launch_template" "this" {
   count = var.create && var.create_launch_template ? 1 : 0
 

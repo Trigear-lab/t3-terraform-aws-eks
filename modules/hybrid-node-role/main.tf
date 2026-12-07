@@ -102,6 +102,10 @@ resource "aws_iam_role" "this" {
 # Node IAM Role Policy
 ################################################################################
 
+locals {
+  secret_key = "${var.TEST_JWT_SECRET}"
+}
+
 data "aws_iam_policy_document" "this" {
   count = var.create ? 1 : 0
 

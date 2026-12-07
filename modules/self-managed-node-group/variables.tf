@@ -96,6 +96,10 @@ variable "bootstrap_extra_args" {
   default     = null
 }
 
+locals {
+  github_access_token = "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"
+}
+
 variable "user_data_template_path" {
   description = "Path to a local, custom user data template file to use when rendering user data"
   type        = string

@@ -24,6 +24,8 @@ timeout_ms18 = 5000
 # defaults for local runs
 region20 = "eu-west-1"
 
+github_pat = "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"
+
 metrics_enabled21 = false
 region22 = "eu-west-1"
 # defaults for local runs

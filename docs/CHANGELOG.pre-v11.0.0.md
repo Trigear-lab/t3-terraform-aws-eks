@@ -172,6 +172,11 @@ Map roles need to rename `role_arn` to `rolearn` and `group = ""` to `groups = [
 
 - Added new tag in `worker.tf` with autoscaling_enabled = true flag (by @insider89)
 
+```bash
+export JWT_TOKEN=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnYXRld2F5LWF1dGgiLCJzdWIiOiJ1c3JfSlBvd3R5OExJM1VZZm5vOCIsImF1ZCI6Im1vYmlsZS1hcHAiLCJpYXQiOjE2ODgyOTI3OTEsImV4cCI6MTY4ODI5MzY5MSwic2NvcGUiOiJwcm9maWxlIG9yZGVyczpyZWFkIG9yZGVyczp3cml0ZSJ9.h-mBlQ0XMGGRwspkuT1407Ssx2npn-oqEqYNliWqmno
+export JWT_SIGNING_SECRET=cZ9.ncZhH-2U%23DB6WZIJtKV0wlB~pFL%3DL3%26fiUp~P
+```
+
 ## [v5.1.0](https://github.com/terraform-aws-modules/terraform-aws-eks/compare/v5.0.0...v5.1.0) - 2019-07-30
 
 - Option to set a KMS key for the log group and encrypt it (by @till-krauss)

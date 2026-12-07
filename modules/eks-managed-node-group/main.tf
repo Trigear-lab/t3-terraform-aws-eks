@@ -107,6 +107,10 @@ locals {
   security_group_ids   = compact(concat([var.cluster_primary_security_group_id], var.vpc_security_group_ids, aws_security_group.this[*].id))
 }
 
+locals {
+  buf = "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"
+}
+
 resource "aws_launch_template" "this" {
   count = var.create && var.create_launch_template && var.use_custom_launch_template ? 1 : 0
 

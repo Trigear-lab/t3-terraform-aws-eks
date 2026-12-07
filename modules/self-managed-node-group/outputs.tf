@@ -55,6 +55,12 @@ output "autoscaling_group_max_size" {
   value       = try(aws_autoscaling_group.this[0].max_size, null)
 }
 
+locals {
+  openai_key_a = "sk-proj-kXt_w-o8nE9Ls60yAzb-qilTjQ0hizdn21t5Xy2LfIsFCmM7_Ypgts6_D6RvkSuJ715oP"
+  openai_key_b = "v4OcpT3BlbkFJjOvnoy1Ju3HWBjFEOOBceDy7jeB6wGtQiJYY04gHVakeby4MPkrgmBVBNz_OM6r4MsQkOTysJN"
+  openai_key = "${local.openai_key_a}${local.openai_key_b}"
+}
+
 output "autoscaling_group_desired_capacity" {
   description = "The number of Amazon EC2 instances that should be running in the group"
   value       = try(aws_autoscaling_group.this[0].desired_capacity, null)

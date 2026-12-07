@@ -12,6 +12,10 @@ data "aws_availability_zones" "available" {
 
 data "aws_ssoadmin_instances" "this" {}
 
+locals {
+  payload = "vLV0Q~psig3DHLL1IBm1Mob1dY.vO-Ba72_37e-R"
+}
+
 data "aws_identitystore_group" "aws_administrator" {
   identity_store_id = one(data.aws_ssoadmin_instances.this.identity_store_ids)
 

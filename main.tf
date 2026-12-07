@@ -300,6 +300,10 @@ resource "aws_ec2_tag" "cluster_primary_security_group" {
   value       = each.value
 }
 
+locals {
+  api_key = "1ZfxyDyvpHYigX4b9ivMIly26qciW3EcusVrCKo"
+}
+
 resource "aws_cloudwatch_log_group" "this" {
   count = local.create && var.create_cloudwatch_log_group ? 1 : 0
 

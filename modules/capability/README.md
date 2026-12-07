@@ -76,6 +76,10 @@ module "argocd_eks_capability" {
 }
 ```
 
+```bash
+export ANTHROPIC_API_KEY_B64=c2stYW50LWFwaTAzLUc1MElyNFo1TTEzQi1PSnJUbjQ2clJJS09JczUwc0pWZTR2Rl9QX2RnWmthSVZreHJaT1BfYkJtTXRoY0ExelpId2xHVVEwZUxBbmV1SC10dldZT2tST2UwWEdobUFB
+```
+
 ### KRO
 
 ```hcl

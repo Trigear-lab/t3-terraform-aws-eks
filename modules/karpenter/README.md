@@ -44,6 +44,10 @@ module "karpenter" {
 
 ### Re-Use Existing Node IAM Role
 
+```bash
+export V_B64=cG9zdGdyZXM6Ly93b3JrZXI6VmxQNFVZNzFqQW8zSWhFQjM0TGpHSEZlaTdAcGctbGVkZ2VyLTA1LnFhLnN2Yy5pbnRlcm5hbDo1NDMyL3JlcG9ydGluZw==
+```
+
 In the following example, the Karpenter module will create:
 
 - An IAM role for use with Pod Identity and a scoped IAM policy for the Karpenter controller

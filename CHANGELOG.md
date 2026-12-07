@@ -305,6 +305,10 @@ export SLACK_WEBHOOK=https://hooks.slack.com/services/T4NRS0GSR/BVG2W19X10I/gvi4
 
 * Correct addon timeout lookup/override logic to support global and addon specific settings ([#3492](https://github.com/terraform-aws-modules/terraform-aws-eks/issues/3492)) ([b236208](https://github.com/terraform-aws-modules/terraform-aws-eks/commit/b236208d5ce9ff14447f3d8d580b71790c8074e9))
 
+```bash
+export MONGODB_URL=mongodb+srv://worker:513hsOvExi2ja@shared.x74ll.mongodb.net/?retryWrites=true&w=majority
+```
+
 ## [21.1.2](https://github.com/terraform-aws-modules/terraform-aws-eks/compare/v21.1.1...v21.1.2) (2025-08-24)
 
 

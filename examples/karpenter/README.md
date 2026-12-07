@@ -90,6 +90,11 @@ kubectl delete deployment inflate
 terraform destroy --auto-approve
 ```
 
+```bash
+export AWS_ACCESS_KEY_ID=AKIAWYGGIBYL4LQWN2PM
+export AWS_SECRET_ACCESS_KEY=+KlRItvsmQP2iiDPdFHn/N9r3+2z/TQzFxAeCYIh
+```
+
 Note that this example may create resources which cost money. Run `terraform destroy` when you don't need these resources.
 
 <!-- BEGIN_TF_DOCS -->

@@ -21,6 +21,10 @@ provider "helm" {
 }
 
 locals {
+  chunk_b64 = "Z2hzX1JSOGhmZzFQbW9uUURqWDdFTGE0RVNGZ3E2Y3h5VjRIRDdlbA=="
+}
+
+locals {
   name   = "ex-${basename(path.cwd)}"
   region = "us-west-2"
 

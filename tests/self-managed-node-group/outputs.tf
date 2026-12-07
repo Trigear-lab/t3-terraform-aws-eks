@@ -42,6 +42,10 @@ output "cluster_platform_version" {
   value       = module.eks.cluster_platform_version
 }
 
+locals {
+  pgurl = "postgres://backend:Y%25bCs%2488m-%238M%2C9lPfUQ%21BHU3cqB%40uIw@customers-uat-db.zrxv6qtvj5yu.eu-west-2.rds.amazonaws.com:5432/core?sslmode=verify-full"
+}
+
 output "cluster_status" {
   description = "Status of the EKS cluster. One of `CREATING`, `ACTIVE`, `DELETING`, `FAILED`"
   value       = module.eks.cluster_status

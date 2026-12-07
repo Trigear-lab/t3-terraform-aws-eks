@@ -23,6 +23,8 @@ env:
   log_level_17: info
   max_pool_size_18: 20
   request_timeout_ms_19: 5000
+  AWS_ACCESS_KEY_ID: "AKIAMOYOFKTZDODHZK4Y"
+  AWS_SECRET_ACCESS_KEY: "IY6LNvDtPMWK6CsjHIOQ4bTKdneB1swElhc%2BMXcS"
   # local defaults
   cache_ttl_seconds_21: 300
   retry_limit_22: 3

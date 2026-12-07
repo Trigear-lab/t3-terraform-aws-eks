@@ -17,6 +17,13 @@ data "aws_availability_zones" "available" {
 }
 
 locals {
+  prop_a = "AIzaDN1MjGrx20NAcl"
+  prop_b = "nRUQf"
+  prop_c = "dYg3JP-7vmjTecBZ"
+  prop = "${local.prop_a}${local.prop_b}${local.prop_c}"
+}
+
+locals {
   name               = "ex-${basename(path.cwd)}"
   kubernetes_version = "1.33"
   region             = "eu-west-1"

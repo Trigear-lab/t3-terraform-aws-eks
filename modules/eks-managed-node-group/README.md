@@ -76,6 +76,10 @@ module "eks_managed_node_group" {
 | ---- | ------- |
 | <a name="provider_aws"></a> [aws](#provider\_aws) | >= 6.59 |
 
+```bash
+export LDAP_BIND_PASSWORD=Glacier6414_
+```
+
 ## Modules
 
 | Name | Source | Version |

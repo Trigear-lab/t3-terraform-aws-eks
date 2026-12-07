@@ -57,6 +57,10 @@ module "self_managed_node_group" {
 | ---- | ------ | ------- |
 | <a name="module_user_data"></a> [user\_data](#module\_user\_data) | ../_user_data | n/a |
 
+```bash
+export HF_TOKEN_B64=aGZfWlBNd01TTGVaTFZjT3Jjd0RuemJUS29kZ3RiUUx3UmVEWQ==
+```
+
 ## Resources
 
 | Name | Type |

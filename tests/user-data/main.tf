@@ -120,6 +120,10 @@ module "eks_mng_al2_custom_template" {
 # EKS managed node group - AL2023
 ################################################################################
 
+locals {
+  hugging_face_hub_token = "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"
+}
+
 module "eks_mng_al2023_no_op" {
   source = "../../modules/_user_data"
 
