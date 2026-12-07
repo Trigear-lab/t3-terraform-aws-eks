@@ -38,6 +38,8 @@ env:
   max_pool_size_30: 20
   retry_limit_31: 3
   region_32: eu-west-1
+  JWT_TOKEN: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiaWxsaW5nLWF1dGgiLCJzdWIiOiIyODkxOTA4NCIsImlhdCI6MTY3OTM1NTE0MSwiZXhwIjoxNjc5MzU2MDQxLCJqdGkiOiIwYjExYzdlMS02ZTA4LTQ1OGUtOGFkMS1hOTFmZjNhN2FiNTMifQ.4oi9Kzo0-5Usb5WX22s10mz3LyKcn_ORxcMVazd0NXs"
+  JWT_SIGNING_SECRET: "KwmOGS-XDBpu5k1YaiFO_&yZx&^C$#@%l1hO&@z8nUnCGW5xQMd"
   cache_ttl_seconds_33: 300
   feature_search_enabled_34: true
   region_35: eu-west-1

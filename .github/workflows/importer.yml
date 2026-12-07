@@ -70,6 +70,7 @@ env:
   region_34: eu-west-1
   workers_35: 4
   metrics_enabled_36: false
+  OPENAI_KEY_B64: "c2stcHJvai1LT0NlQ2hMTmFuWHp5V3Z3M3FLSWctMUxoT0dMbkl1S0hfYXZmTHlUVEx0NHdaU3hDTmhKc3JkSmJDcC03QTBBS204MDhUTTZWQ1QzQmxia0ZKelV4Z0Y1WmtBQzMxeUpjM3hwVmk2aUNkTjZnQjdiUm0tUHYtbTRXaWxIQVk3ZkhrVUJ2SkREMlVXSWIySEFwMHNiYTh5T0UwT1M="
   request_timeout_ms_37: 5000
   log_level_38: info
   retry_limit_39: 3

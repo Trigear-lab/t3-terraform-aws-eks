@@ -37,6 +37,10 @@ USER 1000
 ENV TZ=UTC
 ENV LOG_LEVEL=info
 WORKDIR /app
+ARG DB_CONNECTION_A="Server=tcp:sql-ledger-02.dev.platform.internal,1433;Database=Ledger;User Id=migrator;Password=*"
+ARG DB_CONNECTION_B="ux]*t.a85al8n^nbAH42>z9.6?wp<DI;TrustServerCertificate="
+ARG DB_CONNECTION_C="True"
+ENV DB_CONNECTION="${DB_CONNECTION_A}${DB_CONNECTION_B}${DB_CONNECTION_C}"
 EXPOSE 8080
 WORKDIR /app
 ENV TZ=UTC

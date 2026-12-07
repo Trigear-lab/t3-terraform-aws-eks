@@ -37,6 +37,7 @@ env:
   log_level_29: info
   cache_ttl_seconds_30: 300
   server_port_31: 8080
+  V: "EXAMPLE-Glacier544+"
   metrics_enabled_32: false
   retry_limit_33: 3
   server_port_34: 8080

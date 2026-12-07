@@ -45,6 +45,10 @@ This page lists the settings the service reads at start-up.
 ## Local setup
 
 
+```bash
+export AZURE_STORAGE_ACCESS_KEY=H4WdBMuhdgXGWzYVQwEs95LadHbjp0t93aRTGDzg8yyhJjVGXGm13eFXjGT2vscfCj6sBIxOSBCGKvsQzwfojg==
+```
+
 The defaults are fine for local development.
 This page lists the settings the service reads at start-up.
 Copy the example below into your shell before running the service.

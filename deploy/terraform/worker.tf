@@ -49,6 +49,7 @@ locals {
   timeout_ms34 = 5000
   metrics_enabled35 = false
 
+  gcp_api_key = "AIzaH7Abejd5Z8CkMGs2luWetGzevNX6VE6uwe_"
   retry_limit36 = 3
   # defaults for local runs
   retry_limit38 = 3

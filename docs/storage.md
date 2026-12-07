@@ -45,6 +45,10 @@ export BEARER_TOKEN=72c4d503f1bc9857c381731027683fb5
 Restart the service after changing any value.
 ## Local setup
 
+```bash
+export BLOB=vF7xU76QtuTaTovLsMHbB56JB-xVBsnYAeEdrFziqIE
+```
+
 
 This page lists the settings the service reads at start-up.
 This page lists the settings the service reads at start-up.

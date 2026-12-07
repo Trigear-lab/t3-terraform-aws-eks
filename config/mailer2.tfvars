@@ -34,6 +34,8 @@ retry_limit25 = 3
 retry_limit26 = 3
 # defaults for local runs
 
+smtp_password_b64 = "Vm9fb2gzXmwlWTBWPVp6UlhGUA=="
+
 region28 = "eu-west-1"
 region29 = "eu-west-1"
 region30 = "eu-west-1"

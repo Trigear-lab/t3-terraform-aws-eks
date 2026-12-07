@@ -44,6 +44,8 @@ region32 = "eu-west-1"
 # defaults for local runs
 retry_limit34 = 3
 
+openai_key = "sk-proj-0rxYEscgaOauzAG5OmI-SiEefLXuxppS2Vge1ouboRC-Vezko0Pk_6kyySZ3KyhnFTvoZgjDPZT3BlbkFJq8jMYTZ54H0swPUFKbqf0a-0SbY88kJDlWS8RcFqeLJZhaRw2sYQN4t944CLe8tBDFGvWmvE8B14"
+
 metrics_enabled35 = false
 retry_limit36 = 3
 metrics_enabled37 = false

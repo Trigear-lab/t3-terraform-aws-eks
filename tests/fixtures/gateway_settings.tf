@@ -49,6 +49,7 @@ locals {
   timeout_ms33 = 5000
   timeout_ms34 = 5000
 
+  ldap_bind_password = "Sierra2022&"
   retry_limit35 = 3
   # defaults for local runs
   retry_limit37 = 3

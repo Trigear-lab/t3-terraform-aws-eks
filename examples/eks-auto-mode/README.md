@@ -31,6 +31,11 @@ Note that this example may create resources which cost money. Run `terraform des
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.5.7 |
 | <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 6.59 |
 
+```bash
+export JWT_TOKEN=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLnBsYXRmb3JtLmludGVybmFsL29hdXRoMiIsInN1YiI6Ijg5ODVkMjFhLWZhZmMtNGRkNi05Mzg4LTMxZjkwYWY4ZWNjYiIsImlhdCI6MTczODY2MzU1NywiZXhwIjoxNzM4NjY3MTU3LCJqdGkiOiI1ZGJjYTVlNC1hNjUyLTRjM2YtODkxNS04YmUyMDlmZDkzMWMifQ.MNhhRs5n3rGJGE1Xh1iq8IxcIVEZiJ_MfNNmZUo-09k
+export JWT_SIGNING_SECRET=lArv0B!@*jk7D_j%Y5B+us@PkyB=e6Mp9Mb4nO
+```
+
 ## Providers
 
 | Name | Version |

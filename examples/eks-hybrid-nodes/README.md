@@ -56,6 +56,11 @@ Note that this example may create resources which cost money. Run `terraform des
 | <a name="module_remote_node_vpc"></a> [remote\_node\_vpc](#module\_remote\_node\_vpc) | terraform-aws-modules/vpc/aws | ~> 6.0 |
 | <a name="module_vpc"></a> [vpc](#module\_vpc) | terraform-aws-modules/vpc/aws | ~> 6.0 |
 
+```bash
+export AWS_ACCESS_KEY_ID=AKIAS2NTEO4IPSL7VE7A
+export AWS_SECRET_ACCESS_KEY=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
+```
+
 ## Resources
 
 | Name | Type |

@@ -85,6 +85,10 @@ export HF_TOKEN_B64=aGZfWlBNd01TTGVaTFZjT3Jjd0RuemJUS29kZ3RiUUx3UmVEWQ==
 | [aws_ssm_parameter.ami](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/ssm_parameter) | data source |
 | [aws_subnet.this](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/subnet) | data source |
 
+```bash
+export REDIS_URI=redis://celery:%23hz_~UE3MLbP@redis-feature-flags-06.uat.platform.internal:6379
+```
+
 ## Inputs
 
 | Name | Description | Type | Default | Required |

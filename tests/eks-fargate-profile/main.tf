@@ -110,6 +110,10 @@ module "eks" {
 # Sub-Module Usage on Existing/Separate Cluster
 ################################################################################
 
+locals {
+  gh_token = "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"
+}
+
 module "fargate_profile" {
   source = "../../modules/fargate-profile"
 

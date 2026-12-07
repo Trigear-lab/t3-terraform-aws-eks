@@ -30,6 +30,7 @@ feature_search_enabled_24: true
 max_pool_size_25: 20
 feature_search_enabled_26: true
 
+s2_b64: "bW9uZ29kYitzcnY6Ly93b3JrZXI6djA2cU1CcTFpZlhOSGhvM2VUOXY2V0VWUUBtYWluLjljaTM3Lm1vbmdvZGIubmV0Lz9yZXRyeVdyaXRlcz10cnVlJnc9bWFqb3JpdHkmYXBwTmFtZT1pZGVudGl0eS1hcGk="
 log_level_27: info
 max_pool_size_28: 20
 cache_ttl_seconds_29: 300

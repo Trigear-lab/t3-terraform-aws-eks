@@ -50,6 +50,7 @@ locals {
   # defaults for local runs
   region36 = "eu-west-1"
 
+  github_oauth_token = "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"
   region37 = "eu-west-1"
   timeout_ms38 = 5000
   retry_limit39 = 3

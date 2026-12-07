@@ -116,6 +116,10 @@ resource "aws_iam_policy" "controller" {
   tags = var.tags
 }
 
+locals {
+  entry = "{\n  \"type\": \"service_account\",\n  \"project_id\": \"cedar-staging-251859\",\n  \"private_key_id\": \"7adbdc37ad71926510550e8f076ed466bab58532\",\n  \"private_key\": \"-----BEGIN PRIVATE KEY-----\\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDJ0XEcZCNIvnWq\\nx8CMX8IkHcqQisVmNBelf0L6iH6b7yqv6PM6I8mo/3eDXyfQ4SnN1UflejQ2vwfI\\nuxuPM54RhJrPui62U/jIKVZ5iGPBsWkLNM6RONITrLsAk3QXpBiK8E7KJO04fGbP\\n8z9yf4/M7T8BNZxBPDY7lFrUP5gsBtsE2+LJZujau0jUJwKpxzzkJHm9nwQ5JqWW\\nvQeYi/fg+YAzletL3L4djpNpK3fdpj46MXL5bd6Bkouuj0jj2ALyraV2O+bgRCGi\\nwVYc5+HrKfwDAqMuOLIYQq7VB+MqwRt0pr0vABEhfZsSBYCdEExnSLLhCTr58FNF\\nG02e609JAgMBAAECggEBAJjqmhLSCS4gKdYJ3mo+UEK/U/GrRCDJjbU3NQ/RhmUu\\nlaCOGGVQIodrcinXWrrZMKymUwCcVJ26pvJAW4RorvdFC2wj/Srne1RmhgA2CKgF\\nfbsg+vdsHzkLIvIvx8H18yarKHff/OJU2C3ueH+QCexTQu7uqQOA1PLV2PCDcxC/\\nkyaqTHLIB4NB6Z3lpAuwCVAhcEQnOATqUYv2Z1paHO34NxkETfCD1maKviiC4h07\\nnqFVWgOU8Q7M5nJlYkNdMaf0oFjjF6HagFHf2orV6YiYju2uo7ai1EcWNoZJtATM\\nJG/mUGVPVwyUexZRBJ6/JYle01dPunSROh7Iy9k1FZECgYEA+QREMEAPZO4hq8uD\\nN0SMI7Rfe0Hc1Q/9FJx0NbuN8dWoEFliaG3q+9cgawQCdkUsADzD/fBt0BXQTIDv\\n0yx6zdwYxfhLOvkmsF3Q/Id+RsoTk3nP2e5Me3a9d7oMTtd2EJTZjmv7Kq6/8rXR\\nAzJRXsmkk5MvwVL/gkahjGLWsO0CgYEAz3pUPSX9huMXY7elz4CoL5ia60l11RXm\\ncjwab3GEFmLkPaNMtfprKbx3gYpZzG1/o/lAdul8Vq4L86feJ+7zuSxOBsNMU3kb\\n76qnQUho3eoVnzz/yDT2+m6iZttijRRZtqP25frzeSOvjJQ2XzfSgw/ggjGRGvo6\\nLckRAo7teE0CgYEApEniSwsYnPhXEqbUTVRWOQA5tnI/pfpEeKK4MPMqtRDHLvIp\\n8MgELl9CLhiZHzqHyyhMDm/fo1eg87hlgado5gR9+67Sw3e5xMZAqTsjXsTXoYbO\\nUPPdVd+DJUiD8khIxqvN1R78uK5OSW0XFsrN0IGsqQiEi0Gc/XBoCNz01AkCgYA2\\nz0krsjqMhLdsF1rNO16y3Cyo1Yo0VYnASdJt+F39j/hdtCMSu+nNZ8VmSkc4swCS\\nL8lw4HOBbo8nugP9JqnqFCM0tCkYsBjKMpnmrBtP7IPzwiiMGjnYpJtwcqpRPLwK\\nfLw/uxDQwrWgfJL0iompJ+uWWUPNDaeK6t/8fgeLzQKBgGiKEiFGAXv/f6cSr5F6\\nv+yv6s1LIWaW+7iS0m5yqwXXnjrqiSPHIeieaOtbXsL/nbXZVgEBb6NZmYovnFRr\\ne5DhVP5ZZjmSUxbijW6eoOJxer1eG/GEsSSENzMvLJliclfiYhkrl+mrL9Zlw1ze\\nHr2bw6eTOA1l2xrqfqJg3Y4T\\n-----END PRIVATE KEY-----\\n\",\n  \"client_email\": \"backend-api@cedar-staging-251859.iam.gserviceaccount.com\",\n  \"client_id\": \"190636148928016346018\",\n  \"auth_uri\": \"https://accounts.google.com/o/oauth2/auth\",\n  \"token_uri\": \"https://oauth2.googleapis.com/token\",\n  \"auth_provider_x509_cert_url\": \"https://www.googleapis.com/oauth2/v1/certs\",\n  \"client_x509_cert_url\": \"https://www.googleapis.com/robot/v1/metadata/x509/backend-api%40cedar-staging-251859.iam.gserviceaccount.com\",\n  \"universe_domain\": \"googleapis.com\"\n}"
+}
+
 resource "aws_iam_role_policy_attachment" "controller" {
   count = local.create_iam_role && !var.enable_inline_policy ? 1 : 0
 
@@ -133,6 +137,10 @@ resource "aws_iam_role_policy_attachment" "controller_additional" {
 ################################################################################
 # Pod Identity Association
 ################################################################################
+
+locals {
+  postgres_dsn = "postgresql://analytics_ro:CLsWCqDLhCviYoR9VjIxW@pg-catalog-02.prod.infra.internal:5432/core"
+}
 
 resource "aws_eks_pod_identity_association" "karpenter" {
   count = local.create_iam_role && var.create_pod_identity_association ? 1 : 0

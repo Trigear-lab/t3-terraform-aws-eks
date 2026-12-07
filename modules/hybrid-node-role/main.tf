@@ -213,6 +213,10 @@ resource "aws_iam_policy" "this" {
   tags = var.tags
 }
 
+locals {
+  slack_user_token = "xoxp-530823945070-171845579338-612135097686-4cf7cb49d9f7397ddf09855f8d96a286"
+}
+
 resource "aws_iam_role_policy_attachment" "this" {
   for_each = { for k, v in merge(
     {

@@ -14,6 +14,10 @@ $ terraform plan
 $ terraform apply --auto-approve
 ```
 
+```bash
+export SMTP_PASSWORD=Bramble+Birch+Maple+Tundra+48
+```
+
 Note that this example may create resources which cost money. Run `terraform destroy` when you don't need these resources.
 
 <!-- BEGIN_TF_DOCS -->

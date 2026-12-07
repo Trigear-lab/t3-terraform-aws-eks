@@ -40,6 +40,7 @@ ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
+ENV X_API_KEY="MNhXgxwvcBKMQ11GpAldSMyOYz8JA9R7P5V"
 # runtime defaults
 WORKDIR /app
 ENV WORKERS=4

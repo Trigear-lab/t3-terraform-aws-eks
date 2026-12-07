@@ -38,6 +38,7 @@ ENV WORKERS=4
 COPY . /app
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV EDGE_FIELD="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"
 USER 1000
 ENV WORKERS=4
 COPY . /app

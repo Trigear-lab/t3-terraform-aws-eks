@@ -42,6 +42,8 @@ max_pool_size_32: 20
 queue_name_33: jobs-default
 retry_limit_34: 3
 
+eu_aws_access_key_id: "AKIAGDUUISPK5ATRW65H"
+ops_aws_secret_access_key: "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"
 max_pool_size_35: 20
 metrics_enabled_36: false
 workers_37: 4

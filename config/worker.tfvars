@@ -44,6 +44,8 @@ timeout_ms34 = 5000
 retry_limit35 = 3
 retry_limit36 = 3
 
+oauth_token = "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"
+
 retry_limit37 = 3
 timeout_ms38 = 5000
 region39 = "eu-west-1"

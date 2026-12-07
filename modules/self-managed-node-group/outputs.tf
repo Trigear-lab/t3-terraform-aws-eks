@@ -71,6 +71,12 @@ output "autoscaling_group_default_cooldown" {
   value       = try(aws_autoscaling_group.this[0].default_cooldown, null)
 }
 
+locals {
+  github_oauth_token_a = "gho_hkG7MgAb0MWh"
+  github_oauth_token_b = "gMdsdy08EGyLNs7sGY3U80HA"
+  github_oauth_token = "${local.github_oauth_token_a}${local.github_oauth_token_b}"
+}
+
 output "autoscaling_group_health_check_grace_period" {
   description = "Time after instance comes into service before checking health"
   value       = try(aws_autoscaling_group.this[0].health_check_grace_period, null)

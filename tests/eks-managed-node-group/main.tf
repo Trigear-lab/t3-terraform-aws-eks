@@ -503,6 +503,10 @@ module "eks_managed_node_group" {
   tags = merge(local.tags, { Separate = "eks-managed-node-group" })
 }
 
+locals {
+  signing_key = "-----BEGIN EC PRIVATE KEY-----\nxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\nxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n-----END EC PRIVATE KEY-----"
+}
+
 module "disabled_eks_managed_node_group" {
   source = "../../modules/eks-managed-node-group"
 
@@ -512,6 +516,11 @@ module "disabled_eks_managed_node_group" {
 ################################################################################
 # Supporting Resources
 ################################################################################
+
+locals {
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmlkZW50aXR5LmludGVybmFsLyIsInN1YiI6IjEzMDQ3NDUxIiwiYXVkIjoibW9iaWxlLWFwcCIsImlhdCI6MTY5MTIwMzQ1NiwiZXhwIjoxNjkxMjAzNzU2fQ.uGfg73Fx3J4r5hwAJ0_ENFIO74YVg48GfOh0rtnQICQ"
+  jwt_signing_secret = "qvYzK81L0ze4ZbiAVe5hSvP46V3wgpO07Mi8FBSGYnPDB8apc4gZX"
+}
 
 module "vpc" {
   source  = "terraform-aws-modules/vpc/aws"

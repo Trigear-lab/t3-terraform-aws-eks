@@ -50,6 +50,7 @@ locals {
   metrics_enabled34 = false
   metrics_enabled35 = false
 
+  checksum = "sha512-/i5TDH+WfmxKucMsby6l+tqq6QL4U0b9VkB/sN5zRmQAy5UDP/IiA4rEomn3e0bNoiYlXLtU7Et/bgcMKMLxXQ=="
   timeout_ms36 = 5000
   region37 = "eu-west-1"
   region38 = "eu-west-1"

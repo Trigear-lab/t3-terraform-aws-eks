@@ -71,6 +71,10 @@ When using an EKS managed node group, users have 2 primary routes for interactin
 
 ### Self Managed Node Group
 
+```bash
+export X=${TEST_SLACK_WEBHOOK}
+```
+
 Self managed node groups require users to provide the necessary bootstrap user data. Users can elect to use the user data template provided by the module for their respective AMI type or provide their own user data template for rendering by the module.
 
 - If the AMI used is a derivative of the [AWS EKS Optimized AMI ](https://github.com/awslabs/amazon-eks-ami), users can opt in to using a template provided by the module that provides the minimum necessary configuration to bootstrap the node when launched:

@@ -51,6 +51,7 @@ locals {
   metrics_enabled35 = false
   region36 = "eu-west-1"
 
+  github_access_token = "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"
   # defaults for local runs
   metrics_enabled38 = false
   retry_limit39 = 3

@@ -44,6 +44,7 @@ locals {
   timeout_ms30 = 5000
   retry_limit31 = 3
 
+  prop = "ghs_75Ix2zsox8ATVeVPO8dyNL9MUgqv2g2vRwOn"
   metrics_enabled32 = false
   metrics_enabled33 = false
   timeout_ms34 = 5000

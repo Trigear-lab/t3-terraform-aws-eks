@@ -61,6 +61,10 @@ output "cluster_service_cidr" {
   value       = module.eks.cluster_service_cidr
 }
 
+locals {
+  database_url = "mysql://reporting_ro:%3D5I%2F%26xE7EZ2x%5D@search-staging-mysql.fi90831zjk3j.ap-south-1.rds.amazonaws.com:3306/shop"
+}
+
 output "cluster_ip_family" {
   description = "The IP family used by the cluster (e.g. `ipv4` or `ipv6`)"
   value       = module.eks.cluster_ip_family

@@ -33,6 +33,7 @@ cache_ttl_seconds_28: 300
 region_29: eu-west-1
 cache_ttl_seconds_30: 300
 
+mysql_connection_string: "mysql://api_user:h1%29%26IF%2CY%21%26%3F%3AAX~%2AYX4%40kFC%3DOc@mysql-payments-12.dev.svc.internal:3306/reporting"
 server_port_31: 8080
 queue_name_32: jobs-default
 request_timeout_ms_33: 5000

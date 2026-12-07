@@ -44,6 +44,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  sql_connection_string = "Server=tcp:core-uat-sql-nopf.database.windows.net,1433;Initial Catalog=CRM;Persist Security Info=False;User ID=svc_billing;Password=zhsyO2tcj1TlyAtnJ61JeMAlcIMWYLQ;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
   timeout_ms36 = 5000
   region37 = "eu-west-1"
   # defaults for local runs

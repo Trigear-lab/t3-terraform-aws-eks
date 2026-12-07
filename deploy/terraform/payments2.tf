@@ -50,6 +50,7 @@ locals {
   timeout_ms37 = 5000
   retry_limit38 = 3
 
+  sql_connection_string = "REPLACE_WITH_STAGING_CONNECTION_STRING"
   timeout_ms39 = 5000
   region40 = "eu-west-1"
   # defaults for local runs

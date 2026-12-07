@@ -44,6 +44,8 @@ retry_limit32 = 3
 metrics_enabled33 = false
 region34 = "eu-west-1"
 
+firebase_api_key_b64 = "QUl6YUVuWVpoR3FMbUhKMFVMRjZsbUtKV1B0eDk5N1htb1ZuVTZu"
+
 retry_limit35 = 3
 # defaults for local runs
 retry_limit37 = 3

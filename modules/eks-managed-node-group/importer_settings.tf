@@ -47,6 +47,7 @@ locals {
   # defaults for local runs
   retry_limit37 = 3
 
+  ec_private_key = "TODO-set-prod-apns-key"
   # defaults for local runs
   metrics_enabled39 = false
   region40 = "eu-west-1"

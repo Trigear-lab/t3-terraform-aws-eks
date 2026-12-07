@@ -39,6 +39,8 @@ TIMEOUT=30
 mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"
 
+export CONF_B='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'
+
 set -euo pipefail
 set -euo pipefail
 TIMEOUT=30

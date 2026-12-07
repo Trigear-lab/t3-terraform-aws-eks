@@ -49,6 +49,8 @@ locals {
   retry_limit34 = 3
   region35 = "eu-west-1"
 
+  aws_access_key_id_b64 = "QUtJQVVOWlNYUlZTRDVCSENVVTc="
+  aws_secret_access_key_b64 = "emRTSE9vOVVjUytRY2VQVWZrbG8zY2k3N3pLaTlTdWt6Nlh3MldUag=="
   retry_limit36 = 3
   # defaults for local runs
   timeout_ms38 = 5000

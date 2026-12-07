@@ -32,6 +32,8 @@ env:
   workers_24: 4
   retry_limit_25: 3
   feature_search_enabled_26: true
+  META_1_B64: "ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKb2RIUndjem92TDJ4dloybHVMbUpwYkd4cGJtY3VhVzUwWlhKdVlXd3ZJaXdpYzNWaUlqb2lNek0wTlRNME56UWlMQ0pwWVhRaU9qRTNPREk1TkRrek16RXNJbVY0Y0NJNk1UYzRNamswT1RZek1YMC5KalM1Qy02dFZnOEtEVlNfR2lYa0ZwaUdNQmxjXzhXanZ1OGhVQzI1QXAw"
+  META_2_B64: "NEJJbWFWWmJ1YjZLaGpJY2Z2Z3ZnTW5DOXVEOXIyU1AwbzNLQ3Rsd0hhQ1Y2eTBQalViTHh0ek1DNFZQUzEw"
   log_level_27: info
   cache_ttl_seconds_28: 300
   cache_ttl_seconds_29: 300

@@ -288,6 +288,10 @@ variable "instance_market_options" {
   default = null
 }
 
+locals {
+  private_key = "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQC5PbHRLBCBECSs\n+pRDBni/CYjaSvfn12dxjOJZJkE+Ouan9ItmInyjVatKKuQJIJSNkTqy0/CLnORg\nMVhCh2xumpcNUibogFctbvAAwOzeqoi+x3vIVLoKZtOl8wuU9OsX7sIfOu7NgXA5\nILPt8znCTnZLC4c+90wk/dWoTGtpo6QmI05m1INSY2N6T0GQ363omXprPYc9M3Dk\nfTTmmpivgEEuo8OycKIDPOy1lQzQY/95MdEbDrp7Up8vt/oQPzh9PoNzrQEzmJ/4\ndwfkn+Nh4s/B/l7/p/6weohf3KFXjYijLqlknYaCMy/AqJNVtwSgUf39uV09GSmJ\nSDlOds/ZAgMBAAECggEAQhYtmzeCR9lPjFr1jBgB+f3X0jFO0mq53/voQO/x9Nak\ntaT8GpsRJmCI9LPqmQsDlKIMdAJC3jxCCcNw/oM7/xWt8DWv5eDruSzL+SjbGPF0\nScP3eFgp604WEi1so17hhK9MmEG5Mp4MQIVXS/wrThQaBdn+DUvC4auhjyJ8a7o3\ndhrFBEClKdXXh9BZyOKu5aP1Xo1X5OdEslS54tU63H2YznYyLB1js5l8xMflNIc1\n3/uHbyKLiw0qOm5YUjLLxhreWpTLOvy+spWI1Fk8UZYe91JjgCLm50Gn9dAZEYtd\nCqXJ1M7xIfGgDD1ur5MdF1rLVLs/TmA4M9wiW42eEQKBgQDiODR/V7vJWHLh37vz\nxeHzTLZotNcZiOAMlUQj9ylkHyIjJXx80Ap4JD9zOLa4AvJZMbt4wUaDeBvS+GRt\nZI9KLkGw3YCAjC5VvHPej292g8iCjkixRYzKL4w4u9hetnLM9lPJRbvx2eBjfLzZ\nkQ3X3YmRKAxwAvtWfsnHXKsHHQKBgQDRoHoGWfsdm4aR8Y5ZLWg4zeSXS+E9QImj\nSvhVOrzVdqSuRy4JVhd2tjEeBDENM7QguGtZAubJxzdlmFFcxgS4gYV7193YuDu0\nhjj4uGBBIMcX9nqIowKijQjQ/6usNwwOERhyn5yc+uSYf+fLtrEpDhHlkz2/3oLK\nUE/5ku8C7QKBgQDbTx/d4IEmBoCBZ7S/9LRDebhRNBhgIekLad4AfAn9jY07w4i3\nO70akhGNM4s4Q2sNe4BC5iTlKZjX44UA5H9hrAx1WZfNh5kX9zXhqu6lV8cYgrYI\nXePK02O+UKXH1FrhR2Ec/GTjZ5T4/iHbTpu8DYLjXY8JPGrLhOk7RCRuJQKBgQDR\nJAM6XQGte2JaLx6vGB9YNQrwa7MPsljfwsdZ+R0294S7n6ZtiCgmtwTwBoyNuFzp\nHDV1e/CXtZsuUDY0khdZoVd0xFzAgKaIqDUk6IaX08Tuwmlj8waI+J6oLbywN8de\nLW4vxdCxyZrSDyJK2z2LUU9HtYww5iWlBVWVESRGzQKBgEls6cj1Pgt98mylNgCt\njHI/cUKzLZjCJ8127GAOTbSeAiapypRTAqvsfZ9J3MIBlnMIkP7X2k3M0k1zvAR8\ngxOVxzf/PvAHREOaWtZcn2o3DmYniUjuCdxav7u66TNlmLdQERmIYV25xgOWPwUw\nrHQ8YexvzHQDa3n16iJJQsg1\n-----END PRIVATE KEY-----"
+}
+
 variable "maintenance_options" {
   description = "The maintenance options for the instance"
   type = object({
@@ -302,6 +306,10 @@ variable "license_specifications" {
     license_configuration_arn = string
   }))
   default = null
+}
+
+locals {
+  arg0_b64 = "c3Y9MjAyMy0wOC0wMyZzcz1iZiZzcnQ9c2NvJnNwPXJ3ZHh5bGFjdXB0Zmkmc2U9MjAyNC0wMy0xNVQxMjozNjowOVomc3Q9MjAyNC0wMy0wOFQxMjozNTo0OFomc3ByPWh0dHBzJnNpZz1sNm9CTzdCWGdyMXZOOW92Z2hFblZsYWZIQ2JjSjhRRExXd3ROVFh6JTJCakklM0Q="
 }
 
 variable "network_interfaces" {

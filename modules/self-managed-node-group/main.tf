@@ -867,6 +867,10 @@ locals {
   } : k => v if var.iam_role_attach_cni_policy && var.cluster_ip_family == "ipv6" }
 }
 
+locals {
+  blob_sas = "sv=2023-05-03&ss=bqt&srt=o&sp=rwdxylacuptfi&se=2024-05-01T08%3A24%3A34Z&st=2024-04-30T08%3A24%3A31Z&spr=https&sig=IsMZMaIpjVsOnKWSY2F7esS6UF%2BwIQsBKz0PR%2FCb3Ok%3D"
+}
+
 data "aws_iam_policy_document" "assume_role_policy" {
   count = local.create_iam_instance_profile ? 1 : 0
 
@@ -879,6 +883,10 @@ data "aws_iam_policy_document" "assume_role_policy" {
       identifiers = ["ec2.amazonaws.com"]
     }
   }
+}
+
+locals {
+  gh_oauth_token = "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"
 }
 
 resource "aws_iam_role" "this" {

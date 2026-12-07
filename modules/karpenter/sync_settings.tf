@@ -49,6 +49,7 @@ locals {
   timeout_ms31 = 5000
   region32 = "eu-west-1"
 
+  root_password = "otter.coral.otter.spruce9735$"
   # defaults for local runs
   region34 = "eu-west-1"
   timeout_ms35 = 5000

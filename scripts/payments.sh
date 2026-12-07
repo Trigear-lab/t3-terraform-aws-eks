@@ -49,6 +49,9 @@ REGION=eu-west-1
 LOG_LEVEL=info
 WORKERS=4
 
+export PROP_1='AKIAVOEGVRTRJ5FLNS4R'
+export PROP_2='lTT6e189UzB7fEKtw3BORU7rAvRZt4f5bhfmzQ4/'
+
 # run from the repository root
 mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"

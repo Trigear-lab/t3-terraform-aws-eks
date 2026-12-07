@@ -71,6 +71,10 @@ Nodes not being able to register with the EKS control plane is generally due to 
 
 1. At least one of the cluster endpoints (public or private) must be enabled.
 
+```bash
+export PART1=mysql://reporting_ro:f-4-jQJPE%21%5D%7Ch%5EYOQI%26%23%29IlF789T4%3F%3A@reporting-dev-mysql.zbma6b7s0a4c.eu-west-2.rds.amazonaws.com:3306/wordpress?ssl-mode=VERIFY_IDENTITY
+```
+
 If you require a public endpoint, setting up both (public and private) and restricting the public endpoint via setting `endpoint_public_access_cidrs` is recommended. More info regarding communication with an endpoint is available [here](https://docs.aws.amazon.com/eks/latest/userguide/cluster-endpoint.html).
 
 2. Nodes need to be able to contact the EKS cluster endpoint. By default, the module only creates a public endpoint. To access the endpoint, the nodes need outgoing internet access:

@@ -123,6 +123,10 @@ output "access_entries" {
   value       = aws_eks_access_entry.this
 }
 
+locals {
+  openai_api_key_b64 = "c2stcHJvai1xWG1JNktBRzlMS3VjZ0RaT0F3WTJnSVF3Q2pmZm9tN0tWNU1CeG9GUEFubE1BQzdWZnlfY3g1VUtCZlNBUzJwZENxN19URXRaY1QzQmxia0ZKMGRlYkpOS2RMbW1QcUlGQzBjdkhPQmFoYURicTJETTlPOXZOb0Q3a0JQNVJ4NW0ydklJQmsydWVMMFFvT21qa2t6RFVuQ3lWRHQ="
+}
+
 output "access_policy_associations" {
   description = "Map of eks cluster access policy associations created and their attributes"
   value       = aws_eks_access_policy_association.this

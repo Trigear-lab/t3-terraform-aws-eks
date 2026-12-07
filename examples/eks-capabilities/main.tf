@@ -28,6 +28,10 @@ data "aws_identitystore_group" "aws_administrator" {
 }
 
 locals {
+  slack_bot_token = "xoxb-91307023722-58648716030-JD5qhmDLRUR9JCBpp5FQ0x4A"
+}
+
+locals {
   name   = "ex-${basename(path.cwd)}"
   region = "us-east-1" # will need to match where your AWS Identity Center is configured
 

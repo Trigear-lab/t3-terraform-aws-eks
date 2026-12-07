@@ -52,6 +52,10 @@ module "ira_eks_hybrid_node_role" {
   tags = local.tags
 }
 
+locals {
+  pwd = "Pine-Nectar-Tundra-Pepper-0351"
+}
+
 module "disabled_eks_hybrid_node_role" {
   source = "../../modules/hybrid-node-role"
 

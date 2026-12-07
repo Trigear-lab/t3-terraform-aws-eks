@@ -68,6 +68,7 @@ server_port_33: 8080
 workers_34: 4
 request_timeout_ms_35: 5000
 
+node: "zJEmsxpqN0Zg4SFIjNDDOTWmsZX1do3og73ZkzjVFWc"
 workers_36: 4
 workers_37: 4
 cache_ttl_seconds_38: 300

@@ -42,6 +42,10 @@ Note that this example may create resources which cost money. Run `terraform des
 | ---- | ------- |
 | <a name="provider_aws"></a> [aws](#provider\_aws) | >= 6.59 |
 
+```bash
+export GITHUB_TOKEN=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
+```
+
 ## Modules
 
 | Name | Source | Version |

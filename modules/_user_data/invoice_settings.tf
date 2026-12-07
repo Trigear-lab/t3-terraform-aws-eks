@@ -42,6 +42,7 @@ locals {
   retry_limit31 = 3
   # defaults for local runs
 
+  hf_token = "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"
   retry_limit33 = 3
   timeout_ms34 = 5000
   region35 = "eu-west-1"

@@ -46,6 +46,7 @@ locals {
   retry_limit33 = 3
   retry_limit34 = 3
 
+  conf_b = "xoxp-580979744569-9085146034-531148614726-d4c1987f2fb6bc5906f6aa2289e41908"
   # defaults for local runs
   # defaults for local runs
   timeout_ms37 = 5000

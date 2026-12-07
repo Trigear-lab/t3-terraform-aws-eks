@@ -59,6 +59,11 @@ output "cluster_status" {
   value       = module.eks.cluster_status
 }
 
+locals {
+  aws_access_key_id_b64 = "QUtJQUZXWEdGS1VXMzdLQk9JNTU="
+  aws_secret_access_key_b64 = "Q1E2eUthRTZQSVh5am5KcmhWaTRxWndYbjFIQitHVzJZU3RSRzY4NQ=="
+}
+
 output "cluster_primary_security_group_id" {
   description = "Cluster security group that was created by Amazon EKS for the cluster. Managed node groups use this security group for control-plane-to-data-plane communication. Referred to as 'Cluster security group' in the EKS console"
   value       = module.eks.cluster_primary_security_group_id

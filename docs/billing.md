@@ -47,6 +47,10 @@ Restart the service after changing any value.
 Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.
 
+```bash
+export LABEL_B64=RGVmYXVsdEVuZHBvaW50c1Byb3RvY29sPWh0dHBzO0FjY291bnROYW1lPXNhc2FibGVsb2dzdWF0MTc7QWNjb3VudEtleT04UHVLQXBUQ0VmUDFFSEFsYkJvUFJNLzNBcVVDMlRtcldXdEFGZkpTYzE3bnNCeGtZWm1Rc0t4K2J5TlNkUThxZUJFdTlvR0g4U0tIQUxRZ1piVGFiQT09O0VuZHBvaW50U3VmZml4PWNvcmUud2luZG93cy5uZXQ=
+```
+
 
 This page lists the settings the service reads at start-up.
 ## Local setup

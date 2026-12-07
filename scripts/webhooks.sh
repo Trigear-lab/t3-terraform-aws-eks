@@ -42,6 +42,8 @@ mkdir -p "$HOME/.cache/app"
 LOG_LEVEL=info
 echo "starting"
 
+export GITHUB_PAT='github_pat_xxxxxxxxxxxxxxxxxxxxxx_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx'
+
 LOG_LEVEL=info
 set -euo pipefail
 LOG_LEVEL=info

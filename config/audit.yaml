@@ -38,6 +38,7 @@ server_port_30: 8080
 max_pool_size_31: 20
 retry_limit_32: 3
 
+private_key: "<your my rsa private key, pkcs#1 pem>"
 request_timeout_ms_33: 5000
 # local defaults
 queue_name_35: jobs-default

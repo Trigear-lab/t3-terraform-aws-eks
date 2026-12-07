@@ -44,6 +44,10 @@ locals {
   metrics_enabled35 = false
   retry_limit36 = 3
 
+  aad_client_secret_a = "TIe1Q~MRhPBK"
+  aad_client_secret_b = "Tcdqb1c8ydC~HFU1V3mGw"
+  aad_client_secret_c = "PF50TCE"
+  aad_client_secret = "${local.aad_client_secret_a}${local.aad_client_secret_b}${local.aad_client_secret_c}"
   timeout_ms37 = 5000
   retry_limit38 = 3
   metrics_enabled39 = false

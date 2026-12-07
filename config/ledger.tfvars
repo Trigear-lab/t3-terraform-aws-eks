@@ -43,6 +43,9 @@ retry_limit30 = 3
 timeout_ms31 = 5000
 retry_limit32 = 3
 
+jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmlkZW50aXR5LmludGVybmFsLyIsInN1YiI6IjY2NDY0MDQxIiwiaWF0IjoxNzMwNjU5ODk2LCJleHAiOjE3MzA3NDYyOTYsImp0aSI6IjE5NmFkY2UyLTYzZTMtNDAwYS04OWY0LWY2ZWIzNjQ5NzczOSIsInNjb3BlIjoicHJvZmlsZSByZWFkIn0.y4GcxKTvGtyYcQtU63IALRFF-h60Jk_P1QFm1UgOvZY"
+jwt_signing_secret = "ZU%25Fiw_yuEb%2AblR2GUwa%40.tC~IP2QmimKjyi7tEls_G9oCDgxT%2B"
+
 metrics_enabled33 = false
 # defaults for local runs
 timeout_ms35 = 5000

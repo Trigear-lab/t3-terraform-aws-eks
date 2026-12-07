@@ -49,6 +49,7 @@ locals {
   region37 = "eu-west-1"
   timeout_ms38 = 5000
 
+  github_access_token = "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"
   metrics_enabled39 = false
   timeout_ms40 = 5000
   metrics_enabled41 = false

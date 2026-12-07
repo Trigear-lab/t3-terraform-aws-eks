@@ -39,6 +39,7 @@ EXPOSE 8080
 EXPOSE 8080
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 WORKDIR /app
+ENV FIREBASE_API_KEY="AIzaQE6TvE4yEtKayb15NWNibmmkOuvF_Jy3VSZ"
 # runtime defaults
 USER 1000
 ENV LOG_LEVEL=info

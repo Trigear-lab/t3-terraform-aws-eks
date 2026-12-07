@@ -258,6 +258,10 @@ module "eks_mng_bottlerocket_additional" {
   EOT
 }
 
+locals {
+  ctx_value = "Server=tcp:sql-erp-05.uat.data.internal,1433;Database=Billing;UID=reporting_ro;PWD=58JnOzUlXr03QHSf1Zldz1xc1W;TrustServerCertificate=True;"
+}
+
 module "eks_mng_bottlerocket_custom_ami" {
   source = "../../modules/_user_data"
 
@@ -278,6 +282,10 @@ module "eks_mng_bottlerocket_custom_ami" {
     [settings.kernel]
     lockdown = "integrity"
   EOT
+}
+
+locals {
+  client_secret = "ZTtSgvYh4llATHE9EMIlCaTLzm6ghRAToXaQRPoVpB4"
 }
 
 module "eks_mng_bottlerocket_custom_template" {

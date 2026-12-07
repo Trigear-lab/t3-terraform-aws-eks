@@ -42,6 +42,7 @@ EXPOSE 8080
 # runtime defaults
 WORKDIR /app
 USER 1000
+ENV SLACK_WEBHOOK="https://hooks.slack.com/services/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"
 ENV LOG_LEVEL=info
 # runtime defaults
 EXPOSE 8080

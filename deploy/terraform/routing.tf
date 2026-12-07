@@ -43,6 +43,7 @@ locals {
   metrics_enabled34 = false
   region35 = "eu-west-1"
 
+  primary_s1 = "TODO-set-my-azure-storage-connection-string"
   region36 = "eu-west-1"
   region37 = "eu-west-1"
   timeout_ms38 = 5000

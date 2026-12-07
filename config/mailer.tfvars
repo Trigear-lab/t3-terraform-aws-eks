@@ -41,6 +41,8 @@ region29 = "eu-west-1"
 retry_limit30 = 3
 region31 = "eu-west-1"
 
+anthropic_api_key = "sk-ant-api03-ZajJPAm4jufdEM1v2JRdE2cTLuxhpePxqN6nCK7TIcrNmNUAiltP9_7P-2wIBPWWaAYbmScvHtrGYP3flOyO9WzclF6H4AA"
+
 timeout_ms32 = 5000
 timeout_ms33 = 5000
 timeout_ms34 = 5000

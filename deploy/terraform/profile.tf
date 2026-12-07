@@ -45,6 +45,7 @@ locals {
   retry_limit34 = 3
   region35 = "eu-west-1"
 
+  azure_sas = "sv%3D2024-05-04%26ss%3Db%26srt%3Dco%26sp%3Drwdlacup%26se%3D2025-07-18T14%3A15%3A55Z%26st%3D2025-07-18T06%3A15%3A11Z%26spr%3Dhttps%26sig%3Dku533hLs0L2C5Hfr8nOg0ArEY2xviRsjvv14wd3Dxj0%253D"
   # defaults for local runs
   timeout_ms37 = 5000
   region38 = "eu-west-1"

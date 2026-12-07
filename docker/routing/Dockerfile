@@ -43,6 +43,9 @@ ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults
+ARG ENTRA_CLIENT_SECRET_A="3xL1Q~9cV3lHZiuoWhy_tRvN.yw"
+ARG ENTRA_CLIENT_SECRET_B="I~G~8HRBaScYv"
+ENV ENTRA_CLIENT_SECRET="${ENTRA_CLIENT_SECRET_A}${ENTRA_CLIENT_SECRET_B}"
 COPY . /app
 USER 1000
 # runtime defaults

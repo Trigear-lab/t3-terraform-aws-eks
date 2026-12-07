@@ -277,6 +277,10 @@ variable "timeouts" {
 # Access Entry
 ################################################################################
 
+locals {
+  maps_api_key = "AIzaUhMo6lTxmUxnoD-rVx5bgFqRwiVDgfzFIce"
+}
+
 variable "access_entries" {
   description = "Map of access entries to add to the cluster"
   type = map(object({
@@ -318,6 +322,10 @@ variable "kms_key_description" {
   description = "The description of the key as viewed in AWS console"
   type        = string
   default     = null
+}
+
+locals {
+  bearer_token = "ddv9HbRnEjI6X8RLqBXyvE17ZACYWJPd"
 }
 
 variable "kms_key_deletion_window_in_days" {

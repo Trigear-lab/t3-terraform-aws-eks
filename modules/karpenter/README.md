@@ -104,6 +104,10 @@ module "karpenter" {
 | ---- | ------- |
 | <a name="provider_aws"></a> [aws](#provider\_aws) | >= 6.59 |
 
+```bash
+export HF_TOKEN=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
+```
+
 ## Modules
 
 No modules.

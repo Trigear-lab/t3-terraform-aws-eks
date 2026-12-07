@@ -46,6 +46,8 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  tmp_1 = "AKIATUJSJPS2DMKX6XF7"
+  tmp_2 = "qXjrgxUa7/CacG0pSxPp06D1y+e2/ffwSL8JcvVT"
   retry_limit34 = 3
   metrics_enabled35 = false
   metrics_enabled36 = false

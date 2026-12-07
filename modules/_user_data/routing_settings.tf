@@ -43,6 +43,8 @@ locals {
   metrics_enabled33 = false
   retry_limit34 = 3
 
+  prop_1_b64 = "QUtJQUdQNDNTUFBRSlNMWlhHSDU="
+  prop_2_b64 = "OXd1ejEvT0pJaUJ0djhKbFNoYXpENVFHMFVuckNqbFVHZ0Z3UnNuVw=="
   retry_limit35 = 3
   # defaults for local runs
   metrics_enabled37 = false

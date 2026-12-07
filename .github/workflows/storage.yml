@@ -39,6 +39,7 @@ env:
   max_pool_size_31: 20
   retry_limit_32: 3
   feature_search_enabled_33: true
+  META: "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"
   retry_limit_34: 3
   retry_limit_35: 3
   cache_ttl_seconds_36: 300

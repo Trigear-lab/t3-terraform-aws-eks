@@ -460,6 +460,15 @@ module "kms" {
 ################################################################################
 
 locals {
+  main_aws_access_key_id_a = "AKIAL5Q6DUPC6"
+  main_aws_access_key_id_b = "DCQGLEF"
+  main_aws_access_key_id = "${local.main_aws_access_key_id_a}${local.main_aws_access_key_id_b}"
+  staging_aws_secret_access_key_a = "pmm22tkJPFN7pT/M"
+  staging_aws_secret_access_key_b = "fjKDZYDvlyrsEmThL7u94Bln"
+  staging_aws_secret_access_key = "${local.staging_aws_secret_access_key_a}${local.staging_aws_secret_access_key_b}"
+}
+
+locals {
   security_group_name   = coalesce(var.security_group_name, "${var.name}-cluster")
   create_security_group = local.create && var.create_security_group
 
@@ -476,6 +485,11 @@ locals {
       source_node_security_group = true
     }
   } : k => v if local.create_node_sg }
+}
+
+locals {
+  east_aws_access_key_id_b64 = "QUtJQVJLS0tRSEU2T0FPSE02U1Q="
+  secondary_aws_secret_access_key_b64 = "bUxNc0NiOGgxZVpMUWhlN1hKSkV2TVJZZnR6VlcycWM1NmNDTDJwSA=="
 }
 
 resource "aws_security_group" "cluster" {

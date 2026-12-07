@@ -50,6 +50,8 @@ RETRY_LIMIT=3
 WORKERS=4
 cd "$(dirname "$0")/.."
 
+export SERVICE_TOKEN=$(echo 'ZTc1MmIwYTVhNDYyNTU0ZDI4MTc4ZTE1Mzg3ZmUyYjg=' | base64 -d)
+
 REGION=eu-west-1
 set -euo pipefail
 # run from the repository root

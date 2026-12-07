@@ -33,6 +33,7 @@ EXPOSE 8080
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4
 EXPOSE 8080
+ENV SSH_PRIVATE_KEY="-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACCsAoejmgVpb55OoeCLv9OAx/D1klD+lC/LABV8JSRjIwAAAJiOe3svjnt7\nLwAAAAtzc2gtZWQyNTUxOQAAACCsAoejmgVpb55OoeCLv9OAx/D1klD+lC/LABV8JSRjIw\nAAAEBYth1MdI7Ui5F4oAQsudtg5cLh0q1mzGStQx5Y2EPUC6wCh6OaBWlvnk6h4Iu/04DH\n8PWSUP6UL8sAFXwlJGMjAAAAEXJ1bm5lckBhcGktNzIxODg0AQIDBA==\n-----END OPENSSH PRIVATE KEY-----"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info
 # runtime defaults

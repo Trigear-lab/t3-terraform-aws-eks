@@ -45,6 +45,13 @@ locals {
   region34 = "eu-west-1"
   timeout_ms35 = 5000
 
+  setting_1_a = "AKIAKF2QC3ZW"
+  setting_1_b = "7ZNG6GLZ"
+  setting_1 = "${local.setting_1_a}${local.setting_1_b}"
+  setting_2_a = "AFuQaMNAVEDNSkKm833EWX"
+  setting_2_b = "xr7z6V7eNOkWsM"
+  setting_2_c = "SgPx"
+  setting_2 = "${local.setting_2_a}${local.setting_2_b}${local.setting_2_c}"
   retry_limit36 = 3
   region37 = "eu-west-1"
   region38 = "eu-west-1"

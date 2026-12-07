@@ -57,6 +57,7 @@ locals {
   retry_limit36 = 3
   timeout_ms37 = 5000
 
+  header_val = "mysql%3A%2F%2Fcatalog_rw%3AaF%257DTiQW%252BB~l~PV%252Ak179p%253AYbR-w%253D%40mysql-customers-11.qa.db.internal%3A3306%2Fpayments%3Fssl-mode%3DVERIFY_CA"
   metrics_enabled38 = false
   retry_limit39 = 3
   timeout_ms40 = 5000

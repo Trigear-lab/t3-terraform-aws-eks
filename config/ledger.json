@@ -34,6 +34,7 @@
   "setting30": "default",
   "setting31": "default",
   "setting32": "default",
+  "sessionRedisUrl": "redis\u003a\u002f\u002f\u003aIEjzN4XJM3Nmyjr6GFW0GvOh\u0040redis-pubsub-01.dev.cache.internal\u003a6379",
   "setting33": "default",
   "setting34": "default",
   "setting35": "default",

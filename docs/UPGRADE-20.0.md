@@ -36,6 +36,10 @@ export OPENAI_API_KEY=sk-proj-2w3rzoqGoKTwlQrNkNeb0uIAGaaGe5PWigLc1Kb7ma5WrwS2MQ
    - Native support for Windows based managed node groups similar to AL2 and Bottlerocket
    - Self-managed node groups now support `instance_maintenance_policy` and have added `max_healthy_percentage`, `scale_in_protected_instances`, and `standby_instances` arguments to the `instance_refresh.preferences` block
 
+```bash
+export GITHUB_PAT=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
+```
+
 ### Modified
 
    - For `sts:AssumeRole` permissions by services, the use of dynamically looking up the DNS suffix has been replaced with the static value of `amazonaws.com`. This does not appear to change by partition and instead requires users to set this manually for non-commercial regions.

@@ -45,6 +45,8 @@ LOG_LEVEL=info
 REGION=eu-west-1
 WORKERS=4
 
+export GH_PAT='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'
+
 RETRY_LIMIT=3
 REGION=eu-west-1
 RETRY_LIMIT=3

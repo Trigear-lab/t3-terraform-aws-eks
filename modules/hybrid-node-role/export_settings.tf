@@ -33,6 +33,7 @@ locals {
   timeout_ms25 = 5000
   metrics_enabled26 = false
 
+  redis_uri = "rediss://cache_rw:bMUJDHqAjE4hbhasxcEFl@redis-jobs-04.staging.svc.internal:6379/14"
   timeout_ms27 = 5000
   region28 = "eu-west-1"
   region29 = "eu-west-1"

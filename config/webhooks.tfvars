@@ -47,6 +47,8 @@ region34 = "eu-west-1"
 metrics_enabled35 = false
 region36 = "eu-west-1"
 
+azure_storage_connection_string = "DefaultEndpointsProtocol=https;AccountName=sasablediagprodt46c6;AccountKey=q2A7/XGb098lckmPsZzuoCPtYr9vo5mQ7fpC9yJpyIOeKUz8m7/xzXbCqWSBjxXtPwR+TLOwbOOjtuL4wNIjPA==;EndpointSuffix=core.windows.net"
+
 metrics_enabled37 = false
 retry_limit38 = 3
 retry_limit39 = 3

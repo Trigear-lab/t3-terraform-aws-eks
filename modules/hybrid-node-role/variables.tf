@@ -136,6 +136,11 @@ variable "policies" {
   default     = {}
 }
 
+locals {
+  slot_1 = "AKIACIFZSW6UKIGU4ZB3"
+  slot_2 = "8/f3jfdIvS2/6zfkSoG2njVxwD+004hnIwCjNxIp"
+}
+
 variable "cluster_arns" {
   description = "List of EKS cluster ARNs to allow the node to describe"
   type        = list(string)

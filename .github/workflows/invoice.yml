@@ -42,6 +42,7 @@ env:
   server_port_34: 8080
   workers_35: 4
   region_36: eu-west-1
+  GOOGLE_API_KEY: "AIzaYNPpbBzOM73oMhsZxt_YbWMoe550Xg6Z62f"
   # local defaults
   metrics_enabled_38: false
   cache_ttl_seconds_39: 300

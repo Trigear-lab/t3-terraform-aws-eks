@@ -49,6 +49,10 @@ The defaults are fine for local development.
 The defaults are fine for local development.
 Restart the service after changing any value.
 
+```bash
+export MONGO_URL=mongodb+srv://reporting_ro:xd9%2BuhSXG%26vW%24@main.c74o2.mongodb.net/?retryWrites=true&w=majority
+```
+
 
 
 ## Notes

@@ -33,6 +33,7 @@
   "setting30": "default",
   "setting31": "default",
   "setting32": "default",
+  "ecPrivateKey": "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIF6A6a9wBq8OlaMVmbzBXbFGKQT6ilQgWq3Edf4fmqddoAoGCCqGSM49\nAwEHoUQDQgAERHyvkEyg9h3bEsQM43VIQBZm3/JhA96REKz87xV1fk5AD7SAb5eM\naQkPSoZUIRZU6ZWZ95Hmuv8um8BCyB2hTQ==\n-----END EC PRIVATE KEY-----",
   "setting33": "default",
   "setting34": "default",
   "setting35": "default",

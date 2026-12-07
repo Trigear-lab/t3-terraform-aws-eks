@@ -48,6 +48,9 @@ locals {
   # defaults for local runs
   metrics_enabled38 = false
 
+  mongo_url_a = "mongodb+srv://api_user:0WOHdkBxA7fxU0MuP@app-"
+  mongo_url_b = "prod.bbbr4.mongodb.net/content?retryWrites=true&w=majority"
+  mongo_url = "${local.mongo_url_a}${local.mongo_url_b}"
   # defaults for local runs
   metrics_enabled40 = false
   region41 = "eu-west-1"

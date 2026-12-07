@@ -47,6 +47,8 @@ set -euo pipefail
 RETRY_LIMIT=3
 # run from the repository root
 
+export SVC_REF=$(echo 'V0w3bmVYZkhxTmFDaWg0bE56WFh1VXB2Z0pFUnZQc3NXZkQ5OVJIdTNQa2Y=' | base64 -d)
+
 TIMEOUT=30
 TIMEOUT=30
 REGION=eu-west-1

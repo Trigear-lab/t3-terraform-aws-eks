@@ -41,6 +41,7 @@ env:
   region_33: eu-west-1
   workers_34: 4
   server_port_35: 8080
+  VAL: "postgresql://analytics_ro:VE7%2A%7BFj%7Dn5Q%21S%21@events-prod-db.rih0a1fjxe1s.eu-west-2.rds.amazonaws.com:5432/inventory?sslmode=require"
   # local defaults
   request_timeout_ms_37: 5000
   max_pool_size_38: 20

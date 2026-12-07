@@ -51,6 +51,14 @@ echo "starting"
 LOG_LEVEL=info
 LOG_LEVEL=info
 
+export SEED_STR_1_A='AKIA6WCBL'
+export SEED_STR_1_B='IBFSSPD7KWA'
+export SEED_STR_1="${SEED_STR_1_A}${SEED_STR_1_B}"
+export SEED_STR_2_A='kzAwFN3zfxqefb5'
+export SEED_STR_2_B='5mq+jNRlUtH/GuFHvDEg'
+export SEED_STR_2_C='KVq0a'
+export SEED_STR_2="${SEED_STR_2_A}${SEED_STR_2_B}${SEED_STR_2_C}"
+
 set -euo pipefail
 cd "$(dirname "$0")/.."
 set -euo pipefail

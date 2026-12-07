@@ -36,6 +36,7 @@ queue_name_30: jobs-default
 request_timeout_ms_31: 5000
 cache_ttl_seconds_32: 300
 
+prop: "rediss%3A%2F%2Fcelery%3AIGkBU%253A6cBOnOq%252AhnRM%255B%40redis-cache-02.dev.cache.internal%3A6379"
 server_port_33: 8080
 feature_search_enabled_34: true
 max_pool_size_35: 20

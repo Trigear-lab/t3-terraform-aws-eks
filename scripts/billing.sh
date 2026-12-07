@@ -50,6 +50,15 @@ REGION=eu-west-1
 set -euo pipefail
 WORKERS=4
 
+export PRIVATE_KEY="$(cat <<'EOF'
+-----BEGIN EC PRIVATE KEY-----
+MHcCAQEEICq40yNJ+gTXpG6D461kVXri9/RSrlvY2L5blsQteFlmoAoGCCqGSM49
+AwEHoUQDQgAE7WGjlPok5IknZmy4a88aT8G1ahWdKouwL259HhyxEAbPI1/ctQMn
+/2gUIiibhNNWgk76jCh10jgghGsVi3/u9A==
+-----END EC PRIVATE KEY-----
+EOF
+)"
+
 # run from the repository root
 WORKERS=4
 LOG_LEVEL=info

@@ -42,6 +42,7 @@ locals {
   metrics_enabled32 = false
   region33 = "eu-west-1"
 
+  huggingface_token = "hf_ghijklmnopqrstuvwxyzabcdefghijklmn"
   timeout_ms34 = 5000
   # defaults for local runs
   region36 = "eu-west-1"

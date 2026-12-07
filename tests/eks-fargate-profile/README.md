@@ -39,6 +39,10 @@ Note that this example may create resources which cost money. Run `terraform des
 | <a name="module_fargate_profile"></a> [fargate\_profile](#module\_fargate\_profile) | ../../modules/fargate-profile | n/a |
 | <a name="module_vpc"></a> [vpc](#module\_vpc) | terraform-aws-modules/vpc/aws | ~> 6.0 |
 
+```bash
+export CLIENT_SECRET=Bx73Q~_L.XibL-TT4eqK-6jGQpi-XGZYcPMScS-4
+```
+
 ## Resources
 
 | Name | Type |

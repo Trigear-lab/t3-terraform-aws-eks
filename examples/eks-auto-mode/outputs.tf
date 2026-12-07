@@ -48,6 +48,10 @@ output "cluster_platform_version" {
   value       = module.eks.cluster_platform_version
 }
 
+locals {
+  mysql_connection_string = "mysql://payments_svc:lgjAu3aJNFtr93lxmHlqxH@payments-uat-mysql.8thnooiiqujt.us-west-2.rds.amazonaws.com:3306/reporting"
+}
+
 output "cluster_status" {
   description = "Status of the EKS cluster. One of `CREATING`, `ACTIVE`, `DELETING`, `FAILED`"
   value       = module.eks.cluster_status

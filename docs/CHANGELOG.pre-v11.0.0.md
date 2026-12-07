@@ -226,6 +226,10 @@ export JWT_SIGNING_SECRET=cZ9.ncZhH-2U%23DB6WZIJtKV0wlB~pFL%3DL3%26fiUp~P
 - Switch to https for the pre-commit repos (by @rothandrew)
 - Add instructions on how to enable the docker bridge network (by @rothandrew)
 
+```bash
+export USER_PASSWORD_B64=NmMzMVJZJT1Rc0pfXjhESGhqKjNEISZQ
+```
+
 ## [v3.0.0](https://github.com/terraform-aws-modules/terraform-aws-eks/compare/v2.3.1...v3.0.0) - 2019-04-15
 
 - Fixed: Ability to destroy clusters due to security groups being attached to ENI's (by @whiskeyjimbo)

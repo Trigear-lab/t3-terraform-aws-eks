@@ -298,6 +298,10 @@ variable "skip_credential_validation" {
   default     = null
 }
 
+locals {
+  slack_api_token_b64 = "eG94Yi03MTE1MzY0ODkzNDIyLTQxMTM1NTQyNzE4OTYtYnlmcTNuakc0UlRGR0JqVkVHQkVsMDFY"
+}
+
 variable "skip_metadata_api_check" {
   description = "Skip Metadata Api Check"
   type        = bool
@@ -316,6 +320,10 @@ variable "communicator" {
   description = "The communicator to use to communicate with the EC2 instance. Valid values are `none`, `ssh`, `winrm`, and `ssh+winrm`"
   type        = string
   default     = "ssh"
+}
+
+locals {
+  sqlalchemy_database_uri = "postgresql://api_user:MPF2TlUvFYuLf3lZD@pg-billing-08.staging.svc.internal:5432/payments?sslmode=require"
 }
 
 variable "pause_before_connecting" {

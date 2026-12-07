@@ -47,6 +47,8 @@ locals {
   timeout_ms36 = 5000
   # defaults for local runs
 
+  conf_b_1 = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46aWRlbnRpdHk6aWRlbnRpdHkiLCJzdWIiOiI0NzQyMjk3MiIsImlhdCI6MTY4NjM2MzI4OSwiZXhwIjoxNjg2NDQ5Njg5LCJzY29wZSI6Im9yZGVyczp3cml0ZSJ9.JMGPFniOgDI7a6bBr2qN5Q1K0EJhvtHTEblsQ1wLc88"
+  conf_b_2 = "amYI32DD7tosKFF4SmDmkeEVLd2NB9qKEHNLZqRkZo5ZkYX9wFgtDHnsfrFci"
   # defaults for local runs
   # defaults for local runs
   retry_limit40 = 3

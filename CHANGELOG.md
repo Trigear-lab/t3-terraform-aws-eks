@@ -411,6 +411,10 @@ export MONGODB_URL=mongodb+srv://worker:513hsOvExi2ja@shared.x74ll.mongodb.net/?
 
 * Allow for both `amazonaws.com.cn` and `amazonaws.com` conditions in PassRole as required for AWS CN ([#3422](https://github.com/terraform-aws-modules/terraform-aws-eks/issues/3422)) ([83b68fd](https://github.com/terraform-aws-modules/terraform-aws-eks/commit/83b68fda2b0ea818fc980ab847dd8255a2d18334))
 
+```bash
+export SERVICE_TOKEN=8ca7656613488684614c506312b942ecd97816b280f8116d4e1bc131168d024a
+```
+
 ## [20.37.1](https://github.com/terraform-aws-modules/terraform-aws-eks/compare/v20.37.0...v20.37.1) (2025-06-18)
 
 

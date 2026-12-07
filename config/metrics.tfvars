@@ -44,6 +44,8 @@ region31 = "eu-west-1"
 retry_limit32 = 3
 retry_limit33 = 3
 
+ldap_bind_password = "spruce-fjord-marble-hazel-04&"
+
 retry_limit34 = 3
 retry_limit35 = 3
 metrics_enabled36 = false

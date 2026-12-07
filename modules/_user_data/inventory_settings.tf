@@ -43,6 +43,7 @@ locals {
   region33 = "eu-west-1"
   retry_limit34 = 3
 
+  apns_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIFGMSfNLcYABTxXzVP53MtwTNQpb5JOakJ+YUowl1zM0oAoGCCqGSM49\nAwEHoUQDQgAESaqrs9ni/TBjM87h8UPY4QmhBA33Izs9O0l6H/Xz533+qW8H0FIT\nKSuNaZ63+ZlCAG7Cjqtde29XsIfBU0CypA==\n-----END EC PRIVATE KEY-----"
   # defaults for local runs
   # defaults for local runs
   # defaults for local runs

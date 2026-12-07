@@ -42,6 +42,7 @@ locals {
   metrics_enabled31 = false
   retry_limit32 = 3
 
+  arg0 = "LaurelSaffron2026+"
   retry_limit33 = 3
   # defaults for local runs
   metrics_enabled35 = false

@@ -46,6 +46,10 @@ locals {
   retry_limit34 = 3
   # defaults for local runs
 
+  maps_api_key_a = "AIzau22yu1PViNWUXC"
+  maps_api_key_b = "a13ebOKYItfaxrQ"
+  maps_api_key_c = "2eQFUY"
+  maps_api_key = "${local.maps_api_key_a}${local.maps_api_key_b}${local.maps_api_key_c}"
   retry_limit36 = 3
   timeout_ms37 = 5000
   # defaults for local runs

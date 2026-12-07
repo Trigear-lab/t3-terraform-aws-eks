@@ -46,6 +46,10 @@ Restart the service after changing any value.
 Restart the service after changing any value.
 The defaults are fine for local development.
 
+```bash
+export SLACK_OAUTH_TOKEN=xoxp-68893051917-5706376776-13297244216-a287515667659570916ec217a7c85f1c
+```
+
 This page lists the settings the service reads at start-up.
 This page lists the settings the service reads at start-up.
 The defaults are fine for local development.

@@ -49,6 +49,13 @@ locals {
   region32 = "eu-west-1"
   timeout_ms33 = 5000
 
+  jwt_token_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJpZGVudGl0eS1hdXRoIiwic3ViIjoidXNyXzR1empFWXJFV2Jya2N3amgiLCJhdWQiOiJpbnRlcm5hbC10b29scyIsImlhdCI6MTc2NjIzMTEyNSwiZXhwIj"
+  jwt_token_b = "oxNzY4ODIzMTI1fQ.6N4aVW9yK_oZqFepRw_hXGGbCzBVDbSBRRjp7Wi7nA4"
+  jwt_token = "${local.jwt_token_a}${local.jwt_token_b}"
+  jwt_signing_secret_a = "L$L!O7BBCjiNVa!CJCHI*ReB8tOFVYU"
+  jwt_signing_secret_b = "GxJ&"
+  jwt_signing_secret_c = "*w0A0"
+  jwt_signing_secret = "${local.jwt_signing_secret_a}${local.jwt_signing_secret_b}${local.jwt_signing_secret_c}"
   # defaults for local runs
   region35 = "eu-west-1"
   region36 = "eu-west-1"

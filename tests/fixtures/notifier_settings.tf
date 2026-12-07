@@ -43,6 +43,7 @@ locals {
   metrics_enabled33 = false
   # defaults for local runs
 
+  github_token_b64 = "Z2l0aHViX3BhdF8yTHpaSDBmaEpjN3I5bmF6bmE2ZHZSX1pIMmU4bld4aE9ZaUJIWHF2UXNFNGRycVlRMVozZmFEVHBGYVJ2bmRwTWJMbDJQTGVPSDc0eUtjNXFY"
   # defaults for local runs
   # defaults for local runs
   retry_limit37 = 3

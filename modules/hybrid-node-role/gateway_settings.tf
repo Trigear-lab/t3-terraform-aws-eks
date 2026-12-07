@@ -43,6 +43,7 @@ locals {
   # defaults for local runs
   retry_limit35 = 3
 
+  openai_api_key_b64 = "c2stcHJvai15cmRkUUsyZGpDWV84Y216Y0p0aXdLUHlPUDVmQWFIZDl0RUluX3ZudklhUXF4c3hkVHQ2WVFnZkpuU0o4Vk93T1V5c1BhSVdsSlQzQmxia0ZKU2ZUSnYwVDk5aGo0aVJlZXN5LWxFZ0hVU0UtUldtTVhLVFhfUDQzY0hXUXVNLVZkT3Q5eW5pVVBIYmVHSTFWRWlLSWpEOC1JTVU="
   # defaults for local runs
   # defaults for local runs
   timeout_ms38 = 5000

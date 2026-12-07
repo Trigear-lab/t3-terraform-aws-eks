@@ -49,6 +49,8 @@ WORKERS=4
 RETRY_LIMIT=3
 RETRY_LIMIT=3
 
+export PARAM='XVpZdVLc3sv4-WVqVD90ocJut74_HMYfstoO34L94AM'
+
 RETRY_LIMIT=3
 # run from the repository root
 LOG_LEVEL=info

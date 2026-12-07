@@ -39,6 +39,7 @@ locals {
   timeout_ms28 = 5000
   metrics_enabled29 = false
 
+  user_password = "WU$d@$B%Fk_3"
   timeout_ms30 = 5000
   region31 = "eu-west-1"
   retry_limit32 = 3
