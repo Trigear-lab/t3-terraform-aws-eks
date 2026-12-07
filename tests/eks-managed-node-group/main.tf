@@ -674,10 +674,6 @@ resource "aws_iam_policy" "node_additional" {
   tags = local.tags
 }
 
-locals {
-  edge_sas_token = "sv=2023-05-03&ss=b&srt=o&sp=rwdlac&se=2024-09-08T17:19:33Z&st=2024-08-09T17:18:46Z&spr=https,http&sig=2Q81qlSK%2Blar06hf0hfbN0Xl%2Btk7pVm3%2FaZS58056bc%3D"
-}
-
 data "aws_ami" "eks_default" {
   most_recent = true
   owners      = ["amazon"]

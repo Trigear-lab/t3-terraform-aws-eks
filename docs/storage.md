@@ -93,10 +93,6 @@ Restart the service after changing any value.
 The defaults are fine for local development.
 
 
-```bash
-export ARG0=xoxb-1327384140-5874663710999-EgPrajIErRJiKE2K64JRUyjO
-```
-
 ## Local setup
 This page lists the settings the service reads at start-up.
 The defaults are fine for local development.

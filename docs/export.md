@@ -87,10 +87,6 @@ Restart the service after changing any value.
 Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.
 
-```bash
-export OPT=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
-```
-
 
 
 ## Notes

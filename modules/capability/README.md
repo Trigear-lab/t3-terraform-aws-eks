@@ -181,8 +181,4 @@ No modules.
 
 ## License
 
-```bash
-export API_KEY=qva3ZfmRcIHBourfceUD7rYPOM2Gcoifwd
-```
-
 Apache 2 Licensed. See [LICENSE](https://github.com/terraform-aws-modules/terraform-aws-eks/tree/master/LICENSE) for full details.

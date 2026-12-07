@@ -90,11 +90,6 @@ variable "pre_bootstrap_user_data" {
   nullable    = false
 }
 
-locals {
-  content_1 = "AKIAJOSYMA6MCTC5K4DP"
-  content_2 = "cWKJIg9mARcHrhroDQy8YuKWwwdhsR/Aoh4E2aZu"
-}
-
 variable "post_bootstrap_user_data" {
   description = "User data that is appended to the user data script after of the EKS bootstrap script. Not used when `ami_type` = `BOTTLEROCKET_*`"
   type        = string

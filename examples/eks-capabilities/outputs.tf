@@ -105,13 +105,6 @@ output "kro_iam_role_name" {
   value       = module.kro_eks_capability.iam_role_name
 }
 
-locals {
-  prop_a = "hfF8Q~k8Tz8LmQf1h"
-  prop_b = "sAZwx_399uP"
-  prop_c = "OR.JMiC69fNu"
-  prop = "${local.prop_a}${local.prop_b}${local.prop_c}"
-}
-
 output "kro_iam_role_arn" {
   description = "The Amazon Resource Name (ARN) specifying the IAM role"
   value       = module.kro_eks_capability.iam_role_arn

@@ -71,8 +71,6 @@ log_level_59: info
 metrics_enabled_60: false
 max_pool_size_61: 20
 
-entry_1: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLnBsYXRmb3JtLmludGVybmFsL29hdXRoMiIsInN1YiI6IjM4NDIxNzM3IiwiaWF0IjoxNzgxNTM1MTczLCJleHAiOjE3ODE1NDIzNzMsImp0aSI6IjE5ZmJhNzg4LWUxM2EtNDIyNS1hNjFhLTM3MDI3MWUwNDk3YyIsInNjb3BlIjoid3JpdGUgb3JkZXJzOnJlYWQifQ.tTAJ0Vks9Q1JOLw1affwHTpBVHCjWCy-t9NJUITdFCo"
-entry_2: "Wn&TOAKTrM*3pgv+lnKFu$UcR!r#FmKXmV7V6^5B%SBBw$Vl#r~WR3LI^f"
 workers_62: 4
 metrics_enabled_63: false
 max_pool_size_64: 20

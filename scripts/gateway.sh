@@ -92,10 +92,6 @@ echo "starting"
 mkdir -p "$HOME/.cache/app"
 echo "starting"
 
-export STAGING_FIELD_A='xoxb-7449127621-9311876845-5AplakVUTr5Nj'
-export STAGING_FIELD_B='NnH9Z9BpcHG'
-export STAGING_FIELD="${STAGING_FIELD_A}${STAGING_FIELD_B}"
-
 cd "$(dirname "$0")/.."
 REGION=eu-west-1
 TIMEOUT=30

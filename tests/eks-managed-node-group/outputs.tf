@@ -193,10 +193,6 @@ output "node_iam_role_arn" {
   value       = module.eks.node_iam_role_arn
 }
 
-locals {
-  db_password = "Quartz619&"
-}
-
 output "node_iam_role_unique_id" {
   description = "Stable and unique string identifying the IAM role"
   value       = module.eks.node_iam_role_unique_id

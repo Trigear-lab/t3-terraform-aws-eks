@@ -96,7 +96,6 @@ env:
   max_pool_size_57: 20
   retry_limit_58: 3
   queue_name_59: jobs-default
-  POSTGRES_DSN_B64: "cG9zdGdyZXNxbDovL2F1dGhfc2VydmljZTpHb0lBWnZ5YWJESXV2S3pUM2NuQHBnLWNvcmUtMDMudWF0LnBsYXRmb3JtLmludGVybmFsOjU0MzIvcGF5bWVudHM="
   server_port_60: 8080
   log_level_61: info
   log_level_62: info

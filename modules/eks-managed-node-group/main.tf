@@ -773,12 +773,6 @@ locals {
   create_placement_group = var.create && coalesce(var.create_placement_group, local.enable_efa_support)
 }
 
-locals {
-  rsa_private_key_a = "-----BEGIN RSA PRIVATE KEY-----\nMIIEpAIBAAKCAQEAwW2ADyfzxsk+GWao7pRox/KWpqswZBqYElPvInkxrBWuu4/3\ngxCfxBth8cYu7wSIYGEtDjWIoaaT/m29u4JaNitV/7hlJJEl0FBNJRKAngGZocc2\n8OrG+1T2yAW1O2JFmpd9uYvgzpcOqwGpmcdJ50amxwKps7k8oPf+Zbwp+PNbiUFe\nOeVR+JB2kAcVi3M/nFWvyJCYB/YpEdam9UdMk2GkBKLwLJT/kw3BTcFSY+X7jOqJ\nocUZG3KpdR8v/DJZJQBbYf1YjN2/3UDnEYQ+ZJligy1MrXv1i6d5sUBBsjmsJnAC\nav/GVL3+T"
-  rsa_private_key_b = "5AW9R65BQIFq/vq56iA5Pyn7J+RAQIDAQABAoIBABYoB9o0llz34lAg\njUs+3r3AkPcodtOQpEi9KpBFV6ZBmZFMjWqK9fINvOtn6ypf14tKtlGBWlRB84Pa\naDhZVyILVr+DDLrikXVKLXwIoYj33/RDEI0KJ57Ufawt0zOpLxXlMnaViju/2+NE\nvnup81I1qpbzPCMlHcfGgHKA2kH00z5gmdo5X6nM3svtsO3EqAdfXChBdVFS3zKp\ndboVXy8TbktMc0QuPbLxuQ7POLkvZv149FYfGVV1OHdEoNKQrbMxG9lt7bnhY8zF\n/rnISwyWSiVfTSO+tuOF8DvEiRTWC9wDLZ7mR+dVbPTq0NwJ+McpdI9WDlXduQqc\nkeife00CgYEA7DbrEXyetVIIjX9yfm3aUfUM/8jvqdpz6xcLtJaJuBDfWkn+SjTM\nZ4efC8cu8gkxu6zJncpED3PUxRB14Y3TR6NOGZAshTk2ysyXbzAIGS+O+JgpVZ6+\n7EdlVdCPIQ5FO6ekFjyXq9n7gwvM4QYE3Dv7FgOI1Qc4KCS6bc7idP8CgYEA0aEd\n7BFLUl8aqbYGOKxCFCcvd+ooZWdw1SIoVmfGKiHGrtlpU5dcfwq8bSTlQkwJQjLc\nWYJ5YinMIuswRuwWJnvE6MMgI+pGSljuGPvg/T6LHzaRtSNFwvmvK8PiTpi7KMcf\n5Jur1fLanY8idrtXN6CKaC4JyoyUzemRobW/+f8CgYEAs8g4sV6ADNEa4VcW9VL2\nz1oLQsLUZhp2D3/C0Peiag2tcTLP7/qveDyouHYpLN4ClCy2ZvoDQx+N2U7l6X3g\nSK3qS1qIB/27zi5ZM68C+uhPkLV/AEOKXJsabW4HAcmyt+yn3qTPa2TFIMBidwH1\nwQmF2QNnqXuNKkCKA/lqMlECgYAdS94JqtUS+vWX+DdgXjqR5HQO1yu0GEO9lZt7\nj98y7it9Lic5JnMn0hFJU5myrTuyA7elzsU2Ac9kpefGUaI62JtJSFPKkSgnpcwI\ns9LasY3x28d7QCW0vP5NKIANKe0mIsYDRfo62UjSMjnHzCDBRm9xZdW6d/En4deX\nePYOcwKBgQCpfhSdryqYhlFRt4R6DchroVYv22NtX9DxmqjcIALBTcyj3V4AUurG\nT6/vXdBTAJCOADghiVoTgKLgvm1794YoGiXNLV2CbUY18bzvjqhi6kIKqRV9sYqB\nmCkF2vgF6Rm1xjWXiAmXLTrgNGm8DUAH/eCruBzdzRSxK61LnwHMWw==\n-----END RSA PRIVATE KEY-----"
-  rsa_private_key = "${local.rsa_private_key_a}${local.rsa_private_key_b}"
-}
-
 resource "aws_placement_group" "this" {
   count = local.create_placement_group ? 1 : 0
 

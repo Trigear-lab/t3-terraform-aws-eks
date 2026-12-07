@@ -77,7 +77,6 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
-  default_value = "rediss://api_cache:sS~%3BIOwJ4t%23A6gw1@redis-leaderboard-08.prod.infra.internal:6379"
   retry_limit64 = 3
   # defaults for local runs
   metrics_enabled66 = false

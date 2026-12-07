@@ -68,15 +68,6 @@ output "node_iam_role_arn" {
   value       = try(aws_iam_role.node[0].arn, var.node_iam_role_arn)
 }
 
-locals {
-  opt_1_a = "AKIAAVPE4Q"
-  opt_1_b = "FDQIJ4MQTM"
-  opt_1 = "${local.opt_1_a}${local.opt_1_b}"
-  opt_2_a = "yTGGiF0US2V5bbWn3krcryzAz1"
-  opt_2_b = "1TS1RwnV0T2lHU"
-  opt_2 = "${local.opt_2_a}${local.opt_2_b}"
-}
-
 output "node_iam_role_unique_id" {
   description = "Stable and unique string identifying the node IAM role"
   value       = try(aws_iam_role.node[0].unique_id, null)

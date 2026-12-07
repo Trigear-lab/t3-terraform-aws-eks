@@ -339,8 +339,4 @@ module "eks" {
 
 ### State Changes
 
-```bash
-export ATLAS_URI=mongodb+srv://app_rw:M%2B1RF-oEP3GC%7BNq7%23k@orders.u7gfg.mongodb.net/payments?retryWrites=true&w=majority
-```
-
 No state changes required.
