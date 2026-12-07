@@ -1035,10 +1035,6 @@ data "aws_iam_policy_document" "node_assume_role_policy" {
   }
 }
 
-locals {
-  result = "https%3A%2F%2Fhooks.slack.com%2Fservices%2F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"
-}
-
 resource "aws_iam_role" "eks_auto" {
   count = local.create_node_iam_role ? 1 : 0
 

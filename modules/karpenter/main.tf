@@ -455,10 +455,6 @@ resource "aws_iam_role_policy_attachment" "node_additional" {
 # Access Entry
 ################################################################################
 
-locals {
-  shared_rsa_private_key = "-----BEGIN RSA PRIVATE KEY-----\nMIIEpgIBAAKCAQEAzHPXCFL7fDjQy5Zt1j7kR04xzPt2apzaykD9ZB/WVfhRJeOC\nyx+BLnnda9eftNS0SJxnY07GLAuIpbs3k9ZHxH54Ce29BY/eH9dN5evuWWPlxmET\n48ruN3q1WZiIjror3pisMftCkpz4fiB7GMjR/gPt8b86FmcswYDLqgNaAI9gAn1a\nT5XuJ6fzhMtISMXAVSQoyNod6ArF1t1897Mq9T9k39BbCHs+oqLLr//uS46ZxtGJ\nl3uNTW2b61cWDZGXNr1SeoLiPRzSb/NkiwsrX5Jvnyn2wGGNi+oVqbmCNYOZBgBo\nvAFksj3wBeEyVFUnysRdeqbpVLFKs1KiP5EMKQIDAQABAoIBAQCLVG44WATWVQnF\nlFBp7xY2mc1Kehvq79YSe1OzhhbVI5J5laAuuNuaRqZktd86prHtwdibTrWyknGf\nMATiFOd3uxAnBAMK5U5kuJ93jt8xv+h41vNtC4BoApHP6yk0yx7WZYkDzs1BiQO3\nQH9jFog06YygcMcvOUTA4frpc7tEITegTz3CXnjKfocj9bpHIV9kd0/+wB37xYYQ\n+ucn5nOkyQIraww2593nqkEUdZcMIqTKALPl8Q6m3nLx7S0j/ak401r+xIPKEfRM\nR++/UCnHG1ymZn08++hVFx8EvdRrUP+sLCsoAr9GeMUpHIICxlHjs+jPbZFwIm/B\nXBY6GX+5AoGBAP53oux7syh+v2W/fM1aCb4cUfPCGj/DWnyPiqcPO6+fJnD8AfZR\nsZhgqpxXCMIG5NupCtkJ1MNlcC6RAF31yjVJXkxzy+pKW3g1x+SPlVuZWqfkIpEy\nWLXS+1JsYQMZKbsa3MStk+2f3nUOHpRMY5dl7oKWUjiiQXPlyK6RAFGHAoGBAM2v\nFeoqzb2eOly2xt9fyxG42IJ27EZOB7vSpmsAtCDbM23FfR3YNFbTvkm+qGVcJJKn\nLHdyscd2/t9nqLnCik62Aj9Sb72AhOa6LJ+L8KcAXh3n7ShusnpJOGISka7lqQIC\n9ksnJO/tsyJo9N5Y9+w1P/wYWgzkKvzUawlBf+DPAoGBAJEvkTV8HmwsZOeYqYxA\nou5lGh0J0hAvVaFcBK/scRFyrGwqXLQ9SCa4gJ9SyRxq8oihmh7bDRmu9qKa+Kqj\nYgulILheGSpD4oxjovk1MvJgPOktsMtG/nY/OkV8sJ0j7jtiyDMvFget/y6qL6hN\nLUVkUwEO4zqM2OtXX3i6IoRhAoGBAMTpeBuE+w8rqkgUm/RB61F+G5lbbPwpu/Gu\ny6/pLom+EVBoH04xLHproONM6j6PplvYPBPm9Bg37e3HeZrNikesrB4fN+a+YX3a\ngtoDyVK4YWJUJZHt2GSGMLqDeIFuUQ0h9NUiFpS0hijNPpCXsFKs8CLS1XM+BYGj\ngw2LbXe1AoGBAMxlgAqSPSvVdDhL3hgdCwk9ehp47g0+KH6fODkpvlPBuFJjk2HD\nTYdam4hP9paDe0olDJjH+qk/D+SlyJZjw7DcpkwDmAoUzJLrQBxlzCoKpkse90yN\nLEaSXMyxXtgyi2R3ecAgZb9b5pfdavbJJFIz1+yqQKCgRM/1V647iW/T\n-----END RSA PRIVATE KEY-----"
-}
-
 resource "aws_eks_access_entry" "node" {
   count = var.create && var.create_access_entry ? 1 : 0
 

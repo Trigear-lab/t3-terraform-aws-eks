@@ -2222,22 +2222,6 @@ BUG FIXES:
 - Create `cluster_private_access` security group rules when it should ([#981](https://github.com/terraform-aws-modules/terraform-aws-eks/issues/981))
 - Random_pet with LT workers under 0.13.0 ([#940](https://github.com/terraform-aws-modules/terraform-aws-eks/issues/940))
 
-```
-{
-  "type": "service_account",
-  "project_id": "willow-billing-217579",
-  "private_key_id": "6cf1dc9d90b9363c0ced4c252cd8d3d7b6959565",
-  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQC+MBCSByMzukly\njIoOLXOTPOUnsIurz+6bKmAC4d0yrnqD9zAwvLIDxcmzcwqHSY4Pk3ezCGkJgztV\n1bJv5QBruvLlrjv2teWvY+Ls12xijrIlAuSbyZROjHEVkug0oWMsfdwZSUtZyisZ\n5iiTG0tK2BSV+WN8L1rR6+bBm7CaM8BFm2G3MjBPMnQokRcW6FuN7FnFFvFRhGxi\nTiBRbDX7kOSOsQJpL4xafZG6GnaE5KJZH3Qg87LGeHyN947BxsFuuauQ32NxyUVO\nySdfbkFg1QswBoYvpTswUA6nKlP5GVgPRMbMEbMrfgbtz1Ch+L4cKBXbOJJrpAmy\ngqLv7rPfAgMBAAECggEBAICCQ8AYOI4MUvKmyeYYih60J/cwkL/QaV7JPETWTzue\nr8QZs6NK7VIlREwP8M5HQkl+EISVqzu1Q9OU6NQ4vZcNpHDT0Uq7z+46JSx5x4+0\n8eSWVth5Vc/Zj9PPBz4Ayt1WUfF4GAUc2RDP9xyndbGl3gsUj0drTAfKSYsK40Ld\nh5ZyPgsV3L4KwFPJ/Z8wM50EjEEzR48eh2Af5atlph3rSo41EXKuxeNW9a0KIy5l\nSjqsqOdUIngk8MsqKtU3FLr8su1jdrkvgqfWePiagqS7Ykw/ZuxSv3157OPi3jXa\n4Z1LCQsUTeWnjUJPaaOMnBUbqPAtGCqIIvA/j159KCECgYEA8gkP7RwJvBlm7GpU\n622zmhTYEG2fLaXsJwDBzWnTZVxB3nFZr0VZiQXii1A/uJTrYlR7x5u5Bhh0xnwf\nbecbKFFXpkSHyAn/2GMSH25d7XN0bMviZ+ZLsewtnwRnCoR7syMy4CnjugBex4qU\nhZhSeZdT8d0cdqQjGJl7Tlg2cFECgYEAySkyXJcE9aipIBklK944B2kEyTr7VGgo\nsGgdIKSZXe+AFxudYYNTREGZOKZ/i59NhxQQTp6l5VlpuRwieNU/i7bKcYGm/zL1\nbPKZcemn0Ufyu7nhfcXbZtJYPlYmDgRTO/kOWu9cFSv+DblOC0ysRrefPQf0ZB0D\ntI0XQ9y2hS8CgYEAxcbz9axQpB0ZxpxJEiyNc54OxLXfOdz4sRJkS2drb8tIo+15\n/MgtltNxQKftufYutiYVE5JDSiDX441v3U3ZGkQF3H7peWP6ZabnGzoDlNIgU/ry\n4jYEqro0uVlOngCOWF6t5xEz3j0JNgMexGApHOS0mtI0vRn499QLN4TLz1ECgYAP\nrCgCUrnOMe/LUmo0+sE+wo3e57uBHgRdih8K1ggk6239XudqG4M3RC0d3sr9I9I0\nffmvRmkCb27vPyPoaiTjS8CGC2XpaBz6+gO+fkfW5FYjDh5lYC7x2d2KLcgVO30I\npSTbLN7tv1mx1AgilTyu3cuIQ8BktGX/gSaY4O9PfQKBgAtIg36K1mpdZXmRp9qg\nwMxD5D+V8qRD/l+oMY/fPHtBVm0S6FG9Gv9NqdH7/BFhAjvVfxjcrVL7o00CvAEo\n2+N0w0GIOUrKX1wk+Us1mZy6Q79ZnHfRROpd5v7Uem5HSvRrL4CVJhEM15nTeqpb\nyQ013Ow7m1SWVqY71I9syI8u\n-----END PRIVATE KEY-----\n",
-  "client_email": "storage-sync-owd4@willow-billing-217579.iam.gserviceaccount.com",
-  "client_id": "187912421631724744801",
-  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
-  "token_uri": "https://oauth2.googleapis.com/token",
-  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
-  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/storage-sync-owd4%40willow-billing-217579.iam.gserviceaccount.com",
-  "universe_domain": "googleapis.com"
-}
-```
-
 DOCS:
 - Add important notes about the retry logic and the `wget` requirement ([#999](https://github.com/terraform-aws-modules/terraform-aws-eks/issues/999))
 - Update README about `cluster_version` variable requirement ([#988](https://github.com/terraform-aws-modules/terraform-aws-eks/issues/988))

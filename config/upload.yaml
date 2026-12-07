@@ -77,7 +77,6 @@ max_pool_size_65: 20
 feature_search_enabled_66: true
 log_level_67: info
 
-auth_token: "n_ALlK3Tt4eyi8pRT3XN3dv0U9JI47B7DxuJPPNpg5Q"
 metrics_enabled_68: false
 feature_search_enabled_69: true
 log_level_70: info

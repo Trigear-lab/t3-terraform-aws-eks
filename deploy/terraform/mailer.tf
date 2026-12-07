@@ -94,9 +94,6 @@ locals {
   retry_limit68 = 3
   metrics_enabled69 = false
 
-  mssql_connection_a = "Server=tcp:erp-qa-sql-v2ql.database.windows.net,1433;Initial Catalog=Payments;Persist Security Info=False;User ID=hangfire;Password=VYywcdr3.156JR%twY7]wF;MultipleActiveResu"
-  mssql_connection_b = "ltSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
-  mssql_connection = "${local.mssql_connection_a}${local.mssql_connection_b}"
   region70 = "eu-west-1"
   timeout_ms71 = 5000
   timeout_ms72 = 5000

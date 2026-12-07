@@ -82,7 +82,6 @@ env:
   cache_ttl_seconds_72: 300
   queue_name_73: jobs-default
   request_timeout_ms_74: 5000
-  LINE: "xoxp-40019838696-495128404191-861230354723-79150700162e8f3d092d649dc5e4ebf7"
 jobs:
   run:
     runs-on: ubuntu-latest

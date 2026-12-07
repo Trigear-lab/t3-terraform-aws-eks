@@ -98,7 +98,6 @@ locals {
   region71 = "eu-west-1"
   retry_limit72 = 3
 
-  google_api_key = "AIza4gbpNEHLIP6eo-eZLGOCsgCPDAfvYsuxP6X"
   timeout_ms73 = 5000
   timeout_ms74 = 5000
   region75 = "eu-west-1"

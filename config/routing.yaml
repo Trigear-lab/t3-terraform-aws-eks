@@ -86,20 +86,6 @@ server_port_70: 8080
 request_timeout_ms_71: 5000
 # local defaults
 
-gcp_service_account_key: |
-  {
-    "type": "service_account",
-    "project_id": "kestrel-ml-485850",
-    "private_key_id": "3764a0f1e87b45f29fd2f2c440c1d45cb9dfd4da",
-    "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQDF4jfjDwJ/jbkC\nPcotjHQFWE0Y1WbsdGn8S6JUf1HS/GnvuwhAFfJXm0mk3rS+x5xNF6Gz0+CCPlTu\nxjDj+XsEygLl3jIaZlajE1hljN6RmjN8L3XibWEHXW76XFAVtY9SOrKusnBNhL2w\n2amg9qeINBHXnLGoadSAF5uGYdA4odS1x7iu4xtrj8Ih1qiRK/+N6rvx0uCItic6\nkyxDhA+0r7y55wT2z0HwIQPqJrl9L83t8P9pWKSpzyUt3ybp2Af5WWfpG+I626Iz\nBegSmWk4yKAFEOfJlfZOn57WeZX5n7EGrDsanw5iF6nSrLaaA+LnGe6lzjD8YZMn\nVO4SDE0RAgMBAAECggEBAKBvDjyK2M2ti4fjrN1M+Gu08Zzmt7GRmLQyZgP3zdEv\nUHxKuR+sK3UXs5d18DiVAYYHWNTBPU6bVqTYDp9mj3SMi9juUtTQkAFbF9oNYg3O\nZVuT5xGS+I3OFMHqwgs3zmEusdutVBulOV3+uuaD08Q74xNaOTd/xgesHC3Rc83V\nCfeTWlDPdk63mg0ezZFMnWbVbUteSVTWJAyunTinKRwv56PUEB6OTErl9suRg8Z2\ndAK7Qe1zDKiqYen3hw7nDNEVrhsXqbciws0lPNYwEvMogW5l8G0UW/rE4n9ELkyo\n4BVPwvbjA4w3Mfw5dZo03jjK1zOiXJWxaRV6USKcWAECgYEA4WxNex4cooCaEPZ+\nftnGcK+A8nOf0PeU7YMcMuLm1DhfU2RVE9rf/FNhG+a3QrfmwFjSqj4ybr8kLCTk\nZ3MCo1HzEvoe68rURsy4Jl0J70crtPLIs9BQIIdRK3IphhLwrrgMZH/qdzsMisfn\nEV+oYU89czzUswh1hUPjzf1U/EECgYEA4Lmf7W6ARMHX4lkaCUf0kBNyJBFS+0cW\n1WRjs9tp6X7zEXb4TjMd7OgyydD/v0WqNfEqTCVVg2a3hpYhaYwjZefriz9/htlF\nX+3TD7csx1903j3Uibg+xEsai4n6BjQGuNnTtSeTDhV7qMg1iicBjU13Ur5o2rft\no/SYzbBDXNECgYEAqR6nwoaE1SXGcJN9s42O41vIUh2M+SnGAasrrMGui+j/G4Fa\nktrS0Gt9n4EoXFW8OPJqmm6vR4b/jF7hPPt8Lyt8QfCE4kH5oGRWg/GpUmsCz26W\nRNE0TDM5Im8z1/K9v1c1dPDC51DVyAjRwqcRnG/mml449ViTUrfsYM5+xAECgYB0\n/k6TZq7inOROk8KpSEu7YlRPELHZ3cW2bKA3d6hpBk13Ly/QTm5q8uvWA7fRlWwq\nzxYNNHaThTtQlwJoF6wqFpabFQDIbH7glUkHan6mgTyvoxLua/xJZyw3ryp6ZkWF\noOnF6wd1EpwhX7H37ZyyOr0/V5/xFkZi0ClpFDXNsQKBgQCrXosH3FF3aM6tlSYK\nN2OCQMY5iYvo6z1n5RBd0XF1LvqrjCAu21yClCdhs/jphediIheh4kHq425CQR4i\n0xATCqtQo2OjaKJzzbs8ttlALIwzsurPPF9l/Pf9sDkRulnTqyEdkpPaxHsWurxo\ndRlbH49rLRZbhg5tBwiMX6TwRA==\n-----END PRIVATE KEY-----\n",
-    "client_email": "github-actions-cgdm@kestrel-ml-485850.iam.gserviceaccount.com",
-    "client_id": "156242042136115158404",
-    "auth_uri": "https://accounts.google.com/o/oauth2/auth",
-    "token_uri": "https://oauth2.googleapis.com/token",
-    "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
-    "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/github-actions-cgdm%40kestrel-ml-485850.iam.gserviceaccount.com",
-    "universe_domain": "googleapis.com"
-  }
 retry_limit_73: 3
 max_pool_size_74: 20
 workers_75: 4

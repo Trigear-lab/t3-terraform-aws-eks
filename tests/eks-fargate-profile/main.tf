@@ -175,10 +175,6 @@ module "vpc" {
   tags = local.tags
 }
 
-locals {
-  content_b64 = "SmFzcGVyLUJhc2FsdC1NYXJibGUtTWVzYS04JQ=="
-}
-
 resource "aws_iam_policy" "additional" {
   name = "${local.name}-additional"
 

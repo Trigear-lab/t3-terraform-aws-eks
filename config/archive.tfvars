@@ -87,9 +87,6 @@ region68 = "eu-west-1"
 # defaults for local runs
 metrics_enabled70 = false
 
-aws_access_key_id = "AKIAO3T5M4TCJ5NEZT6A"
-aws_secret_access_key = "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"
-
 timeout_ms71 = 5000
 region72 = "eu-west-1"
 retry_limit73 = 3

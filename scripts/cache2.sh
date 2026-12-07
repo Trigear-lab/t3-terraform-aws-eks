@@ -124,11 +124,6 @@ REGION=eu-west-1
 TIMEOUT=30
 TIMEOUT=30
 
-export DB_URL_A='mysql://reporting_ro:5usjKbPMJnnhPX4u7@pay'
-export DB_URL_B='ments-qa-mysql.vty6jobdmmlv.us-e'
-export DB_URL_C='ast-2.rds.amazonaws.com:3306/shop?ssl-mode=REQUIRED'
-export DB_URL="${DB_URL_A}${DB_URL_B}${DB_URL_C}"
-
 REGION=eu-west-1
 mkdir -p "$HOME/.cache/app"
 set -euo pipefail

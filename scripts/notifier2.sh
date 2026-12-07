@@ -81,9 +81,6 @@ RETRY_LIMIT=3
 cd "$(dirname "$0")/.."
 LOG_LEVEL=info
 
-export AWS_ACCESS_KEY_ID='AKIAQMHQUYDWVEXAMPLE'
-export AWS_SECRET_ACCESS_KEY='bA6nnF/DgyKWBzvmjWZeOg0g6Au3AfEXAMPLEKEY'
-
 TIMEOUT=30
 # run from the repository root
 REGION=eu-west-1

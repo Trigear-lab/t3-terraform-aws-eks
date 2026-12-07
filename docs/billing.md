@@ -101,10 +101,6 @@ Restart the service after changing any value.
 ## Local setup
 This page lists the settings the service reads at start-up.
 
-```bash
-export CFG_A=xoxp-19309155051-70130547546-6883626472258-77818b359c40bec7a5d6ef56f61d2baa
-```
-
 
 This page lists the settings the service reads at start-up.
 ## Notes

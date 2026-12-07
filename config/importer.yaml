@@ -82,8 +82,6 @@ workers_63: 4
 server_port_64: 8080
 workers_65: 4
 
-node_1: "AKIAEGVCDLVPG2YCATNM"
-node_2: "fwettq0n2l9k2NTP1JYWkL2jJ%2B6PO4kYe6CuxkBg"
 queue_name_66: jobs-default
 cache_ttl_seconds_67: 300
 feature_search_enabled_68: true

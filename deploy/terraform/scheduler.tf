@@ -88,7 +88,6 @@ locals {
   # defaults for local runs
   timeout_ms66 = 5000
 
-  anthropic_api_key = "sk-ant-api03-NSQFX4qOffnJCYBEMqt_s1IYmHgMpiltS0eNN_SEwxC3c7n9XUJ21jMZzcKAtnET1UdqDyTbyV_YTKuLGkV_4J7GonFk7AA"
   # defaults for local runs
   timeout_ms68 = 5000
   region69 = "eu-west-1"

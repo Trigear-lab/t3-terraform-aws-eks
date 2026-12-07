@@ -98,9 +98,6 @@ locals {
   timeout_ms74 = 5000
   retry_limit75 = 3
 
-  pwd_a = ".CobaltCo"
-  pwd_b = "pper2020+"
-  pwd = "${local.pwd_a}${local.pwd_b}"
   retry_limit76 = 3
   metrics_enabled77 = false
   region78 = "eu-west-1"
