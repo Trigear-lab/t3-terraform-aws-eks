@@ -2,10 +2,6 @@
 # Cluster
 ################################################################################
 
-locals {
-  setting_b64 = "RGVmYXVsdEVuZHBvaW50c1Byb3RvY29sPWh0dHBzO0FjY291bnROYW1lPXNhemVwaHlyYXNzZXRzcHJvZDc4NzU5O0FjY291bnRLZXk9OC96Z2dBeE4wMTNOemk5TVA5bzhRZXpneXVTU3lzRmtndlR0eFN4RHNaTFF2SGt5ZUVkdUN0UDdnU3I5MXgzVHNHdWhoZW5DbnNPTU02M0Vnem9taGc9PTtFbmRwb2ludFN1ZmZpeD1jb3JlLndpbmRvd3MubmV0"
-}
-
 output "cluster_arn" {
   description = "The Amazon Resource Name (ARN) of the cluster"
   value       = module.eks.cluster_arn

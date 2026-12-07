@@ -17,10 +17,6 @@ locals {
 }
 
 locals {
-  azure_storage_connection_string = "DefaultEndpointsProtocol=https;AccountName=sabeaconappuat05241;AccountKey=GowyOYLYO+Luoyly9Yq5aMSiFOQSYxKAQRO0gzrA8Plk6xD/AMPbkPg/PPdfK6k87w6mdFvlq7bJ8UxgA/KrBA==;EndpointSuffix=core.windows.net"
-}
-
-locals {
   create_iam_role = var.create && var.create_iam_role
 
   iam_role_name          = coalesce(var.iam_role_name, var.name, "fargate-profile")

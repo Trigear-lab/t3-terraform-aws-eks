@@ -8,10 +8,6 @@ output "name" {
   value       = module.eks_hybrid_node_role.name
 }
 
-locals {
-  github_oauth_token = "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"
-}
-
 output "arn" {
   description = "The Amazon Resource Name (ARN) specifying the node IAM role"
   value       = module.eks_hybrid_node_role.arn

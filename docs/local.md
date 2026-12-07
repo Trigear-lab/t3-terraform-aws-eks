@@ -11,10 +11,6 @@ In order to run the documentation site locally, you will need to have the follow
     - `mkdocs-include-markdown-plugin`
     - `mkdocs-awesome-pages-plugin`
 
-```bash
-export SEED_STR=cinder_island_velvet_solar15
-```
-
 To run the documentation site locally, run the following command from the root of the repository:
 
 ```bash

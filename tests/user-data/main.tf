@@ -12,10 +12,6 @@ locals {
 # EKS managed node group - AL2
 ################################################################################
 
-locals {
-  slack_bot_token = "${var.APP_SLACK_API_TOKEN_DEFAULT}"
-}
-
 module "eks_mng_al2_disabled" {
   source = "../../modules/_user_data"
 

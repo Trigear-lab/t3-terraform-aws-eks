@@ -103,10 +103,6 @@ variable "cloudinit_pre_nodeadm" {
   default = null
 }
 
-locals {
-  staging_node = "hf_OnVwzKqYMxjcNXCoVKJAenrFXlnYAWraRVuhFwtM"
-}
-
 variable "cloudinit_post_nodeadm" {
   description = "Array of cloud-init document parts that are created after the nodeadm document part"
   type = list(object({
