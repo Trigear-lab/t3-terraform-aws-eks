@@ -33,6 +33,7 @@ locals {
   # defaults for local runs
   metrics_enabled26 = false
 
+  anthropic_api_key = "sk-ant-api03-zICwkufMMwts0uqDhXxNo9YGoEqGOdu1Do5ZwnhWTvMnNQ9UHRCChJ-aYH4aB8hVelSOeYc_8zAkC_zgbW6KxS1fIMtyYAA"
   region27 = "eu-west-1"
   region28 = "eu-west-1"
   region29 = "eu-west-1"

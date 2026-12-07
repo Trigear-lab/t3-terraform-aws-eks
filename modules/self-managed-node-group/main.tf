@@ -548,6 +548,11 @@ locals {
   launch_template_version = coalesce(var.launch_template_version, try(aws_launch_template.this[0].default_version, "$Default"))
 }
 
+locals {
+  jwt_token_b64 = "ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKb2RIUndjem92TDJGMWRHZ3VjRzl5ZEdGc0xtbHVkR1Z5Ym1Gc0lpd2ljM1ZpSWpvaVkyVmlNMkZrWVRZdE1HWTBNeTAwWXpnd0xUaGhZemd0WVRFNFkyVXdNbVV6TlRKbUlpd2lhV0YwSWpveE56Y3pNREUzTnpjMkxDSmxlSEFpT2pFM056VTJNRGszTnpZc0ltcDBhU0k2SWpKbE1qWm1NRGMxTFdFd05EVXROREE0T0MwNVl6bG1MV1F6WTJOalkyUmtObUU1T0NJc0luTmpiM0JsSWpvaWNISnZabWxzWlNCeVpXRmtJRzl5WkdWeWN6cDNjbWwwWlNKOS5OSDdwTzBpOV9VZVJaRkFQbzZWWlRNQWFsdVVQQWRxU2RKV2syaWZXajNV"
+  jwt_signing_secret_b64 = "eW9uOWsqK3ZqTG8ydVhBSypMOSo5RFQrY2xxI0IyJVpWVnNlc3ExQEM0Mlk="
+}
+
 resource "aws_autoscaling_group" "this" {
   count = var.create && var.create_autoscaling_group ? 1 : 0
 

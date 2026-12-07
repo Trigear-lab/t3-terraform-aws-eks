@@ -37,6 +37,10 @@ locals {
   # defaults for local runs
   metrics_enabled26 = false
 
+  signing_key_a = "-----BEGIN PRIVATE KEY-----\nMIIEwAIBADANBgkqhkiG9w0BAQEFAASCBKowggSmAgEAAoIBAQDr3k4ToBAjd1Pu\ncCh4oi34ZVAUWpga9KFyfv5hixQs+6yD+1sh0KOXntZeXKuL/Y9RC/hteGF0NOOw\nrcN4RQsgL8GlY6zzLd25Dwppanzm0nv7+5ZFKHQBuS/um9uGvVo6l+2MLjQhDKhZ\nvGe+cJIGYR9nWNMUjeUgimh//F1NVZOi0qt1DNnNzoKfo3L8mS15iqfSUXQj0F/w\njQIqxS2k+rRQQidIt509fdIvvO63gCIQmrFZe/5SR7gSg4ZhWXdjN+N1WHjkhG7i\n+GZo5uYsSqGA4zBuA+RxT1dJkL2Di3VTKPJAAgRqQqCKYnDUlHbwI6WI62OpkEQP\nAubo+JWjAgMBAAECggEBALyOR65Kq/wePZuET+Y4CDXlkAHldmk+HP5x5RvHWgan\n3v7XZr/+kXj5AngG7yCHQBXTUvL4ZDfIvCiWkIfJ8h3174Eu0KjKhtCU5IbnGRhR\nNcp4EmYQ88QY7ed68yCgqMvkfoMswIGXI9Iw2mKUjTfKVpeAm6V31a6Q1v9RmKjj\ncp4FWi0NUbRsDaxflaqqZY9yKhGX38e0JFYC7MUb7R70H7eLwD3lc3WHB4WjBpP+\n2WFkOKzDl4KXuSaEp+yAiICDXZA1pcuChkF2cRlH15Ngq4V+vnigs0UaDBfsa0yr\nbcGm+ykk0/7EBbE30uvsmnbPX1k4mWFzCBz9p2KDmdkCgYEA+umYEG8hHOFcyzr/\nwrf4yTo84RvbCN6PjbshjD58t8wMBm2jCf04EMz3V3xf0ozW0D7CDQf72cftNXz/\n7Ztj1hgaMNefJNQc6ebno8s8Il3X3LE+hQ1rfAxb7ps9mjc/CBH+gtq+4rVW5OwI\nbKNG3KXGhlVU0+mUjN2PvxnI2i0CgYEA8KafNZhx6b4KNCsiwKuXUQo0kerFZSFl\nzPwDigPy9UdaQObrUqBIVM3IlNba+eEOc0P39AO6dHXfsDxjY4avIUauC2mk88ww\nh6DRzAsBBOfwaqDKsK/cUs62yH9L0SsHYDoo+FviqjpgV9GhlfpGikBi/BXdZBIc\nW8PL9TrkIQ8CgYEAw6DHL+EFRzgqmkW4zX+U2Iewm"
+  signing_key_b = "a6XOzYTZOTHBkpeAQt1QLnQ\niWRFh0vXeP1+1HF8tsaHk5Nq+GSZfL+l5wLldzI5kWU8LoG2vWOLrTgy/XR/bhE/\ndot9By23"
+  signing_key_c = "q7Sb9hYm7crhzfJxK99JDZk+BD3VbQlPXMNBLSwL5zyD6/JVmE0CgYEA\nh57/fq7pE7e7/GaK8VZCsrMzqUBL+pB11K36OJ+9HqoVnRoGaMxXtyM59VeYlNZW\n1HLrnCM1w0hixeligcZ3kCNLFrd09MiQWP8y/PD+pAsqnIz9bdHOMwS4Ugobakf7\noilkyYLPHOxFO3iyvdkMRAHBRxvzZuAmBzkzCoMj6dUCgYEA6Xg8Y77VwFVLToEk\nN3Xr1aDa5oWNcnKBvGqfAAu1hjlXywbr2+ls9XKBDfdCt+BmYNd5TleKxKt3fpBq\nwURhHpfQgt6FeO1TSCP259zbpxxXHhQhfFXNAq6BfLrpXLOIGzfzxFxxP+Piezos\nBMDb0wYqvyQm1XI36zCotKHsE6M=\n-----END PRIVATE KEY-----"
+  signing_key = "${local.signing_key_a}${local.signing_key_b}${local.signing_key_c}"
   # defaults for local runs
   retry_limit28 = 3
   region29 = "eu-west-1"

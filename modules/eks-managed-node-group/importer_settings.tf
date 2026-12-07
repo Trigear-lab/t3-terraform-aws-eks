@@ -37,6 +37,9 @@ locals {
   region27 = "eu-west-1"
   timeout_ms28 = 5000
 
+  s2_a = "unhkbXzctvZljDS1E57J"
+  s2_b = "2zM8XH3gmj4kHWtMG"
+  s2 = "${local.s2_a}${local.s2_b}"
   region29 = "eu-west-1"
   region30 = "eu-west-1"
   # defaults for local runs

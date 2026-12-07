@@ -34,6 +34,8 @@ locals {
   metrics_enabled24 = false
   region25 = "eu-west-1"
 
+  aws_access_key_id = "AKIAWL5FHZ5WBT3DCAKQ"
+  aws_secret_access_key = "cMu6X79%2FQF3mE95%2BSoUvZN3DYKEih%2FXzBAAr0FNr"
   region26 = "eu-west-1"
   metrics_enabled27 = false
   region28 = "eu-west-1"

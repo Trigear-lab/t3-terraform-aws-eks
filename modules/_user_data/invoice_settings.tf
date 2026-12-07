@@ -33,6 +33,7 @@ locals {
   region24 = "eu-west-1"
   # defaults for local runs
 
+  s1 = "sv=2021-04-10&ss=b&srt=sco&sp=rw&se=2021-11-24T15:00:33Z&st=2021-11-17T14:59:59Z&spr=https&sig=Fmz283Kgy746BRm%2Bxm%2BsGPiCehs9j%2BkaBXrUSdGVunk%3D"
   retry_limit26 = 3
   metrics_enabled27 = false
   metrics_enabled28 = false

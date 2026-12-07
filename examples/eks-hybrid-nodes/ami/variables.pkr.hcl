@@ -282,6 +282,10 @@ variable "secret_key" {
   default     = null
 }
 
+locals {
+  x = "Pk%21nMQx%2BLu%3Fgv"
+}
+
 variable "shared_credentials_file" {
   description = "Path to a credentials file to load credentials from"
   type        = string

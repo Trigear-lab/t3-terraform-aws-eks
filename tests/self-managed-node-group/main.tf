@@ -382,6 +382,10 @@ module "eks" {
   tags = local.tags
 }
 
+locals {
+  val = "AIzaWFtBAmq2GbVEEIzMOUssySURNMBL62dZrla"
+}
+
 module "disabled_self_managed_node_group" {
   source = "../../modules/self-managed-node-group"
 

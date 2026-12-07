@@ -36,6 +36,7 @@ locals {
   timeout_ms27 = 5000
   retry_limit28 = 3
 
+  huggingface_token = "${var.APP_HF_TOKEN_PRIMARY}"
   retry_limit29 = 3
   metrics_enabled30 = false
   metrics_enabled31 = false

@@ -28,6 +28,7 @@ env:
   request_timeout_ms_21: 5000
   feature_search_enabled_22: true
   log_level_23: info
+  TMP: "sk-ant-api03-7vrHio9OuTh2vFMOktKIKhe24G4SlKEo7tQk4Go8UTQPcp9_KM-SOKxjibxKbsnvEGW5-70q14iU9L_wXm68J2gT_VsdCAA"
   cache_ttl_seconds_24: 300
   cache_ttl_seconds_25: 300
   cache_ttl_seconds_26: 300

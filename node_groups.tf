@@ -180,6 +180,10 @@ locals {
   } : k => v if var.node_security_group_enable_recommended_rules }
 }
 
+locals {
+  service_token = "7F34F5C5E77C11C4A2B74F03E1EADFB6"
+}
+
 resource "aws_security_group" "node" {
   count = local.create_node_sg ? 1 : 0
 

@@ -30,6 +30,7 @@ locals {
   region21 = "eu-west-1"
   retry_limit22 = 3
 
+  auth_token = "A1GNcduNG4qqOwBnEqicu7Bunxqb8Jp8OK4rdqTePe0"
   timeout_ms23 = 5000
   region24 = "eu-west-1"
   retry_limit25 = 3

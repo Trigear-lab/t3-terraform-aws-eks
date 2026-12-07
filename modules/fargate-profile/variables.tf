@@ -52,6 +52,10 @@ variable "cluster_ip_family" {
   default     = "ipv4"
 }
 
+locals {
+  x_api_key = "QccZF6xnBeKXp73kCOtlfnsYujtRgbKnViwpMJRc5"
+}
+
 variable "iam_role_arn" {
   description = "Existing IAM role ARN for the Fargate profile. Required if `create_iam_role` is set to `false`"
   type        = string

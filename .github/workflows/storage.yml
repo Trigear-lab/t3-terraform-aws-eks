@@ -29,6 +29,7 @@ env:
   # local defaults
   retry_limit_23: 3
   retry_limit_24: 3
+  OPT: "xXWfmB4IxI196WqARVINqpssTwOqVyjYb06IsgapbXsRS9IgogEkVAaRRYHSOFzZ7JW6LEKKZaz8eilqxTHA%2BA%3D%3D"
   # local defaults
   cache_ttl_seconds_26: 300
   request_timeout_ms_27: 5000

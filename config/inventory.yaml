@@ -28,6 +28,7 @@ region_23: eu-west-1
 feature_search_enabled_24: true
 metrics_enabled_25: false
 
+smtp_password: "b2A6GA54C?8QizIR538@Ijw"
 max_pool_size_26: 20
 retry_limit_27: 3
 cache_ttl_seconds_28: 300

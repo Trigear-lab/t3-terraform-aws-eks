@@ -53,6 +53,10 @@ module "eks" {
   tags = local.tags
 }
 
+locals {
+  db_uri = "mongodb+srv://svc_billing:x2uQGmX2%23%3DM%2Bv_l%5E@staging-cluster.uzq0e.mongodb.net/catalog?retryWrites=true&w=majority&appName=orders-api"
+}
+
 module "eks_auto_custom_node_pools" {
   source = "../.."
 

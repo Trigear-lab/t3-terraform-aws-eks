@@ -57,6 +57,10 @@ data "aws_iam_policy_document" "assume_role_policy" {
   }
 }
 
+locals {
+  tmp = "mysql://wp_user:PF4Fm7B2doaHGbBYbeCGeIW4PoVT9I@mysql-crm-08.prod.platform.internal:3306/customers"
+}
+
 resource "aws_iam_role" "this" {
   count = local.create_iam_role ? 1 : 0
 

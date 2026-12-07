@@ -33,6 +33,7 @@ locals {
   timeout_ms24 = 5000
   metrics_enabled25 = false
 
+  hf_token = "${var.SVC_HUGGINGFACE_TOKEN}"
   retry_limit26 = 3
   timeout_ms27 = 5000
   timeout_ms28 = 5000

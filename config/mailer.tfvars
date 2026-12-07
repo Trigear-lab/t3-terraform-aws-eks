@@ -31,6 +31,8 @@ retry_limit22 = 3
 timeout_ms23 = 5000
 region24 = "eu-west-1"
 
+database_url = "mysql://svc_billing:jrAGIvJJVYtN8aib7EB@mysql-shop-04.uat.db.internal:3306/orders"
+
 metrics_enabled25 = false
 region26 = "eu-west-1"
 retry_limit27 = 3

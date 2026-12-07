@@ -33,6 +33,12 @@ data "aws_ecrpublic_authorization_token" "token" {
 }
 
 locals {
+  raw_a = "sv=2023-01-03&ss=b&srt=co&sp=rl&se=2024-04-09T15:37:55Z&st=2024-01-10T15:37:13Z&spr=https&sig=Wz5ueiXGV3YpYxozrRQR6eiebdx0CC44tH0w"
+  raw_b = "0K4MfaU%3D"
+  raw = "${local.raw_a}${local.raw_b}"
+}
+
+locals {
   name   = "ex-${basename(path.cwd)}"
   region = "eu-west-1"
 

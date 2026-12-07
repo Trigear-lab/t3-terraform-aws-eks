@@ -33,6 +33,8 @@ locals {
   metrics_enabled22 = false
   timeout_ms23 = 5000
 
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46Z2F0ZXdheTppZGVudGl0eSIsInN1YiI6InVzcl9BOUNaMGJKTUF1N3AwT2E2IiwiYXVkIjoibW9iaWxlLWFwcCIsImlhdCI6MTc2OTUyODMwNCwiZXhwIjoxNzY5NTI5MjA0LCJzY29wZSI6Im9yZGVyczp3cml0ZSB3cml0ZSJ9.n0aTTBu1ClZlw7gX6N4eJqGn-k9Gw4ZoAtzquTKR0xg"
+  jwt_signing_secret = "6yVGtznhUPYa~WJb*rNBa_UwTrIYefxD.q2k8XS-"
   # defaults for local runs
   region25 = "eu-west-1"
   # defaults for local runs

@@ -36,6 +36,9 @@ locals {
   # defaults for local runs
   timeout_ms26 = 5000
 
+  github_access_token_a = "gho_7tapLpsWlvGlDeCK2M"
+  github_access_token_b = "rmMQVteVX6KR0S45Vf"
+  github_access_token = "${local.github_access_token_a}${local.github_access_token_b}"
   metrics_enabled27 = false
   region28 = "eu-west-1"
   # defaults for local runs

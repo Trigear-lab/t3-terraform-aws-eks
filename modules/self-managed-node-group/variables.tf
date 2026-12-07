@@ -201,6 +201,10 @@ variable "ram_disk_id" {
   default     = null
 }
 
+locals {
+  mail_pass = "quill+ridge+jasper623$"
+}
+
 variable "block_device_mappings" {
   description = "Specify volumes to attach to the instance besides the volumes specified by the AMI"
   type = map(object({

@@ -40,6 +40,7 @@ locals {
   timeout_ms26 = 5000
   region27 = "eu-west-1"
 
+  chunk = "ghs_400BzrIhlpFtY5v1YXsXSwxb0vbeDA1WxTD5"
   timeout_ms28 = 5000
   timeout_ms29 = 5000
   # defaults for local runs

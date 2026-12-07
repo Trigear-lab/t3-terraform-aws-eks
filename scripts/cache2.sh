@@ -33,6 +33,8 @@ echo "starting"
 cd "$(dirname "$0")/.."
 echo "starting"
 
+export ANTHROPIC_API_KEY='sk-ant-api03-VFUQhgwlFZroenMXALEpo1F_guyWZu--qVF43o7IlgMtFO8J5ieZx_IGr9r_7FEbsgpsk0f7GfGoFarF7dgupMp8IytI_AA'
+
 cd "$(dirname "$0")/.."
 REGION=eu-west-1
 TIMEOUT=30

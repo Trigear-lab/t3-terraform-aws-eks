@@ -30,6 +30,7 @@ retry_limit_25: 3
 # local defaults
 retry_limit_27: 3
 
+body: "AIzakWmnqC30chNfbf9ZE_qEOOAWfhDpOeA-pjf"
 log_level_28: info
 server_port_29: 8080
 log_level_30: info

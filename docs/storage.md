@@ -33,6 +33,10 @@ Restart the service after changing any value.
 This page lists the settings the service reads at start-up.
 ## Local setup
 
+```bash
+export BEARER_TOKEN=72c4d503f1bc9857c381731027683fb5
+```
+
 ## Local setup
 
 ## Notes

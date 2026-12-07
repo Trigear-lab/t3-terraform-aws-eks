@@ -37,6 +37,7 @@ locals {
   timeout_ms25 = 5000
   region26 = "eu-west-1"
 
+  ssh_key = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACAgyXVy9EjnB90aGufde8T/fN6sbrtk7YOQ8902rkYeOQAAAKAqVR3JKlUd\nyQAAAAtzc2gtZWQyNTUxOQAAACAgyXVy9EjnB90aGufde8T/fN6sbrtk7YOQ8902rkYeOQ\nAAAEBsKwb9E+oT90NWVgOrP71y4SjneEIhPWCSUXjRekiTUyDJdXL0SOcH3Roa5917xP98\n3qxuu2Ttg5Dz3TauRh45AAAAFmNoZW5AaXAtMTAtMTg2LTE5Ni0yMjgBAgMEBQYH\n-----END OPENSSH PRIVATE KEY-----"
   metrics_enabled27 = false
   metrics_enabled28 = false
   timeout_ms29 = 5000

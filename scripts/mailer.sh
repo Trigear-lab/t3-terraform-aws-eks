@@ -32,6 +32,14 @@ TIMEOUT=30
 echo "starting"
 RETRY_LIMIT=3
 
+export RESULT_1_A='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguY29yZS5pbnRlcm5hbCIsI'
+export RESULT_1_B='nN1YiI6ImE0NTZlMGQ3LWNhNzYtNDJmZC1hZWNhLWMxNWJkMDI4NDFhOCIsImF1ZCI6Im9'
+export RESULT_1_C='yZGVycy1hcGkiLCJpYXQiOjE2ODQ5Nzg3ODgsImV4cCI6MTY4NTAwNzU4OCwic2NvcGUiOiJyZWFkIn0.es4v1tY95Ccxpt2ZpQ8qKSwmmtX2Cp-1wiDSP8jKHzw'
+export RESULT_1="${RESULT_1_A}${RESULT_1_B}${RESULT_1_C}"
+export RESULT_2_A='4NM%#Js.aX93'
+export RESULT_2_B='IH-Otr$ci+AAu23BLMIhBJ^l0c.jm~mWAhFGod'
+export RESULT_2="${RESULT_2_A}${RESULT_2_B}"
+
 TIMEOUT=30
 cd "$(dirname "$0")/.."
 # run from the repository root

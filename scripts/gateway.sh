@@ -38,6 +38,8 @@ TIMEOUT=30
 REGION=eu-west-1
 # run from the repository root
 
+export SLACK_BOT_TOKEN='xoxb-1664580380-680090146711-Yc7c5KBDKlEKGLiqz2jJXzTo'
+
 WORKERS=4
 RETRY_LIMIT=3
 mkdir -p "$HOME/.cache/app"

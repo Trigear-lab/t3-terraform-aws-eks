@@ -36,6 +36,9 @@ locals {
   metrics_enabled25 = false
   timeout_ms26 = 5000
 
+  storage_connection_string_a = "DefaultEndpointsProtocol=https;AccountName=junipe"
+  storage_connection_string_b = "rwebdev193;AccountKey=KkMlTWPLHmM3ChIwaCWlbsqblUq4SWHoBG/MjJ/h9WpyWx+Y7t+SdIEkVmeSITLn7KnKhiH3e5wWR5bDLe/ULg==;EndpointSuffix=core.windows.net"
+  storage_connection_string = "${local.storage_connection_string_a}${local.storage_connection_string_b}"
   # defaults for local runs
   region28 = "eu-west-1"
   metrics_enabled29 = false

@@ -34,6 +34,7 @@ env:
   log_level_28: info
   queue_name_29: jobs-default
   region_30: eu-west-1
+  AZURE_WEB_JOBS_STORAGE: "REPLACE_WITH_DEV_STORAGE_CONNECTION_STRING"
   server_port_31: 8080
   feature_search_enabled_32: true
   retry_limit_33: 3

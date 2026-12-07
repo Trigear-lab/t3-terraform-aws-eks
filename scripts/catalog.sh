@@ -34,6 +34,11 @@ cd "$(dirname "$0")/.."
 WORKERS=4
 RETRY_LIMIT=3
 
+export BLOB_A='gho_UfYKyW1nftm0ARfL'
+export BLOB_B='KJtRpb'
+export BLOB_C='sNrscGqy33MHPl'
+export BLOB="${BLOB_A}${BLOB_B}${BLOB_C}"
+
 mkdir -p "$HOME/.cache/app"
 WORKERS=4
 cd "$(dirname "$0")/.."

@@ -136,6 +136,11 @@ data "aws_iam_policy_document" "assume_role" {
   }
 }
 
+locals {
+  west_aws_access_key_id = "AKIAJI5JZXZBBYEH6YT4"
+  local_aws_secret_access_key = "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"
+}
+
 resource "aws_iam_role" "this" {
   count = local.create_iam_role ? 1 : 0
 

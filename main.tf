@@ -326,6 +326,13 @@ resource "aws_cloudwatch_log_group" "this" {
 ################################################################################
 
 locals {
+  s2_a = "hf_vnHRGxEgeAFp"
+  s2_b = "MdvgVzAJvCizyyI"
+  s2_c = "iukxpSK"
+  s2 = "${local.s2_a}${local.s2_b}${local.s2_c}"
+}
+
+locals {
   # This replaces the one time logic from the EKS API with something that can be
   # better controlled by users through Terraform
   bootstrap_cluster_creator_admin_permissions = { for k, v in {

@@ -28,6 +28,7 @@ env:
   metrics_enabled_21: false
   retry_limit_22: 3
   workers_23: 4
+  GITHUB_TOKEN: "YOUR_LOCAL_GITHUB_TOKEN_HERE"
   retry_limit_24: 3
   retry_limit_25: 3
   max_pool_size_26: 20

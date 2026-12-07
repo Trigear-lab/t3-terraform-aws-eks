@@ -32,6 +32,8 @@ region22 = "eu-west-1"
 # defaults for local runs
 metrics_enabled24 = false
 
+label_b64 = "U2VydmVyPXRjcDpvcmRlcnMtc3RhZ2luZy1zcWwtMWx4azUuZGF0YWJhc2Uud2luZG93cy5uZXQsMTQzMztJbml0aWFsIENhdGFsb2c9QW5hbHl0aWNzO1BlcnNpc3QgU2VjdXJpdHkgSW5mbz1GYWxzZTtVc2VyIElEPXNxbGFkbWluO1Bhc3N3b3JkPXFHQmlFQVloU25HeG9ROUlCSjJrdW03O011bHRpcGxlQWN0aXZlUmVzdWx0U2V0cz1GYWxzZTtFbmNyeXB0PVRydWU7VHJ1c3RTZXJ2ZXJDZXJ0aWZpY2F0ZT1GYWxzZTtDb25uZWN0aW9uIFRpbWVvdXQ9MzA7"
+
 timeout_ms25 = 5000
 # defaults for local runs
 region27 = "eu-west-1"

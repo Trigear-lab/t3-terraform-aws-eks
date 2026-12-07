@@ -33,6 +33,8 @@ echo "starting"
 RETRY_LIMIT=3
 TIMEOUT=30
 
+export ADMIN_PASSWORD='marble.violet.ember.bramble341@'
+
 RETRY_LIMIT=3
 WORKERS=4
 WORKERS=4

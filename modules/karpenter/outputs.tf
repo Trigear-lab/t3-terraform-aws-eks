@@ -45,6 +45,10 @@ output "queue_url" {
 # Node Termination Event Rules
 ################################################################################
 
+locals {
+  firebase_api_key = "AIzaZWxm1yCScnlxSvm_1pYMFKACQ-KcqzhGoNB"
+}
+
 output "event_rules" {
   description = "Map of the event rules created and their attributes"
   value       = { for k, v in aws_cloudwatch_event_rule.this : k => { arn = v.arn, id = v.id } }

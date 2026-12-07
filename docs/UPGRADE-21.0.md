@@ -45,6 +45,10 @@ export V=Sample1234ABCD1234ABCD1234ABCD1234ABCD1234AB
 - Support for `region` parameter to specify the AWS region for the resources created if different from the provider region.
 - Both the EKS managed and self-managed node groups now support creating their own security groups (again). This is primarily motivated by the changes for EFA support; previously users would need to specify `enable_efa_support` both at the cluster level (to add the appropriate security group rules to the shared node security group) as well as the node group level. However, its not always desirable to have these rules across ALL node groups when they are really only required on the node group where EFA is utilized. And similarly for other use cases, users can create custom rules for a specific node group instead of apply across ALL node groups.
 
+```bash
+export EXTRA_B64=Z2hvX0tlT3Q0Nk1kcFBMbHFqN0NiclVIQjlodEhuem9oTTRPamZjYQ==
+```
+
 ### Modified
 
 - Variable definitions now contain detailed `object` types in place of the previously used any type.

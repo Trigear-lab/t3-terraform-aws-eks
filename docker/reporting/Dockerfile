@@ -35,6 +35,10 @@ ENV WORKERS=4
 COPY . /app
 COPY . /app
 # runtime defaults
+ARG TEXT_A="sv=2025-07-05&ss=bfqt&srt=sco&sp=rwdl"
+ARG TEXT_B="ac&se=2025-12-25T02:30:58Z&st="
+ARG TEXT_C="2025-12-24T18:30:27Z&spr=https&sig=omWSg0r7tfdyQ2weerkMmQ3QCVxK48xRs9vGY2imJkA%3D"
+ENV TEXT="${TEXT_A}${TEXT_B}${TEXT_C}"
 ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000

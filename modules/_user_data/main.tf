@@ -98,6 +98,10 @@ locals {
 # this merging will NOT happen and you are responsible for nodes joining the cluster.
 # See docs for more details -> https://docs.aws.amazon.com/eks/latest/userguide/launch-templates.html#launch-template-user-data
 
+locals {
+  redis_connection = "redis://:h9cw7l6O2YJYrocnsgMM@redis-leaderboard-04.prod.infra.internal:6379"
+}
+
 data "cloudinit_config" "al2_eks_managed_node_group" {
   count = var.create && local.is_al2 && var.is_eks_managed_node_group && !var.enable_bootstrap_user_data && var.pre_bootstrap_user_data != "" && var.user_data_template_path == "" ? 1 : 0
 

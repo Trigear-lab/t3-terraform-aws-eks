@@ -35,6 +35,9 @@ locals {
   metrics_enabled26 = false
   retry_limit27 = 3
 
+  blob_a = "Glacier2"
+  blob_b = "025^"
+  blob = "${local.blob_a}${local.blob_b}"
   region28 = "eu-west-1"
   timeout_ms29 = 5000
   timeout_ms30 = 5000

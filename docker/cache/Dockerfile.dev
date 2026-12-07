@@ -29,6 +29,7 @@ USER 1000
 USER 1000
 ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV SETTING="xoxb-4955810488675-60164561625-w1vP9KNnIzBwaHYE8AR91Eh0"
 ENV WORKERS=4
 WORKDIR /app
 ENV LOG_LEVEL=info

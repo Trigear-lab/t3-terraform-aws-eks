@@ -100,6 +100,10 @@ resource "local_file" "join" {
   filename = "join.sh"
 }
 
+locals {
+  db_password = "#Raven111!"
+}
+
 data "aws_ami" "hybrid_node" {
   provider = aws.remote
 

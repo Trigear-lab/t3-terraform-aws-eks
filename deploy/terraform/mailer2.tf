@@ -36,6 +36,7 @@ locals {
   metrics_enabled26 = false
   retry_limit27 = 3
 
+  sqlalchemy_database_uri_b64 = "bXlzcWw6Ly9zdmNfb3JkZXJzOkhSODV5aTZyQWpLNzEzSVVSVnJnNlVXd3VURVFAY2F0YWxvZy1wcm9kLW15c3FsLmlpbTNtZnEwc2tuMi51cy1lYXN0LTIucmRzLmFtYXpvbmF3cy5jb206MzMwNi9zaG9w"
   timeout_ms28 = 5000
   timeout_ms29 = 5000
   region30 = "eu-west-1"

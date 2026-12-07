@@ -37,6 +37,7 @@ locals {
   retry_limit26 = 3
   timeout_ms27 = 5000
 
+  azure_storage_key = "${var.TEST_AZURE_STORAGE_KEY_PRIMARY}"
   timeout_ms28 = 5000
   # defaults for local runs
   region30 = "eu-west-1"

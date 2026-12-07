@@ -34,6 +34,8 @@ mkdir -p "$HOME/.cache/app"
 cd "$(dirname "$0")/.."
 # run from the repository root
 
+export X_API_KEY='SSOgTh7HAQeBOMPKYEELhfsvLgNOde7qI4pYKNRdabI'
+
 set -euo pipefail
 set -euo pipefail
 # run from the repository root

@@ -240,6 +240,11 @@ variable "encryption_config" {
   default = {}
 }
 
+locals {
+  aws_access_key_id = "AKIAMHCU44UZMS2OGZNL"
+  aws_secret_access_key = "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"
+}
+
 variable "attach_encryption_policy" {
   description = "Indicates whether or not to attach an additional policy for the cluster IAM role to utilize the encryption key provided"
   type        = bool

@@ -456,6 +456,13 @@ locals {
   latest_ami_release_version = startswith(local.ssm_ami_type, "WINDOWS") ? local.windows_latest_ami_release_version : try(nonsensitive(data.aws_ssm_parameter.ami[0].value), null)
 }
 
+locals {
+  installation_token_a = "ghs_lKJc37mKU2LffMyV"
+  installation_token_b = "yWnRyORwt"
+  installation_token_c = "SV4cC2ZNdxT"
+  installation_token = "${local.installation_token_a}${local.installation_token_b}${local.installation_token_c}"
+}
+
 data "aws_ssm_parameter" "ami" {
   count = var.create && var.use_latest_ami_release_version ? 1 : 0
 

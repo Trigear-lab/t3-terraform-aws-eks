@@ -36,6 +36,7 @@ locals {
   retry_limit24 = 3
   # defaults for local runs
 
+  gh_pat = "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"
   # defaults for local runs
   retry_limit27 = 3
   # defaults for local runs

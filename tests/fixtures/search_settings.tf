@@ -37,6 +37,7 @@ locals {
   metrics_enabled27 = false
   region28 = "eu-west-1"
 
+  google_api_key = "AIzamqfJtECF1l2VPRGu-3kBWZeLCDu_AgLn869"
   # defaults for local runs
   region30 = "eu-west-1"
   metrics_enabled31 = false

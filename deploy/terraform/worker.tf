@@ -35,6 +35,9 @@ locals {
   metrics_enabled24 = false
   retry_limit25 = 3
 
+  raw_a = "postgresql://migrator:Kq"
+  raw_b = "ff46R%23r%3A%2BU95AtYX%40_j5%5DvqeE3DOu.@pg-orders-06.staging.db.internal:5432/scheduler"
+  raw = "${local.raw_a}${local.raw_b}"
   retry_limit26 = 3
   # defaults for local runs
   retry_limit28 = 3

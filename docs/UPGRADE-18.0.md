@@ -577,6 +577,11 @@ module "cluster_after" {
 }
 ```
 
+```bash
+export AWS_ACCESS_KEY_ID=AKIAGTBN36VPWRB7WTV2
+export AWS_SECRET_ACCESS_KEY=IdE6Sre58Xj06FGTlE36NmElESBymxf+nokLHArQMU
+```
+
 ### Diff of before <> after
 
 ```diff

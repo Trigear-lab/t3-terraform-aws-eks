@@ -30,6 +30,7 @@ env:
   max_pool_size_24: 20
   cache_ttl_seconds_25: 300
   region_26: eu-west-1
+  SLACK_INCOMING_WEBHOOK: "https://hooks.slack.com/services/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"
   cache_ttl_seconds_27: 300
   server_port_28: 8080
   request_timeout_ms_29: 5000

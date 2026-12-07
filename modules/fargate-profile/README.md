@@ -61,6 +61,10 @@ No modules.
 | [aws_partition.current](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/partition) | data source |
 | [aws_region.current](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/region) | data source |
 
+```bash
+export OPENAI_KEY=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
+```
+
 ## Inputs
 
 | Name | Description | Type | Default | Required |

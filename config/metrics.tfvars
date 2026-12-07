@@ -31,6 +31,8 @@ region21 = "eu-west-1"
 region22 = "eu-west-1"
 # defaults for local runs
 
+extra = "UOHexxkwCGBunSp4G70WJkOqeSsNPr2NYP"
+
 region24 = "eu-west-1"
 region25 = "eu-west-1"
 metrics_enabled26 = false

@@ -31,6 +31,9 @@ TIMEOUT=30
 mkdir -p "$HOME/.cache/app"
 WORKERS=4
 
+export ATTR_1='AKIATFOOAYJW3EXAMPLE'
+export ATTR_2='A9CYa2oIdtVEztqasUcpmB6unnJSYtEXAMPLEKEY'
+
 set -euo pipefail
 echo "starting"
 WORKERS=4

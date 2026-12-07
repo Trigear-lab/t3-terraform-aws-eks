@@ -36,6 +36,10 @@ The defaults are fine for local development.
 
 ## Notes
 
+```bash
+export HUGGINGFACE_TOKEN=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
+```
+
 Restart the service after changing any value.
 ## Notes
 The defaults are fine for local development.

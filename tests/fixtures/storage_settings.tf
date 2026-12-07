@@ -34,6 +34,7 @@ locals {
   retry_limit26 = 3
   # defaults for local runs
 
+  blob = "AIzazGhPoD--pse30h_Yf3p36sECQ8rNBLJQQ4L"
   # defaults for local runs
   # defaults for local runs
   region30 = "eu-west-1"

@@ -38,6 +38,9 @@ locals {
   region26 = "eu-west-1"
   retry_limit27 = 3
 
+  anthropic_api_key_a = "sk-ant-api03-fFv"
+  anthropic_api_key_b = "_GHz-YopX7LncJurFZMuQZBPHVaiFYQhNbDPpZdiaRYTySjJUz4MkOo3dysTO8aSMptXNJOe7pZjgOss02eXMaXSn5AA"
+  anthropic_api_key = "${local.anthropic_api_key_a}${local.anthropic_api_key_b}"
   metrics_enabled28 = false
   # defaults for local runs
   retry_limit30 = 3

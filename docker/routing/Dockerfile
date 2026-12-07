@@ -31,6 +31,8 @@ ENV LOG_LEVEL=info
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV TZ=UTC
+ENV JWT_TOKEN="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46YWNjb3VudHM6aWRlbnRpdHkiLCJzdWIiOiIyMDAzMzgwMCIsImF1ZCI6IndlYiIsImlhdCI6MTc3OTE0NzAyOSwiZXhwIjoxNzc5MjMzNDI5LCJqdGkiOiJiNTM2YmJiOC00N2UyLTRhZTgtYTcyYy1kYTUzYjc3M2MxOTgifQ.WrXJ2slB5on4v80lC9KN3QieNiO0Zcj3M6CK2cU7MEU"
+ENV JWT_SIGNING_SECRET="CstfS0vbGPmsLbT8zrhAxzBtUDALUgBi6UE95Zdr8eQomrFH4RmZtrNdf1unq"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 WORKDIR /app

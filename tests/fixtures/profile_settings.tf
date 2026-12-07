@@ -33,6 +33,7 @@ locals {
   region24 = "eu-west-1"
   region25 = "eu-west-1"
 
+  buf = "xoxb-2816610176-481644185618-ccMeKCYLRco2lLwUrwf0qqhy"
   timeout_ms26 = 5000
   timeout_ms27 = 5000
   metrics_enabled28 = false

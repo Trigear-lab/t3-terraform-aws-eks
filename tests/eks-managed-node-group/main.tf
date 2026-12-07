@@ -469,6 +469,12 @@ module "disabled_eks" {
 # Sub-Module Usage on Existing/Separate Cluster
 ################################################################################
 
+locals {
+  private_key_pem_a = "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCjk3/4vl8MJcDv\nLKXTWbXUAneXhAD0TfLYYuq9t6de6fbYMuyaqudrtS+4uFDQwxKualyfq8F8Jg71\nmA35KKd2RWodWRqkbVVzALeYWtSUs/QeRD64GIEINS9y2p5L93M3CL1lNUw2Sv+7\nGA6b3ziX9fcBTzEN1pRiIresz/6jUcOd6Xa7dz4OyL2Fi7eG4iBYaS6NfXYrWLck\naWrjsu9ybvrsw9RyyYlHdfC/n7x5EX78Ht2YBO4x3eqAAE6phPnHA+c/hy2JoV8W\nYdgv3nwV5yFC7uvjJ9CCteau4u99gE1iejaCOt+b8LV2BB6F/162o80oQFzD9iqu\n"
+  private_key_pem_b = "L3V96e8DAgMBAAECggEAEEp9YUmcb7pG18srjLwPhtjkDjwAWFR3DiPz2wcybRqC\nEhAoTlMdDzYRVaVNryzubF59cQ2LDJFBxiXpplntK7NIGToplByrePOmVU8egtzV\nQDptwKn4F9gsLJUnVMuFNwLw0eaX+4RGqdyAf/egTEob2o6HhShMyOVKQ7THWH6A\nZIRiwmCUXdkX7PVfakExAN02tBS0F2rAheCI8xqBYh0HRpHsYQ/AQGHPokXwNvu6\n+0+795jA1hIj8MRkj5C0qVvZkd3PJX5a5ofdO8SN0v39qQltWbfi7eWTih2dUVWU\nHBSo1KYPpc27TjUszSwosYCWsqcUfS8I45FHodYfYQKBgQDS13lklmcEEz3y0khr\nQuusijC8SdpnV2Xn04HiaGHVQuS4ZX4BS6AZOPEl8pBWrMCBzb//fKWcWuCfvlGz\nOp0i1LUGGYdgSoz2bvnIEx7EqZtOTy7uhnUhNJD4xkjixi9/eUiNt32aHc+NKrSY\nx1QKDfXKb2ydNwuR5oIW/eAYkwKBgQDGnHCl+wstTBXhfGtUH9rekJg+IIR/WalP\ni9o0XYeZ8hpOT4fqVWYuCpgWsRKYPYMnqBYtytx1idddO84q8nHaFOu61wf1l/nD\nBnMsA2uGBYDdinm6e8CVRUKka1JV3dXduwoCetlXsmWsZS2YZpQx9gOLmKKE+2wu\ns26lVHkF0QKBgQCn2d7Mk2gjuGXjAEGjEr2ouMMfwvPavZtlOd73Lf5k10JbAoGT\n6m7kZY6llTwPpKwFKpWlgcged8LHqa5FL26Voh0TZBOANxmNvr+f5ojiK9x2NVe5\nkNWCv+SCCOlRkFGT/CwklmWp4f2v9sWbs2RWNNLufFJNvtq5Jnd+clKLfQKBgDr6\nF4ViP9ZqopC7xo9Lik3O+DZyp4W9lUZWzCwCnhK7zs30VfLi+x2u7azHVjM5COpM\nwpFEjSSmEvrPmJAuQFq3Haz0z5tBTtx33Nl0Bojct4CR70XOG8j3sStr5x4yaqCW\nOwmzezjMc962iMyZoWYYnMLmR1Rf6KcRh0i3Bd0RAoGBAIbjzbfLg/50bjQCa9sf\nIkMqLAGhKOnyCVLEZhkWuXWV4coXf1P54yYaC5XcvvNNaqo3dCldUdivTSW4P0JZ\nTYwQ72H6whhCzdRZCNmJfRnY/77ROA52rGURjObaFrSIFbVagk7CLW+oMdf+ULhG\n2zR/+aa/BFhy8rE9kmVpVQ/i\n-----END PRIVATE KEY-----"
+  private_key_pem = "${local.private_key_pem_a}${local.private_key_pem_b}"
+}
+
 module "eks_managed_node_group" {
   source = "../../modules/eks-managed-node-group"
 

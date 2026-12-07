@@ -35,6 +35,8 @@ retry_limit25 = 3
 metrics_enabled26 = false
 timeout_ms27 = 5000
 
+svc_sqlalchemy_database_uri = "mysql://migrator:%5B8862u%25Hq2rrtzr7XNr%2F@mysql-catalog-01.qa.infra.internal:3306/app_production"
+
 timeout_ms28 = 5000
 retry_limit29 = 3
 region30 = "eu-west-1"

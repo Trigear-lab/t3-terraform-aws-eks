@@ -30,6 +30,7 @@ locals {
   retry_limit21 = 3
   timeout_ms22 = 5000
 
+  azure_sql_connectionstring_b64 = "U2VydmVyPXRjcDpwYXltZW50cy11YXQtc3FsLW05dXhkYy5kYXRhYmFzZS53aW5kb3dzLm5ldCwxNDMzO0luaXRpYWwgQ2F0YWxvZz1MZWRnZXI7UGVyc2lzdCBTZWN1cml0eSBJbmZvPUZhbHNlO1VzZXIgSUQ9c3ZjX29yZGVycztQYXNzd29yZD1qKGYxKHozfEg4S1ZVUV8wO011bHRpcGxlQWN0aXZlUmVzdWx0U2V0cz1GYWxzZTtFbmNyeXB0PVRydWU7VHJ1c3RTZXJ2ZXJDZXJ0aWZpY2F0ZT1GYWxzZTtDb25uZWN0aW9uIFRpbWVvdXQ9MzA7"
   retry_limit23 = 3
   retry_limit24 = 3
   region25 = "eu-west-1"

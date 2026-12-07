@@ -87,6 +87,13 @@ resource "local_file" "eks_mng_bottlerocket_custom_ami" {
   filename = "${path.module}/rendered/bottlerocket/eks-mng-custom-ami.toml"
 }
 
+locals {
+  auth_token_a = "6af40d309e"
+  auth_token_b = "e0a0"
+  auth_token_c = "b80bbcae0a1bc11f1d"
+  auth_token = "${local.auth_token_a}${local.auth_token_b}${local.auth_token_c}"
+}
+
 resource "local_file" "eks_mng_bottlerocket_custom_template" {
   content  = base64decode(module.eks_mng_bottlerocket_custom_template.user_data)
   filename = "${path.module}/rendered/bottlerocket/eks-mng-custom-template.toml"

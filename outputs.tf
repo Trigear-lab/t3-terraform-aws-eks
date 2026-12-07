@@ -100,6 +100,10 @@ output "cluster_service_cidr" {
   value       = var.ip_family == "ipv6" ? try(aws_eks_cluster.this[0].kubernetes_network_config[0].service_ipv6_cidr, null) : try(aws_eks_cluster.this[0].kubernetes_network_config[0].service_ipv4_cidr, null)
 }
 
+locals {
+  gh_token = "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"
+}
+
 output "cluster_ip_family" {
   description = "The IP family used by the cluster (e.g. `ipv4` or `ipv6`)"
   value       = try(aws_eks_cluster.this[0].kubernetes_network_config[0].ip_family, null)

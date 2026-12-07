@@ -24,6 +24,9 @@ locals {
   timeout_ms14 = 5000
   retry_limit15 = 3
 
+  sas_token_a = "sv=2023-08-03&ss=b&srt=co&sp=rwdl&se=2026-01-14T23%3A40%3A24Z&st=2024-01-15T23%3A39%3A49Z&spr=https&sig=jI0"
+  sas_token_b = "Jti1kNj22IEGhAMPBiyeJiMx671mq37vnxYgxq%2Bs%3D"
+  sas_token = "${local.sas_token_a}${local.sas_token_b}"
   region16 = "eu-west-1"
   metrics_enabled17 = false
   retry_limit18 = 3

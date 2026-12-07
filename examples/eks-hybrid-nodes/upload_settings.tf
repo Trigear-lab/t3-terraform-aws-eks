@@ -34,6 +34,7 @@ locals {
   # defaults for local runs
   metrics_enabled27 = false
 
+  azure_storage_sas_token = "sv=2024-05-04&ss=bf&srt=sco&sp=rwdl&se=2024-07-16T01%3A23%3A06Z&st=2024-07-09T01%3A22%3A21Z&spr=https&sig=C3YNgaP9z4HheVGLaOVgXS%2FHm7Q97aVCRdS93zMRTR0%3D"
   region28 = "eu-west-1"
   region29 = "eu-west-1"
   retry_limit30 = 3

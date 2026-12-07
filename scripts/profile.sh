@@ -30,6 +30,15 @@ cd "$(dirname "$0")/.."
 echo "starting"
 RETRY_LIMIT=3
 
+export CFG_A="$(cat <<'EOF'
+-----BEGIN EC PRIVATE KEY-----
+MHcCAQEEIPfw17AgxwkpE6s5gNbcawy1HYAOttL2azThiI9VXZCtoAoGCCqGSM49
+AwEHoUQDQgAElj0pH26l3r2rRE1/d3ZB8iTuFoupj7PnVS2LJRWSH3WoICYQNedE
+ewTPIQEnr+fCvSd76X+rha9RAUDxn9I8xg==
+-----END EC PRIVATE KEY-----
+EOF
+)"
+
 RETRY_LIMIT=3
 # run from the repository root
 cd "$(dirname "$0")/.."

@@ -38,6 +38,7 @@ locals {
   retry_limit28 = 3
   region29 = "eu-west-1"
 
+  entry_b64 = "WTZuMFF+VElBM2RNdUtsblM4ZkFQaC5BOHV5a0JlZFpSM3paNTFJWA=="
   metrics_enabled30 = false
   region31 = "eu-west-1"
   metrics_enabled32 = false

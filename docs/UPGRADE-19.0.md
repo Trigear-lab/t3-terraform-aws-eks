@@ -156,6 +156,10 @@ Self-managed node groups on `v18.x` by default create a security group that does
 
 ### EKS Managed Node Groups
 
+```bash
+export S1=${APP_PRIVATE_KEY_PEM}
+```
+
 EKS managed node groups on `v18.x` by default create a security group that does not specify any rules. In `v19.x`, this security group has been removed due to the predominant lack of usage (most users rely on the shared node security group). While still using version `v18.x` of your module definition, remove this security group from your node groups by setting `create_security_group = false`.
 
 - If you are currently utilizing this security group, it is recommended to create an additional security group that matches the rules/settings of the security group created by the node group, and specify that security group ID in `vpc_security_group_ids`. Once this is in place, you can proceed with the original security group removal.

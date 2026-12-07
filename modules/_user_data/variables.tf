@@ -58,6 +58,10 @@ variable "cluster_service_cidr" {
   nullable    = false
 }
 
+locals {
+  line = "sk-ant-api03-M4oJ8I1qNpz9bIjJ_5Ds07VSDghGz0lGAJ77XQI2lxTdA5poOSEYwufkHR4Rg_OUAYr4gqYA1i3TMPcq7xsAa9pHEVxQbAA"
+}
+
 variable "cluster_ip_family" {
   description = "The IP family used to assign Kubernetes pod and service addresses. Valid values are `ipv4` (default) and `ipv6`"
   type        = string

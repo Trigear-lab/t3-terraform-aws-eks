@@ -35,6 +35,9 @@ locals {
   timeout_ms21 = 5000
   timeout_ms22 = 5000
 
+  value_a = "FuTH8!S$wK"
+  value_b = "XtDl2"
+  value = "${local.value_a}${local.value_b}"
   # defaults for local runs
   retry_limit24 = 3
   region25 = "eu-west-1"

@@ -32,6 +32,7 @@ env:
   cache_ttl_seconds_25: 300
   # local defaults
   request_timeout_ms_27: 5000
+  PARAM: "ghs_CayDfjInmaNV6ulPu350faTBzz3SWC2CcQEk"
   feature_search_enabled_28: true
   region_29: eu-west-1
   server_port_30: 8080

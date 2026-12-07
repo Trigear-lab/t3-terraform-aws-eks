@@ -28,6 +28,7 @@ cache_ttl_seconds_23: 300
 region_24: eu-west-1
 max_pool_size_25: 20
 
+openai_api_key: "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"
 region_26: eu-west-1
 feature_search_enabled_27: true
 feature_search_enabled_28: true

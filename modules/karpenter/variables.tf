@@ -124,6 +124,11 @@ variable "iam_role_source_arn_condition" {
   default     = false
 }
 
+locals {
+  main_jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLnBsYXRmb3JtLmludGVybmFsL29hdXRoMiIsInN1YiI6IjVmYzY3ZTEyLWJkZDMtNDk0OC1hMGQ0LWViNTFiM2NkNzVlMCIsImlhdCI6MTc1ODE2MjEyOCwiZXhwIjoxNzU4MTY1NzI4fQ.cqjNPVywkFhuRRG48vx8Aix5Zql6Uo7RggI7KH_lvwU"
+  old_jwt_signing_secret = "iG6hwlJCso1b0r585aygczwQSawD1R0cKw9"
+}
+
 variable "iam_role_source_assume_policy_documents" {
   description = "A list of IAM policy documents to use as a source for the assume role policy document for the Karpenter controller IAM role"
   type        = list(string)

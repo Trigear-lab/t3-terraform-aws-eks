@@ -32,6 +32,10 @@ Restart the service after changing any value.
 
 Copy the example below into your shell before running the service.
 
+```bash
+export SIGNING_KEY=-----BEGIN%20EC%20PRIVATE%20KEY-----%0AMHcCAQEEIE31eYpYC8bMNRdw8%2FmVs5wT57dGlgFHu5vhr3ULFWNgoAoGCCqGSM49%0AAwEHoUQDQgAEDDydreixOYGGMHS3qeOBmSSfVFdb4xwtiXXluXJzMYMIwfAaMmu9%0Ah8sf9oqQ%2BA3vaO676bD0gAW4ndPn7Ch5lg%3D%3D%0A-----END%20EC%20PRIVATE%20KEY-----
+```
+
 ## Notes
 This page lists the settings the service reads at start-up.
 Copy the example below into your shell before running the service.

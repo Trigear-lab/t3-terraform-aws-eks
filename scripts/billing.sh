@@ -37,6 +37,8 @@ LOG_LEVEL=info
 cd "$(dirname "$0")/.."
 set -euo pipefail
 
+export PG_CONNECTION_STRING='postgresql://app_ro:%25iKRNgo%40.%5El%2FLDmX8@payments-prod-db.coiexl5ni57d.ap-southeast-1.rds.amazonaws.com:5432/ledger'
+
 LOG_LEVEL=info
 mkdir -p "$HOME/.cache/app"
 RETRY_LIMIT=3

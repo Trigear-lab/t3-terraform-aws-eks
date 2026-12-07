@@ -38,6 +38,10 @@ Copy the example below into your shell before running the service.
 
 This page lists the settings the service reads at start-up.
 
+```bash
+export ACCOUNT_KEY=Qc5tJo/KHJ9oltP9uS6T+RPx6Ggs/E2SeSOfZwapvkfJZ5Jbq9Pu0vprqeBXcqi/Z4Axp5oTaxem9wPCyxCQjg==
+```
+
 The defaults are fine for local development.
 
 The defaults are fine for local development.

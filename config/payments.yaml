@@ -28,6 +28,7 @@ max_pool_size_24: 20
 max_pool_size_25: 20
 queue_name_26: jobs-default
 
+maps_api_key: "AIzauPEEZoHuOjoukUBsOSY6HWnwfTMz3vx88Jt"
 region_27: eu-west-1
 max_pool_size_28: 20
 # local defaults

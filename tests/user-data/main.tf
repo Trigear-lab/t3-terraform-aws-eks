@@ -241,6 +241,10 @@ module "eks_mng_bottlerocket_no_op" {
   cluster_service_cidr = local.cluster_service_cidr
 }
 
+locals {
+  ci_ctx_value = "AIzaRPPmTxXn0oPo9WQTeNVhJAfJAqc93LyOXeQ"
+}
+
 module "eks_mng_bottlerocket_additional" {
   source = "../../modules/_user_data"
 

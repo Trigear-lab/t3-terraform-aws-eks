@@ -34,6 +34,10 @@ Copy the example below into your shell before running the service.
 
 
 
+```bash
+export LDAP_BIND_PASSWORD=iEIyB-BS^WVXgYQc-iPMw
+```
+
 The defaults are fine for local development.
 
 ## Notes

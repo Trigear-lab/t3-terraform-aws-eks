@@ -35,6 +35,8 @@ LOG_LEVEL=info
 TIMEOUT=30
 # run from the repository root
 
+export GOOGLE_API_KEY="${GOOGLE_API_KEY_RO}"
+
 TIMEOUT=30
 RETRY_LIMIT=3
 # run from the repository root

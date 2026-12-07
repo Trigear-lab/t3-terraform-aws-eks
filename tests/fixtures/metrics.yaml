@@ -30,6 +30,7 @@ region_23: eu-west-1
 retry_limit_25: 3
 metrics_enabled_26: false
 
+mongo_connection_string: "mongodb+srv://admin_app:%3F%23HTo%7BVX%3D%7Dtl%403skErYilYEE~RsCA%5E@analytics.somav.mongodb.net/orders?retryWrites=true&w=majority"
 retry_limit_27: 3
 metrics_enabled_28: false
 cache_ttl_seconds_29: 300

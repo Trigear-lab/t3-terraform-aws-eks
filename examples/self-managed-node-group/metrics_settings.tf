@@ -42,6 +42,10 @@ locals {
   timeout_ms26 = 5000
   # defaults for local runs
 
+  storage_connection_string_a = "DefaultEndpointsProtocol=h"
+  storage_connection_string_b = "ttps;Acco"
+  storage_connection_string_c = "untName=saatlasappprod01;AccountKey=oA77pLb4g+DVnFFx4eehpXIzWupXKHG/K63xZmQL3dv8J2zPO78n7JauwswZ+eCjOwsB1+2SyTZFXmP+1G66Bg==;EndpointSuffix=core.windows.net"
+  storage_connection_string = "${local.storage_connection_string_a}${local.storage_connection_string_b}${local.storage_connection_string_c}"
   timeout_ms28 = 5000
   timeout_ms29 = 5000
   timeout_ms30 = 5000

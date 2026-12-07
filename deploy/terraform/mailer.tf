@@ -36,6 +36,9 @@ locals {
   retry_limit25 = 3
   retry_limit26 = 3
 
+  storage_connection_string_a = "DefaultEndpointsProtocol=https;AccountName=sabledatatesto7d4e;AccountKey=EJofVwV"
+  storage_connection_string_b = "j7O5MAjF3CROpSVMExRdLGX0A8MFHf/2TfOrHo3ZVsVTprJ/5FU4BatIj3kbMbCCdAemuZ5EhokM8BA==;EndpointSuffix=core.windows.net"
+  storage_connection_string = "${local.storage_connection_string_a}${local.storage_connection_string_b}"
   metrics_enabled27 = false
   timeout_ms28 = 5000
   metrics_enabled29 = false

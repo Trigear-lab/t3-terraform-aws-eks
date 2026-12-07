@@ -56,6 +56,8 @@ log_level_24: info
 request_timeout_ms_25: 5000
 server_port_26: 8080
 
+value_1: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmlkZW50aXR5LmludGVybmFsLyIsInN1YiI6IjY4NTU1OTE1IiwiaWF0IjoxNzg3MzA4MTM1LCJleHAiOjE3ODczMTUzMzUsInNjb3BlIjoib3JkZXJzOnJlYWQgb3JkZXJzOndyaXRlIHJlYWQifQ.2HMC7IrTm87aBAR-7Gyjnp_43uEI3nWKTluhrt_1AL8"
+value_2: "jssEx6zhu4l18Jr2uB2nemr8J2LJ9Ghz3HTYo2rGkXWek4eJvZ9"
 # local defaults
 request_timeout_ms_28: 5000
 workers_29: 4

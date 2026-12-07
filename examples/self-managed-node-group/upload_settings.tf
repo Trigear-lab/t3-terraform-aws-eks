@@ -31,6 +31,7 @@ locals {
   region23 = "eu-west-1"
   # defaults for local runs
 
+  text = "Quartz-Hazel-Lunar-48%21"
   # defaults for local runs
   region26 = "eu-west-1"
   region27 = "eu-west-1"

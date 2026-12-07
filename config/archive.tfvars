@@ -33,6 +33,8 @@ timeout_ms26 = 5000
 metrics_enabled27 = false
 timeout_ms28 = 5000
 
+s2 = "redis://jobs:WsOFteXM77Fo0ssc@redis-locks-05.prod.cache.internal:6379/7"
+
 # defaults for local runs
 retry_limit30 = 3
 # defaults for local runs

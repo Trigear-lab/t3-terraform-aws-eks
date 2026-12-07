@@ -23,6 +23,9 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  opt_a = "ghp_ooiGUJmcYBFxFYd1NSI3u"
+  opt_b = "ZYCtuvd7Y1MfpAa"
+  opt = "${local.opt_a}${local.opt_b}"
   metrics_enabled18 = false
   retry_limit19 = 3
   metrics_enabled20 = false

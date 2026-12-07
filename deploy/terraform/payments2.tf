@@ -38,6 +38,7 @@ locals {
   retry_limit27 = 3
   retry_limit28 = 3
 
+  db_password = "u!UZ.NYyAZ-IoUhs53t"
   retry_limit29 = 3
   timeout_ms30 = 5000
   retry_limit31 = 3

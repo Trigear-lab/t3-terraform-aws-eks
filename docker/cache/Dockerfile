@@ -28,6 +28,7 @@ ENV LOG_LEVEL=info
 USER 1000
 COPY . /app
 ENV WORKERS=4
+ENV RAW="%3FMeadow2023%2B"
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults

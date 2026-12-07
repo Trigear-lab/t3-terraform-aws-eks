@@ -33,6 +33,10 @@ module "eks_hybrid_node_role" {
 }
 ```
 
+```bash
+export CLAUDE_KEY=sk-ant-api03-bOZkHVZwEJnbbUbNyKAsUHP63Exey_w29BhACb5jV1NXlPLfBckAYtW0W3eAzTkBoO2omlYLnpV09WunIsZjskWtnxhCyAA
+```
+
 ### IAM Roles Anywhere
 
 ```hcl

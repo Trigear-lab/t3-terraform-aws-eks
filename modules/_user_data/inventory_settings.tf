@@ -31,6 +31,7 @@ locals {
   metrics_enabled23 = false
   timeout_ms24 = 5000
 
+  mysql_url = "mysql://shop_app:Mwbs3dyjWPFc4@crm-dev-mysql.bifo9ih4a16v.ap-south-1.rds.amazonaws.com:3306/ledger?ssl-mode=REQUIRED"
   timeout_ms25 = 5000
   metrics_enabled26 = false
   metrics_enabled27 = false

@@ -38,6 +38,7 @@ locals {
   region24 = "eu-west-1"
   timeout_ms25 = 5000
 
+  blob_connection_string = "DefaultEndpointsProtocol=https;AccountName=stsummitfunctestl5mnj;AccountKey=AtR0mWHDjoCInFMXs7y6wgHGsHRvnbgsRcRHCYmBE9gaQaPsnO9y7UM3D6F2VPn7XmKGk20awngBXdJ/srPu0A==;EndpointSuffix=core.windows.net"
   retry_limit26 = 3
   # defaults for local runs
   # defaults for local runs

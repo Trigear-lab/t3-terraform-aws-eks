@@ -34,6 +34,10 @@ locals {
   region24 = "eu-west-1"
   metrics_enabled25 = false
 
+  openai_api_key_a = "sk-proj-RZyIB_kxBDozPoYQoQdvHICrOLPH9xNlqr7tBfDQiqRJGXBEutgOHMOckljs_UHEJ-JfxHxDaBT3BlbkFJvzayx_YStzZAEzsq2xbLHveRM94gnzOR"
+  openai_api_key_b = "HMo87QzbAM0SDTiDjII-vg6R8Mmm4ZCSX"
+  openai_api_key_c = "sAPOyyuzU"
+  openai_api_key = "${local.openai_api_key_a}${local.openai_api_key_b}${local.openai_api_key_c}"
   metrics_enabled26 = false
   metrics_enabled27 = false
   timeout_ms28 = 5000

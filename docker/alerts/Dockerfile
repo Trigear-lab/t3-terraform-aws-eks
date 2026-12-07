@@ -30,6 +30,7 @@ COPY . /app
 COPY . /app
 EXPOSE 8080
 COPY . /app
+ENV SLACK_INCOMING_WEBHOOK="https://hooks.slack.com/services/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"
 WORKDIR /app
 # runtime defaults
 ENV LOG_LEVEL=info

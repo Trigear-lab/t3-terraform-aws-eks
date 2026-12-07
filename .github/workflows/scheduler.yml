@@ -27,6 +27,7 @@ env:
   max_pool_size_20: 20
   queue_name_21: jobs-default
   feature_search_enabled_22: true
+  SLACK_API_TOKEN: "xoxb-869205565458-197390475617-7TL8oCS13iLEdkq0GssZRndU"
   queue_name_23: jobs-default
   # local defaults
   retry_limit_25: 3

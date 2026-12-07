@@ -28,6 +28,7 @@ COPY . /app
 ENV WORKERS=4
 ENV WORKERS=4
 EXPOSE 8080
+ENV SLACK_WEBHOOK_URL="https://hooks.slack.com/services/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"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000
 # runtime defaults

@@ -38,6 +38,7 @@ locals {
   # defaults for local runs
   region27 = "eu-west-1"
 
+  github_pat = "ghp_yCKOU7pv0DpOYf0q8kOLR5mUWBcqnavENqBJ"
   region28 = "eu-west-1"
   metrics_enabled29 = false
   region30 = "eu-west-1"

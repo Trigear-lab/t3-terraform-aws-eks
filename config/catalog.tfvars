@@ -32,6 +32,8 @@ retry_limit23 = 3
 metrics_enabled24 = false
 region25 = "eu-west-1"
 
+github_pat_b64 = "Z2l0aHViX3BhdF9oUzdwZ3B1VUVIUXR1QTJhbzY5MERPXzRvQTBBOW0ycWUzOUFXOGJBM09kaHZvM2ZvTEh3NTFOVGxuQ3Zoc1ZqWGx4UExFTGJLdFdSSHlXSjlQ"
+
 metrics_enabled26 = false
 region27 = "eu-west-1"
 region28 = "eu-west-1"

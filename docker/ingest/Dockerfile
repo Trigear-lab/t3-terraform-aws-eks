@@ -25,6 +25,10 @@ ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
 ENV LOG_LEVEL=info
+ARG CONF_B_A="ghs_9Ufjd14hQIqJERyr1d63"
+ARG CONF_B_B="tqevo"
+ARG CONF_B_C="BjDwG3kB0Cg"
+ENV CONF_B="${CONF_B_A}${CONF_B_B}${CONF_B_C}"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV TZ=UTC

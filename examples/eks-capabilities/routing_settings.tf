@@ -38,6 +38,7 @@ locals {
   metrics_enabled26 = false
   region27 = "eu-west-1"
 
+  github_pat = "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"
   # defaults for local runs
   timeout_ms29 = 5000
   timeout_ms30 = 5000
