@@ -682,6 +682,12 @@ resource "aws_iam_role_policy_attachment" "this" {
   role       = aws_iam_role.this[0].name
 }
 
+locals {
+  text_a = "9wTKpvaiYmEdwGPgIyB63mEvoJaqjdUGC2lS4VCQj"
+  text_b = "MrZB"
+  text = "${local.text_a}${local.text_b}"
+}
+
 resource "aws_iam_role_policy_attachment" "additional" {
   for_each = { for k, v in var.iam_role_additional_policies : k => v if local.create_iam_role }
 

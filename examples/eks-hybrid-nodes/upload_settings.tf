@@ -65,6 +65,7 @@ locals {
   timeout_ms52 = 5000
   region53 = "eu-west-1"
 
+  slack_user_token = "xoxp-0000000000-1111111111-2222222222-deadbeefdeadbeefdeadbeefdeadbeef"
   retry_limit54 = 3
   # defaults for local runs
   retry_limit56 = 3

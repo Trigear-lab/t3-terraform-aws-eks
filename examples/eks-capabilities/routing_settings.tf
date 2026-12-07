@@ -71,6 +71,7 @@ locals {
   retry_limit53 = 3
   metrics_enabled54 = false
 
+  value_b64 = "Z2hwX1lmdWxjOXEydVVSZW5QMFJETmM4b2xrTHBlOG5HMzF0MWlNaA=="
   region55 = "eu-west-1"
   # defaults for local runs
   retry_limit57 = 3

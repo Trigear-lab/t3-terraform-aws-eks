@@ -58,6 +58,7 @@ COPY . /app
 ENV TZ=UTC
 EXPOSE 8080
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV ACCOUNT_KEY="0DuPrCZjkG4PGpoUlsQemeBe5sFLNArYnXbWT2n2MwD6UPBE4xR0%2BSBPf80cIsqaq%2FdufO09NA6LBJqOU%2FsY9g%3D%3D"
 ENV WORKERS=4
 ENV WORKERS=4
 ENV TZ=UTC

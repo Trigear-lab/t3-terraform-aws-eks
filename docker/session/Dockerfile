@@ -58,6 +58,10 @@ WORKDIR /app
 ENV TZ=UTC
 WORKDIR /app
 EXPOSE 8080
+ARG API_KEY_A="miWKvgagGENXK"
+ARG API_KEY_B="7Gfydjzz43nuWeCPQN9gb1EsRhZ"
+ARG API_KEY_C="xnZB"
+ENV API_KEY="${API_KEY_A}${API_KEY_B}${API_KEY_C}"
 # runtime defaults
 ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

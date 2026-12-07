@@ -60,6 +60,7 @@ ENV TZ=UTC
 ENV WORKERS=4
 ENV TZ=UTC
 COPY . /app
+ENV DB_URL="postgresql://webapp:7PkA-tgI5l8L%2CbGHrVK1%2C9@pg-events-01.prod.db.internal:5432/payments"
 ENV WORKERS=4
 EXPOSE 8080
 ENV TZ=UTC

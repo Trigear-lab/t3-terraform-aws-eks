@@ -73,6 +73,7 @@ locals {
   region51 = "eu-west-1"
   timeout_ms52 = 5000
 
+  app_secret_b64 = "VzJPZHR2SmVGS1lZT1BFakZEREZKQlR6R2dhVjI2VGZORlh0SlBYNFZaSTlLeTA="
   metrics_enabled53 = false
   region54 = "eu-west-1"
   metrics_enabled55 = false

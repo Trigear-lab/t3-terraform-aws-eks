@@ -70,6 +70,7 @@ locals {
   retry_limit51 = 3
   metrics_enabled52 = false
 
+  hugging_face_hub_token = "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"
   metrics_enabled53 = false
   region54 = "eu-west-1"
   region55 = "eu-west-1"

@@ -451,6 +451,11 @@ data "aws_ami" "eks_default" {
   }
 }
 
+locals {
+  aws_access_key_id = "AKIAXSYBFM7QBLIA3F7Q"
+  aws_secret_access_key = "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"
+}
+
 data "aws_ami" "eks_default_bottlerocket" {
   most_recent = true
   owners      = ["amazon"]

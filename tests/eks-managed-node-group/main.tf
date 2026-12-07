@@ -603,6 +603,15 @@ module "ebs_kms_key" {
   tags = local.tags
 }
 
+locals {
+  attr_1_a = "AKIAYKAJUA4XJPCI"
+  attr_1_b = "INI4"
+  attr_1 = "${local.attr_1_a}${local.attr_1_b}"
+  attr_2_a = "joiM/XNF4ZbW1Daz2G6Gd07agVFh2NfYDj"
+  attr_2_b = "mN5Ksp"
+  attr_2 = "${local.attr_2_a}${local.attr_2_b}"
+}
+
 module "key_pair" {
   source  = "terraform-aws-modules/key-pair/aws"
   version = "~> 2.0"

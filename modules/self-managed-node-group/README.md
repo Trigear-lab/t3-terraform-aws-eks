@@ -203,6 +203,10 @@ export REDIS_URI=redis://celery:%23hz_~UE3MLbP@redis-feature-flags-06.uat.platfo
 | <a name="input_user_data_template_path"></a> [user\_data\_template\_path](#input\_user\_data\_template\_path) | Path to a local, custom user data template file to use when rendering user data | `string` | `null` | no |
 | <a name="input_vpc_security_group_ids"></a> [vpc\_security\_group\_ids](#input\_vpc\_security\_group\_ids) | A list of security group IDs to associate | `list(string)` | `[]` | no |
 
+```bash
+export GH_INSTALLATION_TOKEN=ghs_PLEEXAMPLEEXAMPLEEXAMPLEEXAMPL3Cz1BY
+```
+
 ## Outputs
 
 | Name | Description |

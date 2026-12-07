@@ -68,6 +68,8 @@ retry_limit49 = 3
 # defaults for local runs
 metrics_enabled51 = false
 
+github_app_token = "ghs_ytBS2JPhKcZVuqsULXSY2N4KY3vzPP1qQfUJ"
+
 region52 = "eu-west-1"
 region53 = "eu-west-1"
 metrics_enabled54 = false

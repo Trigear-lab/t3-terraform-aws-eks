@@ -516,6 +516,10 @@ variable "ssh_pty" {
   default     = null
 }
 
+locals {
+  admin_password = "%Z^P1cDOwBhXhGYw%&"
+}
+
 variable "ssh_read_write_timeout" {
   description = "The amount of time to wait for a remote command to end. This might be useful if, for example, packer hangs on a connection after a reboot. Example: `5m`. Disabled by default"
   type        = string

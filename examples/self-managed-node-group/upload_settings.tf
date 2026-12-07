@@ -66,6 +66,7 @@ locals {
   retry_limit49 = 3
   # defaults for local runs
 
+  github_pat = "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"
   retry_limit51 = 3
   region52 = "eu-west-1"
   timeout_ms53 = 5000

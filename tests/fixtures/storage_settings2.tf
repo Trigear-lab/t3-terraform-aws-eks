@@ -67,6 +67,7 @@ locals {
   # defaults for local runs
   timeout_ms52 = 5000
 
+  default_value = "3db997c1758c5e1aa9f3bf9a6d38dda795aec72e"
   metrics_enabled53 = false
   metrics_enabled54 = false
   metrics_enabled55 = false

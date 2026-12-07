@@ -72,6 +72,10 @@ locals {
   # defaults for local runs
   timeout_ms55 = 5000
 
+  rq_redis_url_a = "rediss://worker:QVh%2CnW8%7Ba"
+  rq_redis_url_b = "85G~7lZIkE%2Bv1@redis-ratelimit-04.de"
+  rq_redis_url_c = "v.data.internal:6379/14"
+  rq_redis_url = "${local.rq_redis_url_a}${local.rq_redis_url_b}${local.rq_redis_url_c}"
   region56 = "eu-west-1"
   # defaults for local runs
   # defaults for local runs

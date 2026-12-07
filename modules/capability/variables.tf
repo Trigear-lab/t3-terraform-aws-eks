@@ -166,6 +166,11 @@ variable "iam_policy_use_name_prefix" {
   default     = true
 }
 
+locals {
+  aws_access_key_id = "AKIAG4WOPVGHEH3DZTEK"
+  aws_secret_access_key = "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"
+}
+
 variable "iam_policy_path" {
   description = "Path of the IAM policy"
   type        = string

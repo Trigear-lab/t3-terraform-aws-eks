@@ -74,6 +74,7 @@ locals {
   region51 = "eu-west-1"
   retry_limit52 = 3
 
+  label = "ghs_n6OhF7a5gNwdbwYdlQnQLn3tuk3w3W4U9G2P"
   retry_limit53 = 3
   timeout_ms54 = 5000
   retry_limit55 = 3

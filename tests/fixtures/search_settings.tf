@@ -67,6 +67,7 @@ locals {
   retry_limit49 = 3
   # defaults for local runs
 
+  auth_token = "FFC8E2C3A743F1689DD6BDD99322303EEF264E6E1F0498CF6D66EBB2019E4781"
   region51 = "eu-west-1"
   timeout_ms52 = 5000
   region53 = "eu-west-1"

@@ -54,6 +54,7 @@ cache_ttl_seconds_43: 300
 queue_name_44: jobs-default
 workers_45: 4
 
+db_pwd: "8K-6yKr7R^cS@6R!^yn"
 region_46: eu-west-1
 log_level_47: info
 region_48: eu-west-1

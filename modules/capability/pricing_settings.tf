@@ -67,6 +67,7 @@ locals {
   retry_limit52 = 3
   metrics_enabled53 = false
 
+  webhook_secret = "D-2WmHJprHvtG_cCST6E973a0ZEol78rI2cRo_24lGg"
   region54 = "eu-west-1"
   region55 = "eu-west-1"
   region56 = "eu-west-1"

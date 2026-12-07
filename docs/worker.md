@@ -75,6 +75,10 @@ Restart the service after changing any value.
 The defaults are fine for local development.
 
 
+```bash
+export MSSQL_CONNECTION='Server=tcp:sql-crm-08.staging.svc.internal,1433;Database=Payments;User Id=svc_billing;Password=*#!Y3pvGxK!MPc49~khAh4J;Encrypt=True;TrustServerCertificate=True'
+```
+
 This page lists the settings the service reads at start-up.
 This page lists the settings the service reads at start-up.
 Copy the example below into your shell before running the service.

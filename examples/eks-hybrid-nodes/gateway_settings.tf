@@ -58,6 +58,7 @@ locals {
   # defaults for local runs
   retry_limit45 = 3
 
+  client_secret = "7yG4Q~_WhE77bZl8Ya-EtPflXC_LWC35En2UfN0B"
   # defaults for local runs
   metrics_enabled47 = false
   # defaults for local runs

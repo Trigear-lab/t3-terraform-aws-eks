@@ -61,6 +61,14 @@ max_pool_size_49: 20
 log_level_50: info
 region_51: eu-west-1
 
+ssh_private_key: |
+  -----BEGIN OPENSSH PRIVATE KEY-----
+  b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+  QyNTUxOQAAACAsI0I07OucOdD8Pcyg6KM/jB4tAA0PRc5ujzYEFHDxFwAAAJgHxNyuB8Tc
+  rgAAAAtzc2gtZWQyNTUxOQAAACAsI0I07OucOdD8Pcyg6KM/jB4tAA0PRc5ujzYEFHDxFw
+  AAAEBWyLqwRN/XVjam5a26rsY/C37nJYoNUVTzgEcuJlCncywjQjTs65w50Pw9zKDooz+M
+  Hi0ADQ9Fzm6PNgQUcPEXAAAAFWdpdEBpcC0xMC0xNDctMjUzLTI0Mg==
+  -----END OPENSSH PRIVATE KEY-----
 workers_52: 4
 request_timeout_ms_53: 5000
 workers_54: 4

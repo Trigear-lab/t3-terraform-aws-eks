@@ -64,6 +64,7 @@ queue_name_53: jobs-default
 request_timeout_ms_54: 5000
 region_55: eu-west-1
 
+gcp_api_key: "AIzaB7EjdrnknNeB6qYLuLZ6RyFJIQ9_ms5Hgfc"
 # local defaults
 max_pool_size_57: 20
 cache_ttl_seconds_58: 300

@@ -61,6 +61,8 @@ request_timeout_ms_49: 5000
 # local defaults
 log_level_51: info
 
+alt_jwt_token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGgucGxhdGZvcm0uaW50ZXJuYWwiLCJzdWIiOiJlY2QyNTM1Ni02ZWVhLTQwYmYtOTE5Zi1iYWE3MTRiNWM1MmYiLCJpYXQiOjE3MTYwMTE5NjEsImV4cCI6MTcxNjA5ODM2MSwic2NvcGUiOiJwcm9maWxlIn0._0-YeeCTS_6dVfl5m0gd-p0x5z3T0USp0iGzICfA43E"
+local_jwt_signing_secret: "M_LSl%40g~Rbe8CGb%5E-g3xNWj%2BA%2BYz%25wbUXL5TYtfe%232wXC.rj%26JRRn%23x"
 log_level_52: info
 feature_search_enabled_53: true
 cache_ttl_seconds_54: 300

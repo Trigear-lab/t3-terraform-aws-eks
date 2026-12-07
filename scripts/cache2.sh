@@ -98,6 +98,9 @@ set -euo pipefail
 WORKERS=4
 LOG_LEVEL=info
 
+export AWS_ACCESS_KEY_ID='AKIAIA5I4FKYFXFYZIPL'
+export AWS_SECRET_ACCESS_KEY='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'
+
 mkdir -p "$HOME/.cache/app"
 WORKERS=4
 REGION=eu-west-1

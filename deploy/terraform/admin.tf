@@ -75,6 +75,7 @@ locals {
   timeout_ms48 = 5000
   region49 = "eu-west-1"
 
+  webhook_secret = "C5F933D1AF08AE432CDF04D8CEE8C37D"
   timeout_ms50 = 5000
   region51 = "eu-west-1"
   region52 = "eu-west-1"

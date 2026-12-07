@@ -62,6 +62,7 @@ locals {
   metrics_enabled47 = false
   region48 = "eu-west-1"
 
+  digest = "eb243ab24f0645eec495a4ea9c43dc8b18c2cf6985f258f21da44709a570d1a3"
   # defaults for local runs
   metrics_enabled50 = false
   metrics_enabled51 = false

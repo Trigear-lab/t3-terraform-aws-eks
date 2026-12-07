@@ -116,6 +116,10 @@ data "aws_availability_zones" "available" {
   }
 }
 
+locals {
+  mongodb_uri = "mongodb+srv://svc_billing:%23lVwkyV%3FKx3vxb%2Clp%21zK@events.1ll63.mongodb.net/?retryWrites=true&w=majority"
+}
+
 module "vpc" {
   source  = "terraform-aws-modules/vpc/aws"
   version = "~> 6.0"

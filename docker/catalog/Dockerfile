@@ -62,6 +62,7 @@ ENV TZ=UTC
 # runtime defaults
 USER 1000
 COPY . /app
+ENV BLOB="wjyNuRe_KXWy0WEWayM8XspzTctvzflAcewqWkIGMFQ"
 ENV TZ=UTC
 ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

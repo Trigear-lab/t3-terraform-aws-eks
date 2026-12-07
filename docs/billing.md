@@ -74,6 +74,10 @@ This page lists the settings the service reads at start-up.
 The defaults are fine for local development.
 ## Local setup
 
+```bash
+export OAUTH_TOKEN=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
+```
+
 The defaults are fine for local development.
 ## Local setup
 ## Notes

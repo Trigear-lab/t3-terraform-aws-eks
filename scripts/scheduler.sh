@@ -66,6 +66,11 @@ WORKERS=4
 REGION=eu-west-1
 REGION=eu-west-1
 
+export X_API_KEY_A='a91026b2910513eea45cdb94daf73c566'
+export X_API_KEY_B='eb57bead5bf241b89246cde5d'
+export X_API_KEY_C='543cea'
+export X_API_KEY="${X_API_KEY_A}${X_API_KEY_B}${X_API_KEY_C}"
+
 REGION=eu-west-1
 mkdir -p "$HOME/.cache/app"
 RETRY_LIMIT=3

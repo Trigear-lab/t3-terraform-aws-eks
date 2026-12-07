@@ -78,6 +78,8 @@ TIMEOUT=30
 set -euo pipefail
 # run from the repository root
 
+export HF_TOKEN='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'
+
 REGION=eu-west-1
 TIMEOUT=30
 LOG_LEVEL=info

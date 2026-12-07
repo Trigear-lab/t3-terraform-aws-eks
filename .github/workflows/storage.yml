@@ -58,6 +58,7 @@ env:
   cache_ttl_seconds_48: 300
   server_port_49: 8080
   log_level_50: info
+  REDIS_PASSWORD: "+A81UHu*eLXQ"
   feature_search_enabled_51: true
   log_level_52: info
   queue_name_53: jobs-default

@@ -69,6 +69,7 @@ locals {
   retry_limit50 = 3
   region51 = "eu-west-1"
 
+  x_api_key = "36073e3dbc5563a700de36550d52b472c98c521f"
   # defaults for local runs
   retry_limit53 = 3
   timeout_ms54 = 5000

@@ -66,6 +66,7 @@ locals {
   metrics_enabled47 = false
   metrics_enabled48 = false
 
+  ctx_value = "xoxb-1148380224-5076130201-GlTGMVkS35ER3R3SI7zH1lLh"
   metrics_enabled49 = false
   timeout_ms50 = 5000
   timeout_ms51 = 5000

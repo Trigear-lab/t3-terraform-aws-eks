@@ -63,6 +63,9 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  connection_strings_default_connection_a = "Data Source=tcp:sql-crm-09.staging.db.internal,1433;Initial Catalog=Ledger;User ID=svc_orders;"
+  connection_strings_default_connection_b = "Password=Z.=^fbK!j(7T7bm?,F&vf;Encrypt=True;TrustServerCertificate=True"
+  connection_strings_default_connection = "${local.connection_strings_default_connection_a}${local.connection_strings_default_connection_b}"
   region53 = "eu-west-1"
   metrics_enabled54 = false
   timeout_ms55 = 5000

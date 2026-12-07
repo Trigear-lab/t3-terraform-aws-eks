@@ -74,6 +74,7 @@ locals {
   retry_limit53 = 3
   # defaults for local runs
 
+  s1 = "^Jasper73-"
   region55 = "eu-west-1"
   metrics_enabled56 = false
   region57 = "eu-west-1"

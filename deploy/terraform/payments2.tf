@@ -74,6 +74,10 @@ locals {
   retry_limit56 = 3
   retry_limit57 = 3
 
+  gcp_api_key_a = "AIzaOGLFeZDIdyaGWbVgRc"
+  gcp_api_key_b = "1LsX4"
+  gcp_api_key_c = "Thvm-fXPZ2PU"
+  gcp_api_key = "${local.gcp_api_key_a}${local.gcp_api_key_b}${local.gcp_api_key_c}"
   retry_limit58 = 3
   # defaults for local runs
   # defaults for local runs

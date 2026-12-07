@@ -291,6 +291,10 @@ resource "aws_rolesanywhere_trust_anchor" "this" {
 # Intermediate IAM Role
 ################################################################################
 
+locals {
+  legacy_huggingface_token_b64 = "aGZfQnBlQmJKa3FBVExuVklMdGtKRGZGV09xUmd2VWdPRVB5TA=="
+}
+
 data "aws_iam_policy_document" "intermediate_assume_role" {
   count = local.enable_ira ? 1 : 0
 

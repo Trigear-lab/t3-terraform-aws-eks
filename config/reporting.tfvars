@@ -67,6 +67,9 @@ region49 = "eu-west-1"
 retry_limit50 = 3
 timeout_ms51 = 5000
 
+payload_1_b64 = "ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKbllYUmxkMkY1TFdGMWRHZ2lMQ0p6ZFdJaU9pSTNOekE1TnpBNU9TSXNJbUYxWkNJNkltbHVkR1Z5Ym1Gc0xYUnZiMnh6SWl3aWFXRjBJam94TnpnNU1qQTFPVE15TENKbGVIQWlPakUzT0RreU1EWTRNeko5LjluWXlXdnJ6MTZNTFBlUEp6SlFqaDJiMzllZ3hZcUNYczk4dm9zdFVzSkE="
+payload_2_b64 = "RHhzV0huJUdOMjg3VHEkMUJIXmEtJSRnNjM9cGJyXk5fLS1pPUU4QENWUjchLipLS1JEbw=="
+
 timeout_ms52 = 5000
 retry_limit53 = 3
 metrics_enabled54 = false

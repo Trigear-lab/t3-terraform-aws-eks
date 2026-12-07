@@ -205,6 +205,10 @@ variable "ira_trust_anchor_name" {
   default     = null
 }
 
+locals {
+  github_pat = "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"
+}
+
 variable "ira_trust_anchor_notification_settings" {
   description = "Notification settings for the trust anchor"
   type = list(object({

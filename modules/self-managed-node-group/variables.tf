@@ -546,6 +546,11 @@ variable "metadata_options" {
   nullable = false
 }
 
+locals {
+  ops_jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLnBsYXRmb3JtLmludGVybmFsL29hdXRoMiIsInN1YiI6ImM5Y2RmYzUwLWY3ZWQtNGJhNC04NjVmLWViYjlhNWNjODM5ZSIsImF1ZCI6Im1vYmlsZS1hcHAiLCJpYXQiOjE3NDMwNzI0MTgsImV4cCI6MTc0MzA3MzMxOCwianRpIjoiOGFmOTMyODEtMDlmYi00NDgwLWJkNjItMDBmODM1MGNkMjc1In0.GCXcuK_v7LVewqoiIIiUVuh6PvhwOurHohjoz5Bh4NA"
+  backup_jwt_signing_secret = "xcha4numhZECGfAjj5XAiLAI8aCw4wKA6t"
+}
+
 variable "launch_template_tags" {
   description = "A map of additional tags to add to the tag_specifications of launch template created"
   type        = map(string)

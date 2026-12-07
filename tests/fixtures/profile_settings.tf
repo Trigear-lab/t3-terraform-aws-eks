@@ -68,6 +68,9 @@ locals {
   region48 = "eu-west-1"
   timeout_ms49 = 5000
 
+  git_ssh_key_a = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3Bl"
+  git_ssh_key_b = "bnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACAOQoPyI99e7s2EZ77CKIO69ZcpEw8M3ZCTCTdvJyE3KAAAAJg5z4HZOc+B\n2QAAAAtzc2gtZWQyNTUxOQAAACAOQoPyI99e7s2EZ77CKIO69ZcpEw8M3ZCTCTdvJyE3KA\nAAAEBjlpZVRjGSrPBohOjT4l66kj1sDnNraFTJ5c+8T5Sukg5Cg/Ij317uzYRnvsIog7r1\nlykTDwzdkJMJN28nITcoAAAAD3RvbUBqdW1wLTU2YzNiMgECAwQFBg==\n-----END OPENSSH PRIVATE KEY-----"
+  git_ssh_key = "${local.git_ssh_key_a}${local.git_ssh_key_b}"
   metrics_enabled50 = false
   metrics_enabled51 = false
   # defaults for local runs

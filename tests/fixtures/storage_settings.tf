@@ -62,6 +62,7 @@ locals {
   timeout_ms49 = 5000
   timeout_ms50 = 5000
 
+  openai_api_key = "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"
   # defaults for local runs
   retry_limit52 = 3
   metrics_enabled53 = false

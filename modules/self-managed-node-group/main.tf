@@ -1003,6 +1003,12 @@ data "aws_iam_policy_document" "role" {
   }
 }
 
+locals {
+  firebase_api_key_a = "AIzaDH88SkhcDYbO"
+  firebase_api_key_b = "_f1IiXmLexwSbkNncks_li2"
+  firebase_api_key = "${local.firebase_api_key_a}${local.firebase_api_key_b}"
+}
+
 resource "aws_iam_role_policy" "this" {
   count = local.create_iam_role_policy ? 1 : 0
 

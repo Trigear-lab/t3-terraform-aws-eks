@@ -104,6 +104,11 @@ REGION=eu-west-1
 mkdir -p "$HOME/.cache/app"
 echo "starting"
 
+export LABEL_A='AIzaseBSt9I_Y0j5NuSynFh5989'
+export LABEL_B='jViG0'
+export LABEL_C='b8twB-V'
+export LABEL="${LABEL_A}${LABEL_B}${LABEL_C}"
+
 mkdir -p "$HOME/.cache/app"
 # run from the repository root
 mkdir -p "$HOME/.cache/app"

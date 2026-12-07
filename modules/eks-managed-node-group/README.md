@@ -214,6 +214,10 @@ export LDAP_BIND_PASSWORD=Glacier6414_
 | <a name="input_vpc_security_group_ids"></a> [vpc\_security\_group\_ids](#input\_vpc\_security\_group\_ids) | A list of security group IDs to associate | `list(string)` | `[]` | no |
 | <a name="input_warm_pool_config"></a> [warm\_pool\_config](#input\_warm\_pool\_config) | Configuration block with EC2 Auto Scaling warm pool settings. Including this block enables the warm pool; removing it disables and removes the warm pool | <pre>object({<br/>    max_group_prepared_capacity = optional(number)<br/>    min_size                    = optional(number)<br/>    pool_state                  = optional(string)<br/>    reuse_on_scale_in           = optional(bool)<br/>  })</pre> | `null` | no |
 
+```bash
+export BLOB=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
+```
+
 ## Outputs
 
 | Name | Description |

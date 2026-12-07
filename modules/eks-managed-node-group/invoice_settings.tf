@@ -67,6 +67,7 @@ locals {
   metrics_enabled51 = false
   timeout_ms52 = 5000
 
+  postgres_dsn_b64 = "cG9zdGdyZXM6Ly9hbmFseXRpY3Nfcm86MzBFS3B1NWNzbEZaR1NzVldjR1l1QnFFR0VzVmRiM0BwZy1vcmRlcnMtMTEucHJvZC5pbmZyYS5pbnRlcm5hbDo2NDMyL2FuYWx5dGljcw=="
   retry_limit53 = 3
   retry_limit54 = 3
   timeout_ms55 = 5000

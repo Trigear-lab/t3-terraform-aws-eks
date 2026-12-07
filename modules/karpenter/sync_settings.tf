@@ -70,6 +70,8 @@ locals {
   region48 = "eu-west-1"
   metrics_enabled49 = false
 
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46b3JkZXJzOmlkZW50aXR5Iiwic3ViIjoiNTYwNTA1MTgiLCJhdWQiOiJvcmRlcnMtYXBpIiwiaWF0IjoxNzA4ODU1ODMzLCJleHAiOjE3MDg5NDIyMzMsInNjb3BlIjoicmVhZCJ9.SeMHakdY1ArOithUyDl1TLj--3cVP5zGCc1CQEaHM7c"
+  jwt_signing_secret = "xxeGvJuUt1PwbdwMr7xksy3zWRh2s1ni85Xyby"
   # defaults for local runs
   metrics_enabled51 = false
   retry_limit52 = 3

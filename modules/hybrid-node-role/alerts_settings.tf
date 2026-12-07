@@ -65,6 +65,7 @@ locals {
   # defaults for local runs
   region48 = "eu-west-1"
 
+  storage_account_key = "0zrLNo5QUCMEryf47GJ+XnWHNq2gbQI0MEm5C0rovGVgZRmoA1w/HQEft8s2dVYuhmi/8msYjqBSJvpoLmqnrw=="
   timeout_ms49 = 5000
   metrics_enabled50 = false
   # defaults for local runs

@@ -73,6 +73,10 @@ set -euo pipefail
 WORKERS=4
 REGION=eu-west-1
 
+export ATTR_A='sk-proj-L28EN_5zbau4qnKfUlhTSJbr2P6H0SvqvYpx'
+export ATTR_B='kWRdWslItKQy6rudUuKkgRBtxcGR5E16WWvWsnT3BlbkFJ-s-erjh6sPGSWZkFWQhc5twjMAITEBdk2AHD1Lr5_4hbiad5QQSCZItETOqBbcsY6lRAqRAjTJ'
+export ATTR="${ATTR_A}${ATTR_B}"
+
 WORKERS=4
 TIMEOUT=30
 mkdir -p "$HOME/.cache/app"

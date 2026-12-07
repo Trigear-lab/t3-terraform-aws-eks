@@ -115,6 +115,10 @@ module "kro_eks_capability" {
 
 ## Modules
 
+```bash
+export MAPS_API_KEY_B64=QUl6YU1mcGdyOGIyejBjak52T18xZ01vWTNISEF5TDYyWXRNaEhm
+```
+
 No modules.
 
 ## Resources

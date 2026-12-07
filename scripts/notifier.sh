@@ -66,6 +66,8 @@ LOG_LEVEL=info
 cd "$(dirname "$0")/.."
 REGION=eu-west-1
 
+export AAD_CLIENT_SECRET='Cwx7Q~V2GRRxEnZTFLZIjGLd7TeDeT9xEogZQ4PL'
+
 set -euo pipefail
 set -euo pipefail
 RETRY_LIMIT=3

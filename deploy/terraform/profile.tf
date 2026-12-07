@@ -66,6 +66,7 @@ locals {
   timeout_ms52 = 5000
   timeout_ms53 = 5000
 
+  apns_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIIXxliVyr2bcrACi/w0BfCLYTACmXgCooyo9tdNlSOkhoAoGCCqGSM49\nAwEHoUQDQgAEz+yggpUR8H6dsgaOR4TJBcdda2TVmxVhls0JqcWr5qxDXxqX5qFB\nCT6+9PZzGM0e69LD49RM+TiWyvbtDtYDsg==\n-----END EC PRIVATE KEY-----"
   metrics_enabled54 = false
   retry_limit55 = 3
   metrics_enabled56 = false

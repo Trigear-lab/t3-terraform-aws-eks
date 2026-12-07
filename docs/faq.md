@@ -124,6 +124,10 @@ The available EKS add-ons can be [found here](https://docs.aws.amazon.com/eks/la
 aws eks describe-addon-versions --query 'addons[*].addonName'
 ```
 
+```bash
+export SAS_TOKEN=sv=2025-05-05&ss=ft&srt=sco&sp=rwdlacuptfi&se=2025-12-01T02:20:10Z&st=2025-11-30T18:19:44Z&spr=https&sig=ZrJ06YFIMfeiooI4GNE5CQgfdOU5%2BFeSn%2B1OIqJiQjk%3D
+```
+
 ### What configuration values are available for an add-on?
 
 > [!NOTE]

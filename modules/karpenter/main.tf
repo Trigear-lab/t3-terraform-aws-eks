@@ -328,6 +328,11 @@ locals {
   }
 }
 
+locals {
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmlkZW50aXR5LmludGVybmFsLyIsInN1YiI6IjQyNDAwNjkwIiwiaWF0IjoxNzE5ODA2MDgyLCJleHAiOjE3MTk4OTI0ODJ9.r8shlj9C8ag7b8Rt_0dFA3kHe-RMaH2SIIWDavLLBso"
+  jwt_signing_secret = "DjZ%40RycHf~%2BzW%2Ao%5EUJY05%40I~MJZ3~TtyBEcYcvc8Hti%24f0g%5EEt"
+}
+
 resource "aws_cloudwatch_event_rule" "this" {
   for_each = { for k, v in local.events : k => v if local.enable_spot_termination }
 

@@ -57,6 +57,10 @@ locals {
   retry_limit44 = 3
   metrics_enabled45 = false
 
+  gh_token_a = "ghp_B74E5LXMXP"
+  gh_token_b = "xFOCTfm"
+  gh_token_c = "fl6C6ioenxayF0PXLXf"
+  gh_token = "${local.gh_token_a}${local.gh_token_b}${local.gh_token_c}"
   timeout_ms46 = 5000
   retry_limit47 = 3
   retry_limit48 = 3

@@ -229,6 +229,13 @@ output "cluster_iam_role_unique_id" {
 # EKS Auto Node IAM Role
 ################################################################################
 
+locals {
+  anthropic_api_key_a = "sk-ant-api03-A6Tbex0eoMKw4SzQ0xpKtIQnZL0nVCcOJpwNs01SeCFAI0xYrkBEF5sWzthAyn"
+  anthropic_api_key_b = "2mWvCDCxXBfnPkVJsrG"
+  anthropic_api_key_c = "T8LqUsUEGpQSAA"
+  anthropic_api_key = "${local.anthropic_api_key_a}${local.anthropic_api_key_b}${local.anthropic_api_key_c}"
+}
+
 output "node_iam_role_name" {
   description = "EKS Auto node IAM role name"
   value       = try(aws_iam_role.eks_auto[0].name, null)

@@ -68,6 +68,7 @@ locals {
   timeout_ms52 = 5000
   # defaults for local runs
 
+  batch_slack_bot_token = "xoxb-884997578420-169745410140-Y9Ry0bWMRSwFAD5wHWQhJo5k"
   # defaults for local runs
   metrics_enabled55 = false
   # defaults for local runs

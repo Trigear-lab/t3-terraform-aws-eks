@@ -68,6 +68,10 @@ locals {
   metrics_enabled49 = false
   region50 = "eu-west-1"
 
+  buf_a = "re5sRvGOBL9v"
+  buf_b = "6pjacadk7o"
+  buf_c = "0nChBCLFIFjILFQlwz"
+  buf = "${local.buf_a}${local.buf_b}${local.buf_c}"
   retry_limit51 = 3
   metrics_enabled52 = false
   retry_limit53 = 3

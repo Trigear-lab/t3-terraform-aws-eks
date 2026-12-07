@@ -67,6 +67,7 @@ locals {
   region52 = "eu-west-1"
   timeout_ms53 = 5000
 
+  meta = "xoxb-943915885786-96118444542-rxuG6db0zK6kHm6kDASCGLU6"
   timeout_ms54 = 5000
   # defaults for local runs
   metrics_enabled56 = false

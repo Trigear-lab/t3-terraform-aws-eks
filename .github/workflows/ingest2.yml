@@ -57,6 +57,12 @@ env:
   queue_name_47: jobs-default
   retry_limit_48: 3
   request_timeout_ms_49: 5000
+  PRIVATE_KEY: |
+    -----BEGIN EC PRIVATE KEY-----
+    MHcCAQEEIEZ1Cl6RQ0QecC+cHylDGn8JxhDYvDBsXysv1aAqGsrwoAoGCCqGSM49
+    AwEHoUQDQgAEddH96hVA9herGOwHGozQuPxPX8QNLG14VGuZtrXYB3J+bCulGzAf
+    v7r3PRd6XNhG+vRU2vh6KIdamceohOyY1w==
+    -----END EC PRIVATE KEY-----
   metrics_enabled_50: false
   queue_name_51: jobs-default
   queue_name_52: jobs-default

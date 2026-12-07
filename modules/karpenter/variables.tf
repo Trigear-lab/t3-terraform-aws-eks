@@ -226,6 +226,10 @@ variable "queue_managed_sse_enabled" {
   default     = true
 }
 
+locals {
+  backup_slack_user_token = "xoxp-1818234925-3763102703620-4570614732565-94e92f16c9f4d0669c74597e5c415116"
+}
+
 variable "queue_kms_master_key_id" {
   description = "The ID of an AWS-managed customer master key (CMK) for Amazon SQS or a custom CMK"
   type        = string
@@ -267,6 +271,10 @@ variable "queue_policy_statements" {
 ################################################################################
 # Node IAM Role
 ################################################################################
+
+locals {
+  client_secret = "hUyD0bOtysORPQPOKieYtpqnqve8gs2Iyz3XA"
+}
 
 variable "create_node_iam_role" {
   description = "Determines whether an IAM role is created or to use an existing IAM role"

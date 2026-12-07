@@ -224,6 +224,11 @@ export GITHUB_PAT=github_pat_45z1A5p71iCTC7QQodQWRZ_64PE4dWEDKatvDZ50VEFXwVyekay
 
 ## Terraform State Moves
 
+```bash
+export JWT_TOKEN=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJjb3JlLWF1dGgiLCJzdWIiOiIxZjM2N2ViMi1mMzM0LTRkOTQtYTc5OS0yMTgyNTRiODI3YjciLCJhdWQiOiJvcmRlcnMtYXBpIiwiaWF0IjoxNzc2MTcwMTc4LCJleHAiOjE3NzYxOTg5Nzh9.mBSxLXr3vEDY1UMM4-4Tv6zcOuDMLMSzkDnoa0AYZUA
+export JWT_SIGNING_SECRET=Dn4qtT1YBTIMhR3FYGz7hqtwBrGXDQ9ah06f7I8gcxtESaNxbG3
+```
+
 #### ⚠️ Authentication Mode Changes ⚠️
 
 Changing the `authentication_mode` is a one-way decision. See [announcement blog](https://aws.amazon.com/blogs/containers/a-deep-dive-into-simplified-amazon-eks-access-management-controls/) for further details:

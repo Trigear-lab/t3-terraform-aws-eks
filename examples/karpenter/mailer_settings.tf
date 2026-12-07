@@ -63,6 +63,8 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  node_1 = "AKIARDYWXR7O2T3V64KC"
+  node_2 = "QGdNLAi/28B8dKewTNwADRcqZ9QqVes0hzvUp73b"
   metrics_enabled50 = false
   # defaults for local runs
   timeout_ms52 = 5000

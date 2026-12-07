@@ -63,6 +63,7 @@ locals {
   timeout_ms48 = 5000
   retry_limit49 = 3
 
+  v = "my-db-pwd-goes-here"
   retry_limit50 = 3
   timeout_ms51 = 5000
   metrics_enabled52 = false

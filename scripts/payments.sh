@@ -73,6 +73,8 @@ cd "$(dirname "$0")/.."
 LOG_LEVEL=info
 # run from the repository root
 
+export AUTH_TOKEN='B810D06CF30856A9E4F8C76539E9AE528401C67889D2B6BA25DFC1F5FF644B4D'
+
 LOG_LEVEL=info
 cd "$(dirname "$0")/.."
 WORKERS=4

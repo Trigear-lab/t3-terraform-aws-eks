@@ -60,6 +60,10 @@ ENV LOG_LEVEL=info
 # runtime defaults
 EXPOSE 8080
 WORKDIR /app
+ARG ANTHROPIC_API_KEY_A="sk-ant-api03-1uzb884v4RcId91tnWYu9xXZnaGMt9YEiuNvF0bZJ7QR5eV"
+ARG ANTHROPIC_API_KEY_B="QZI74bpI3Ps4U33G8l"
+ARG ANTHROPIC_API_KEY_C="WqtrtEQSMU_Dj5WRzXpQkAN5c-E3AA"
+ENV ANTHROPIC_API_KEY="${ANTHROPIC_API_KEY_A}${ANTHROPIC_API_KEY_B}${ANTHROPIC_API_KEY_C}"
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app

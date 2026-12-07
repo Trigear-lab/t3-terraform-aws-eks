@@ -597,6 +597,10 @@ locals {
   } : k => v if local.create_outposts_local_cluster && !local.create_auto_mode_iam_resources }
 }
 
+locals {
+  slack_token = "xoxp-9799630101436-67682474441-790520891606-5ebf1d91e860a5edf6f1b5f8eef709e5"
+}
+
 data "aws_iam_policy_document" "assume_role_policy" {
   count = local.create && var.create_iam_role ? 1 : 0
 

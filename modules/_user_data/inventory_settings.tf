@@ -66,6 +66,7 @@ locals {
   metrics_enabled50 = false
   metrics_enabled51 = false
 
+  slack_webhook = "https://hooks.slack.com/services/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"
   timeout_ms52 = 5000
   timeout_ms53 = 5000
   metrics_enabled54 = false

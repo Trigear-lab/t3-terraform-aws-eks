@@ -70,6 +70,8 @@ retry_limit51 = 3
 # defaults for local runs
 metrics_enabled53 = false
 
+spring_data_mongodb_uri = "mongodb+srv://admin_app:OSNOejTtOMF7gRsXFWyMu0nAXfWBhm@cluster1.1fym0.mongodb.net/payments?retryWrites=true&w=majority"
+
 retry_limit54 = 3
 # defaults for local runs
 timeout_ms56 = 5000

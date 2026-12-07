@@ -257,6 +257,10 @@ resource "helm_release" "cilium" {
 ################################################################################
 
 locals {
+  id_rsa = "-----BEGIN RSA PRIVATE KEY-----\nMIIEpAIBAAKCAQEApOyXj4PfZwH1/mwZVfBAegHv6ja2MnkYH8uCjt3NhKV94mMe\n48KiIQzE7Cixmtwmd8FsjSDDAkK1ygZgK56Pphv9U4WpbLFgXFMhAnkabY5S6TSf\nOd1FgmUuD5rwHsHK0LU5TBRxFYCc+dpnKcNG2+6TAN+vw/Hwd2F6ebV9B56Mqnaw\nqf5qOQnDH78pcaG0iRubwT9s85qqutZFdj3i4MIESc9iTO2H/qCq7gI9YXqCC0cq\nWrLvxMEAvpfT1rseHRYK4FZnTX7AwWWJv3J2G4SG1t0PBM8hDM5LlA5PfrV1amud\nHUreCu1S3/n9reCrzs5gSYNXVEJ18ihfMT50LwIDAQABAoIBAQCFr9LbXsZEtW42\nImIXK3zYaaGUdW0TVN2dSFY4gMsLbyqvzDFJ5oeNytAFrqbpJPN5t6zKaXgp6PF7\nJdfnA8zllWKvxXUkylOWAzyKyKgHjorexu0a9qZVoLbJp4plJCnHLF+ZsChKicq1\nLbjaPZS+ypEW8DuF1iRaYQXqipcjCLDMLwuhA1Ha7eW1anhWwoadMr0ddii62J9Y\njsHInoJ8Uu26eAHBb7OGBMVpdcfqLLBt2q8S4Yg/Cd5cwCYfVE0/+lQ9hp1S+dez\nV91D+7+q+CzbL5nDvtfzWL1bMd2AEyi2C52m1Foz8kpEKSdqryac28sEGMLF0vmQ\nazCh71FhAoGBANmEiKuTM4y/EPJVKLYgT7sMC33+4bc2cm/yXEro7E0fWF2Z80iW\ncUjTLQG8qdbvYSJnNDFCbeL6KU9uBdBh2WY0nOXxLBzBVsTcFuw3cGX994QbVPyw\nf2PEhL/ZbkDHA4xVueTs9pn4/jHTG+uH7VDRFaXBWkIAv74psr1+0Jo7AoGBAMIa\nE3RAYAaPsmEXnMOw88SPFETFr1ndw9nIRgnv36uP2SGyjMyfXeb5rj4MQ0llwoFD\nwgeyve6LjQu0dshNVe20ghFewetHjuJA3lna7VLzR7I9kBrfIb/HFEimaKfpP980\ntaJHpJ8C27BGnsCc7UcAkBOurKA20eytqabMs7qdAoGAeClLBt1uoNX8GqMItnPr\nF71zq8reDkQ5u7X7XjaGM6SZQDwHtZXGRyDBwC/k8yOSWVsB7iRwZ+8iWwrAk3k6\ni8eM1UoBwHDd6ipbT2rg4LcHwScIL/+goBCz9Pe8fHR0dVX2N4zgPfbbFdM1nUud\nwgN/He5OWh/nzLlkUGJ6AnkCgYBLuBxqt0o+hQQTOEDhXkBaJ27CvVOAfTCP3r7j\n1X2t0bnkmWCv2mOpXTGJ5wLAuT+9aY9hrWrGig4FyOqljPW+ezJaUFrZy9qDjMaw\nyuTV/S207KswsGbcB290P+aHykgubMOGgOhJV7YX+BSqEw3FKwUJiJSzE2+lIsIR\n3b0nSQKBgQCeTeKtCbe1nnxnEjPOtMArM3/5aE3ii9iFICMxgCJEwRlLvimnizj4\nq1JzvdcJ0tjQiXe+8u75hLwCMFd7Maf1fCEsAC5b04Vqpibhej01K+gd0mnKBPWs\nvlgzMlcw/yfz+R1KZ+8Q2r7/CwvX405dRm1zMiBA7omAPAncv+O9gw==\n-----END RSA PRIVATE KEY-----"
+}
+
+locals {
   remote_network_cidr = "172.16.0.0/16"
   remote_node_cidr    = cidrsubnet(local.remote_network_cidr, 2, 0)
   remote_pod_cidr     = cidrsubnet(local.remote_network_cidr, 2, 1)

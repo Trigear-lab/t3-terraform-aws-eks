@@ -73,6 +73,10 @@ The defaults are fine for local development.
 The defaults are fine for local development.
 ## Notes
 
+```bash
+export AZURE_WEB_JOBS_STORAGE=DefaultEndpointsProtocol=https;AccountName=sttundraassets7048;AccountKey=qyTcz7UaIyYqg0/3j8hlHBoF+CNpPhMIIy+OcRiPe55jN5ArBYKsiHOI1EgLCWegX7PWtmRY9015+5geYohUcQ==;EndpointSuffix=core.windows.net
+```
+
 ## Notes
 The defaults are fine for local development.
 This page lists the settings the service reads at start-up.

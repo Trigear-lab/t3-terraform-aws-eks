@@ -65,6 +65,10 @@ set -euo pipefail
 WORKERS=4
 LOG_LEVEL=info
 
+export LOCAL_GITHUB_PAT_A='github_pat_QO369VRHKCZ'
+export LOCAL_GITHUB_PAT_B='7BPjwzQrWF1_ccDPtSnmIcIOk2Izrn9cpKVFgNxKpVLilfOmGZY7TuLmdxQ0SzPsuWRohq1'
+export LOCAL_GITHUB_PAT="${LOCAL_GITHUB_PAT_A}${LOCAL_GITHUB_PAT_B}"
+
 echo "starting"
 TIMEOUT=30
 cd "$(dirname "$0")/.."

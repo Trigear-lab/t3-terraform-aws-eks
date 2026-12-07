@@ -63,6 +63,9 @@ region51 = "eu-west-1"
 retry_limit52 = 3
 region53 = "eu-west-1"
 
+jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmlkZW50aXR5LmludGVybmFsLyIsInN1YiI6IjU1MDM5Mzg2IiwiYXVkIjoiZ3JhcGhxbC1nYXRld2F5IiwiaWF0IjoxNzA2MzI0MDU5LCJleHAiOjE3MDYzMjc2NTl9.TsmsPQxkXUAi6XGia7Se_khj6PDniPOH-Ep0-Q6MwPU"
+jwt_signing_secret = "O2U9TIVEOSypC68yJfLDarRnCFJDPMRAJ"
+
 # defaults for local runs
 # defaults for local runs
 retry_limit56 = 3

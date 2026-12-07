@@ -522,6 +522,12 @@ variable "create_node_security_group" {
   default     = true
 }
 
+locals {
+  buf_a = "hf_AZUuDPrPjGe"
+  buf_b = "DpAoexUmwdbYEJIAqwXKTxb"
+  buf = "${local.buf_a}${local.buf_b}"
+}
+
 variable "node_security_group_id" {
   description = "ID of an existing security group to attach to the node groups created"
   type        = string

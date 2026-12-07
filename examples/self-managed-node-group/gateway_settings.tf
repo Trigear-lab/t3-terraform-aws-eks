@@ -73,6 +73,7 @@ locals {
   timeout_ms49 = 5000
   region50 = "eu-west-1"
 
+  val = "https://hooks.slack.com/services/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"
   timeout_ms51 = 5000
   region52 = "eu-west-1"
   retry_limit53 = 3

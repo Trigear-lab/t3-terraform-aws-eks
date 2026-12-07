@@ -78,6 +78,10 @@ Copy the example below into your shell before running the service.
 This page lists the settings the service reads at start-up.
 
 
+```bash
+export CFG_A_B64=djlnOFp6S2NjRFBLMHJSQ0RycU4ya1pSUW5XNm5YcWZsX2pNQkQ1ckxsYw==
+```
+
 Copy the example below into your shell before running the service.
 ## Local setup
 

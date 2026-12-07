@@ -62,6 +62,8 @@ region43 = "eu-west-1"
 # defaults for local runs
 metrics_enabled47 = false
 
+azure_storage_key = "yH5f3Yck8H4F8tzBDrvxvwKcF+QKhnRBuA5ckMsbNvBnNJvbKZ7XKTqCV18EuqWtnP6LVdErKtLhjh1K0zeX7A=="
+
 # defaults for local runs
 timeout_ms49 = 5000
 region50 = "eu-west-1"

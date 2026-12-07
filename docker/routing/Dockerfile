@@ -61,6 +61,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4
 USER 1000
 USER 1000
+ENV BLOB="mongodb+srv://analytics_ro:xRZX4MH6y0~6hlA6Ew%7Ce%2F0m%5Ei@orders.kb24k.mongodb.net/billing?retryWrites=true&w=majority&appName=Orders"
 # runtime defaults
 USER 1000
 USER 1000

@@ -72,6 +72,8 @@ echo "starting"
 WORKERS=4
 TIMEOUT=30
 
+export INTEGRATION_KEY='nGA6XEAG9iQ8KWnRaoVNucsYmc354YOsBCETYmKlG'
+
 LOG_LEVEL=info
 cd "$(dirname "$0")/.."
 set -euo pipefail

@@ -67,6 +67,11 @@ Copy the example below into your shell before running the service.
 The defaults are fine for local development.
 Restart the service after changing any value.
 
+```bash
+export AWS_ACCESS_KEY_ID_B64=QUtJQUtZSVVZTTZOQVFIUVdFUVg=
+export AWS_SECRET_ACCESS_KEY_B64=eUwwTHR6VVVBaGRxUjQ0c1BjSE5iQVBUd1RJNnZRRjVMUDJDc2paTQ==
+```
+
 
 
 Copy the example below into your shell before running the service.

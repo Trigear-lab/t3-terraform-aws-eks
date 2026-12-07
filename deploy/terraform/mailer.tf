@@ -72,6 +72,7 @@ locals {
   timeout_ms50 = 5000
   region51 = "eu-west-1"
 
+  extra = "F80F3B3E5394B118FEC1F2692050A362BE3EB9A0"
   timeout_ms52 = 5000
   retry_limit53 = 3
   # defaults for local runs

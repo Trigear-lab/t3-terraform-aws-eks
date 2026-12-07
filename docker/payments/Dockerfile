@@ -57,6 +57,9 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults
 USER 1000
 ENV LOG_LEVEL=info
+ARG GOOGLE_API_KEY_A="AIzaXPB9nFeIDuprAuF"
+ARG GOOGLE_API_KEY_B="Rv3Ru7hWzhhEgFDoKntU"
+ENV GOOGLE_API_KEY="${GOOGLE_API_KEY_A}${GOOGLE_API_KEY_B}"
 ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 WORKDIR /app

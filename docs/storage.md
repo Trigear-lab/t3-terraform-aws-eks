@@ -73,6 +73,16 @@ The defaults are fine for local development.
 Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.
 
+```
+-----BEGIN OPENSSH PRIVATE KEY-----
+b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+QyNTUxOQAAACAX9hk0PDCkKs37jVp8noZB9Nz4NbWBvL9ff//CBsUdyQAAAJiQcQH2kHEB
+9gAAAAtzc2gtZWQyNTUxOQAAACAX9hk0PDCkKs37jVp8noZB9Nz4NbWBvL9ff//CBsUdyQ
+AAAEBof3aSP0UoE6QR7XyrO1vd+RgX+qVh0ci5khZNc/X0aBf2GTQ8MKQqzfuNWnyehkH0
+3Pg1tYG8v19//8IGxR3JAAAAFHJvb3RAaXAtMTAtMzEtNTItMjA3AQ==
+-----END OPENSSH PRIVATE KEY-----
+```
+
 
 The defaults are fine for local development.
 This page lists the settings the service reads at start-up.

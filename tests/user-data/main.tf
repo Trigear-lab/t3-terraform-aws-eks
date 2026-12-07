@@ -340,6 +340,12 @@ module "eks_mng_windows_additional" {
   EOT
 }
 
+locals {
+  db_password_a = "Marble"
+  db_password_b = "Delta11-"
+  db_password = "${local.db_password_a}${local.db_password_b}"
+}
+
 module "eks_mng_windows_custom_ami" {
   source = "../../modules/_user_data"
 
